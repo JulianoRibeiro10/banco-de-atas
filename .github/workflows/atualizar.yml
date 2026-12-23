@@ -30,94 +30,93 @@ jobs:
 
           hoje = date.today()
           hoje_str = hoje.isoformat()
-          # PNCP exige dataInicial, busca ultimos 2 anos
           data_inicial = (hoje - timedelta(days=730)).isoformat()
 
-          headers = {
-              "Accept": "application/json",
-              "User-Agent": "Mozilla/5.0"
-          }
+          headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
+          session = requests.Session()
+          session.headers.update(headers)
+
+          def get_com_retry(url, params=None, tentativas=3):
+              for t in range(tentativas):
+                  try:
+                      r = session.get(url, params=params, timeout=60)
+                      if r.status_code == 200:
+                          return r
+                      print(f"Tentativa {t+1} status {r.status_code}")
+                  except Exception as e:
+                      print(f"Tentativa {t+1} erro: {e}")
+                  time.sleep(5)
+              return None
 
           atas = []
           pagina = 1
-
           while pagina <= 10:
               url = "https://pncp.gov.br/api/consulta/v1/atas"
-              params = {
-                  "dataInicial": data_inicial,
-                  "dataFinal": hoje_str,
-                  "pagina": pagina,
-                  "tamanhoPagina": 500
-              }
-              try:
-                  r = requests.get(url, params=params, headers=headers, timeout=30)
-                  print(f"Pagina {pagina} status: {r.status_code}")
-                  if r.status_code != 200:
-                      print(f"Resposta: {r.text[:500]}")
-                      break
-                  try:
-                      dados = r.json()
-                  except:
-                      print(f"Resposta nao-JSON: {r.text[:500]}")
-                      break
-                  itens = dados.get("data", [])
-                  print(f"Pagina {pagina} veio {len(itens)} atas")
-                  if not itens:
-                      break
-                  for a in itens:
-                      try:
-                          data_inicio = (a.get("dataAssinatura") or a.get("vigenciaInicio") or "")[:10]
-                          data_fim = (a.get("vigenciaFim") or "")[:10]
-                          if not data_fim or data_fim < hoje_str:
-                              continue
-
-                          prorrogada = False
-                          try:
-                              d1 = datetime.strptime(data_inicio, "%Y-%m-%d").date()
-                              d2 = datetime.strptime(data_fim, "%Y-%m-%d").date()
-                              if (d2 - d1).days > 365:
-                                  prorrogada = True
-                          except:
-                              pass
-
-                          cnpj = a.get("cnpjOrgao") or ""
-                          ano = a.get("anoAta") or ""
-                          seq = a.get("numeroAta") or a.get("sequencialAta") or ""
-                          numero = a.get("numeroAta") or ""
-
-                          link = f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
-
-                          atas.append({
-                              "numero": str(numero),
-                              "objeto": (a.get("objetoContratacao") or "")[:500],
-                              "orgao": a.get("nomeOrgao") or "",
-                              "dataInicio": data_inicio,
-                              "dataFim": data_fim,
-                              "adesao": "Permitida",
-                              "link": link,
-                              "prorrogada": prorrogada,
-                              "itensTexto": "",
-                              "_cnpj": cnpj,
-                              "_ano": str(ano),
-                              "_seq": str(seq)
-                          })
-                      except:
-                          continue
-                  print(f"Total vigentes ate agora: {len(atas)}")
-                  pagina += 1
-                  time.sleep(1)
-              except Exception as e:
-                  print(f"Erro pagina {pagina}: {e}")
+              params = {"dataInicial": data_inicial, "dataFinal": hoje_str, "pagina": pagina, "tamanhoPagina": 100}
+              r = get_com_retry(url, params)
+              if not r:
+                  print(f"Falha pagina {pagina}, parando mas mantendo o que ja pegou")
                   break
+              try:
+                  dados = r.json()
+              except:
+                  print(f"Resposta nao-JSON pagina {pagina}: {r.text[:300]}")
+                  break
+              itens = dados.get("data", [])
+              print(f"Pagina {pagina} veio {len(itens)} atas")
+              if not itens:
+                  break
+              for a in itens:
+                  try:
+                      data_inicio = (a.get("dataAssinatura") or a.get("vigenciaInicio") or "")[:10]
+                      data_fim = (a.get("vigenciaFim") or "")[:10]
+                      if not data_fim or data_fim < hoje_str:
+                          continue
+                      prorrogada = False
+                      try:
+                          d1 = datetime.strptime(data_inicio, "%Y-%m-%d").date()
+                          d2 = datetime.strptime(data_fim, "%Y-%m-%d").date()
+                          if (d2 - d1).days > 365:
+                              prorrogada = True
+                      except:
+                          pass
+                      cnpj = a.get("cnpjOrgao") or ""
+                      ano = a.get("anoAta") or ""
+                      seq = a.get("numeroAta") or a.get("sequencialAta") or ""
+                      numero = a.get("numeroAta") or ""
+                      link = f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
+                      atas.append({
+                          "numero": str(numero),
+                          "objeto": (a.get("objetoContratacao") or "")[:500],
+                          "orgao": a.get("nomeOrgao") or "",
+                          "dataInicio": data_inicio,
+                          "dataFim": data_fim,
+                          "adesao": "Permitida",
+                          "link": link,
+                          "prorrogada": prorrogada,
+                          "itensTexto": "",
+                          "_cnpj": cnpj,
+                          "_ano": str(ano),
+                          "_seq": str(seq)
+                      })
+                  except:
+                      continue
+              print(f"Total vigentes: {len(atas)}")
+              pagina += 1
+              time.sleep(2)
+
+          # PROTEÇÃO: se veio 0, NÃO zera o arquivo antigo
+          if len(atas) == 0:
+              print("ERRO: 0 atas - PNCP fora do ar. Mantendo atas.json antigo.")
+              exit(0)
 
           print(f"Buscando itens de {len(atas)} atas...")
           for i, ata in enumerate(atas):
               try:
                   url_itens = f"https://pncp.gov.br/api/consulta/v1/atas/{ata['_cnpj']}/{ata['_ano']}/{ata['_seq']}/itens"
-                  r = requests.get(url_itens, headers=headers, timeout=10)
-                  if r.status_code == 200:
-                      dados_itens = r.json()
-                      lista_itens = dados_itens.get("data", [])
+                  r = get_com_retry(url_itens, tentativas=2)
+                  if r and r.status_code == 200:
+                      lista_itens = r.json().get("data", [])
                       textos = []
                       for it in lista_itens[:50]:
                           desc = it.get("descricaoItem") or it.get("descricao") or ""
@@ -126,7 +125,6 @@ jobs:
                       ata["itensTexto"] = " | ".join(textos)[:5000]
                   if i % 50 == 0:
                       print(f"Itens {i}/{len(atas)}")
-                      time.sleep(0.3)
               except:
                   pass
 
@@ -137,7 +135,6 @@ jobs:
 
           with open("atas.json", "w", encoding="utf-8") as f:
               json.dump(atas, f, ensure_ascii=False, indent=2)
-
           print(f"TOTAL FINAL: {len(atas)} atas salvas")
           print(f"Prorrogadas: {sum(1 for x in atas if x['prorrogada'])}")
           PY
