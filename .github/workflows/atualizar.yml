@@ -19,6 +19,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Instalar dependências
+        run: pip install requests
+
       - name: Buscar Atas PNCP
         run: |
           cat > buscar.py << 'PY'
@@ -91,7 +94,6 @@ jobs:
                   break
 
           # BUSCA POR ITEM: busca itens de cada ata para achar "Papel A4" mesmo se não estiver no objeto
-          # Limitado para não ficar pesado demais
           print(f"Buscando itens de {len(atas)} atas...")
           for i, ata in enumerate(atas):
               try:
