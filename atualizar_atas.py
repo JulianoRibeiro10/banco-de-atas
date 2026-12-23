@@ -35,7 +35,7 @@ while pagina <= 10:
                 "orgao": item.get("orgaoEntidade", {}).get("razaoSocial", "") if isinstance(item.get("orgaoEntidade"), dict) else str(item.get("orgaoEntidade", "")),
                 "objeto": item.get("objeto", "")[:200],
                 "dataFim": fim[:10],
-                "link": f"https://pncp.gov.br/app/atas/{item.get('numeroControlePNCP', '')}",
+                "link": f"https://pncp.gov.br/app/atas/{item.get('numeroControlePNCP','').split('-')[0]}/{item.get('numeroControlePNCP','').split('/')[1].split('-')[0]}/{int(item.get('numeroControlePNCP','').split('-')[2].split('/')[0])}/{int(item.get('numeroControlePNCP','').split('-')[-1])}" if item.get('numeroControlePNCP') else "",
                 "numeroControle": item.get("numeroControlePNCP", "")
             })
         pagina += 1
