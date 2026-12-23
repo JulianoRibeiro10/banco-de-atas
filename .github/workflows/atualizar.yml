@@ -1,23 +1,135 @@
-name: Atualizar para PNCP
+name: Atualizar Atas
+
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '0 6 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests
-      - run: python atualizar_atas.py
-      - name: Salvar
+
+      - name: Buscar Atas PNCP
         run: |
-          git config user.name "bot-atas"
-          git config user.email "bot@atas.com"
+          cat > buscar.py << 'PY'
+          import requests, json, time
+          from datetime import datetime, date
+
+          hoje = date.today().isoformat()
+          atas = []
+          pagina = 1
+
+          # Busca atas vigentes - 10 paginas = até 5000 atas
+          while pagina <= 10:
+              url = "https://pncp.gov.br/api/consulta/v1/atas"
+              params = {
+                  "dataFinal": hoje,
+                  "pagina": pagina,
+                  "tamanhoPagina": 500
+              }
+              try:
+                  r = requests.get(url, params=params, timeout=30)
+                  dados = r.json()
+                  itens = dados.get("data", [])
+                  if not itens:
+                      break
+                  for a in itens:
+                      try:
+                          data_inicio = (a.get("dataAssinatura") or a.get("vigenciaInicio") or "")[:10]
+                          data_fim = (a.get("vigenciaFim") or "")[:10]
+                          if not data_fim or data_fim < hoje:
+                              continue
+
+                          # PRORROGADA: ARP original max 1 ano. Se passou de 365 dias, teve aditivo
+                          prorrogada = False
+                          try:
+                              d1 = datetime.strptime(data_inicio, "%Y-%m-%d").date()
+                              d2 = datetime.strptime(data_fim, "%Y-%m-%d").date()
+                              if (d2 - d1).days > 365:
+                                  prorrogada = True
+                          except:
+                              pass
+
+                          cnpj = a.get("cnpjOrgao") or ""
+                          ano = a.get("anoAta") or ""
+                          seq = a.get("numeroAta") or a.get("sequencialAta") or ""
+                          numero = a.get("numeroAta") or ""
+
+                          link = a.get("linkAta") or f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
+
+                          atas.append({
+                              "numero": str(numero),
+                              "objeto": (a.get("objetoContratacao") or a.get("objeto") or "")[:500],
+                              "orgao": a.get("nomeOrgao") or a.get("razaoSocialOrgao") or "",
+                              "dataInicio": data_inicio,
+                              "dataFim": data_fim,
+                              "adesao": "Permitida" if a.get("possibilidadeAdesao") else "Não informado",
+                              "link": link,
+                              "prorrogada": prorrogada,
+                              "itensTexto": "",
+                              "_cnpj": cnpj,
+                              "_ano": str(ano),
+                              "_seq": str(seq)
+                          })
+                      except Exception as e:
+                          continue
+                  print(f"Pagina {pagina}: {len(atas)} atas vigentes até agora")
+                  pagina += 1
+                  time.sleep(1)
+              except Exception as e:
+                  print(f"Erro pagina {pagina}: {e}")
+                  break
+
+          # BUSCA POR ITEM: busca itens de cada ata para achar "Papel A4" mesmo se não estiver no objeto
+          # Limitado para não ficar pesado demais
+          print(f"Buscando itens de {len(atas)} atas...")
+          for i, ata in enumerate(atas):
+              try:
+                  url_itens = f"https://pncp.gov.br/api/consulta/v1/atas/{ata['_cnpj']}/{ata['_ano']}/{ata['_seq']}/itens"
+                  r = requests.get(url_itens, timeout=10)
+                  if r.status_code == 200:
+                      dados_itens = r.json()
+                      lista_itens = dados_itens.get("data", [])
+                      textos = []
+                      for it in lista_itens[:50]:
+                          desc = it.get("descricaoItem") or it.get("descricao") or ""
+                          if desc:
+                              textos.append(desc)
+                      ata["itensTexto"] = " | ".join(textos)[:5000]
+                  if i % 50 == 0:
+                      print(f"Itens {i}/{len(atas)}")
+                      time.sleep(0.5)
+              except:
+                  pass
+
+          # Limpa campos internos
+          for ata in atas:
+              ata.pop("_cnpj", None)
+              ata.pop("_ano", None)
+              ata.pop("_seq", None)
+
+          with open("atas.json", "w", encoding="utf-8") as f:
+              json.dump(atas, f, ensure_ascii=False, indent=2)
+
+          print(f"TOTAL FINAL: {len(atas)} atas salvas")
+          print(f"Prorrogadas: {sum(1 for x in atas if x['prorrogada'])}")
+          PY
+          python buscar.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
           git add atas.json
-          git commit -m "Atualizacao automatica" || echo "Sem mudancas"
-          git pull --rebase || true
-          git push || (git pull --rebase && git push)
+          git commit -m "Atualizar atas" || echo "Sem mudanças"
+          git push
