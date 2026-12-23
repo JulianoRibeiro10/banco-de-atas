@@ -17,7 +17,7 @@ jobs:
         run: |
           git config user.name "bot-atas"
           git config user.email "bot@atas.com"
-          git pull --rebase origin main || true
           git add atas.json
           git commit -m "Atualizacao automatica" || echo "Sem mudancas"
-          git push || (git pull --rebase origin main && git push)
+          git pull --rebase || true
+          git push || (git pull --rebase && git push)
