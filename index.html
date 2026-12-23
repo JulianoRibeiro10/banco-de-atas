@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banco de Atas para Adesão | Carona</title>
+<style>
+  *{box-sizing:border-box} body{font-family:Inter,system-ui,Arial,sans-serif;background:#f1f5f9;margin:0;color:#0f172a}
+  header{background:#0f2a4a;color:#fff;padding:24px 20px} header h1{margin:0;font-size:26px} header p{opacity:.85;margin:6px 0 0}
+  .wrap{max-width:1200px;margin:0 auto;padding:20px}
+  .filters{background:#fff;border-radius:14px;padding:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  .filters input,.filters select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px}
+  .filters button{grid-column:span 4;background:#0f2a4a;color:#fff;border:0;padding:12px;border-radius:10px;font-weight:700;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin:20px 0;flex-wrap:wrap}
+  .tabs button{padding:10px 16px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;cursor:pointer;font-weight:600}
+  .tabs button.active{background:#0f2a4a;color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:#fff;border-radius:14px;padding:16px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  .badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+  .federal{background:#dbeafe;color:#1e40af}.estadual{background:#dcfce7;color:#166534}.consorcio{background:#fef9c3;color:#854d0e}.municipio{background:#fce7f3;color:#9d174d}
+  .vigente{background:#dcfce7;color:#166534}.prorrogada{background:#ffedd5;color:#9a3412}
+  .card h3{margin:10px 0 6px;font-size:17px}.card p{margin:4px 0;font-size:14px;color:#475569}
+  .card a{display:block;margin-top:12px;text-align:center;background:#16a34a;color:#fff;padding:10px;border-radius:10px;text-decoration:none;font-weight:700}
+  .count{margin:14px 0;color:#475569}
+  @media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.filters button{grid-column:span 2}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>🏛️ Banco de Atas para Adesão</h1><p>Atas vigentes e prorrogadas • Federal • Estadual • Consórcios • Municípios • Atualização automática</p></div></header>
+
+<div class="wrap">
+  <div class="filters">
+    <input id="busca" placeholder="🔍 Buscar por objeto, órgão, nº da ata, item...">
+    <select id="fonte"><option value="">Todas as Fontes</option><option value="FEDERAL">Federal - FNDE</option><option value="FEDERAL">Federal - Outros</option><option value="ESTADUAL">Estadual</option><option value="CONSORCIO">Consórcios</option><option value="MUNICIPIO">Municípios</option></select>
+    <select id="regiao"><option value="">Todas as Regiões</option><option value="Sul">Sul</option><option value="Sudeste">Sudeste</option><option value="Centro-Oeste">Centro-Oeste</option><option value="Nordeste">Nordeste</option><option value="Norte">Norte</option><option value="Nacional">Nacional</option></select>
+    <select id="objeto"><option value="">Todos os Objetos</option><option value="Merenda">Merenda / Alimentação</option><option value="Medicamento">Medicamentos</option><option value="Material">Material de Expediente</option><option value="Veículo">Veículos</option><option value="Informática">Informática</option><option value="Serviço">Serviços</option></select>
+    <button onclick="filtrar()">FILTRAR ATAS VIGENTES</button>
+  </div>
+
+  <div class="tabs">
+    <button class="active" onclick="setFonte('',this)">Todas</button>
+    <button onclick="setFonte('FEDERAL',this)">🇧🇷 Federal / FNDE</button>
+    <button onclick="setFonte('ESTADUAL',this)">🏛️ Estadual</button>
+    <button onclick="setFonte('CONSORCIO',this)">🤝 Consórcios</button>
+    <button onclick="setFonte('MUNICIPIO',this)">🏘️ Municípios</button>
+  </div>
+
+  <div class="count" id="count"></div>
+  <div class="grid" id="lista"></div>
+</div>
+
+<script>
+// CADASTRO DAS ATAS - Para atualizar, basta trocar a data de fim e o status
+// status: "VIGENTE" ou "PRORROGADA" | vencimento: AAAA-MM-DD
+const ATAS = [
+  {n:"ARP 012/2026", orgao:"FNDE - Fundo Nacional de Desenvolvimento da Educação", fonte:"FEDERAL", regiao:"Nacional", objeto:"Merenda", item:"Gêneros alimentícios - Merenda Escolar", estado:"Nacional", fim:"2027-06-30", status:"VIGENTE", link:"#"},
+  {n:"ARP 045/2026", orgao:"Governo do Estado do Paraná", fonte:"ESTADUAL", regiao:"Sul", objeto:"Medicamento", item:"Medicamentos da farmácia básica", estado:"PR", fim:"2027-03-15", status:"PRORROGADA", link:"#"},
+  {n:"ARP 008/2026", orgao:"CIMCATARINA - Consórcio Intermunicipal", fonte:"CONSORCIO", regiao:"Sul", objeto:"Material", item:"Material de expediente e limpeza", estado:"SC / PR", fim:"2026-12-31", status:"VIGENTE", link:"#"},
+  {n:"ARP 102/2026", orgao:"Prefeitura de Coronel Vivida - PR", fonte:"MUNICIPIO", regiao:"Sul", objeto:"Veículo", item:"Veículos utilitários / Caminhonete", estado:"PR", fim:"2027-09-10", status:"VIGENTE", link:"#"},
+  {n:"ARP 077/2025", orgao:"Prefeitura de Pato Branco - PR", fonte:"MUNICIPIO", regiao:"Sul", objeto:"Informática", item:"Computadores e notebooks", estado:"PR", fim:"2026-01-10", status:"VIGENTE", link:"#"}, // ESTA NÃO VAI APARECER - JÁ VENCEU
+  {n:"ARP 033/2026", orgao:"Consórcio Intermunicipal do Sudoeste", fonte:"CONSORCIO", regiao:"Sul", objeto:"Serviço", item:"Serviços de manutenção de iluminação pública", estado:"PR", fim:"2027-12-20", status:"PRORROGADA", link:"#"},
+];
+
+let fonteAtual = "";
+function setFonte(f, btn){ fonteAtual = f; document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); filtrar(); }
+
+function filtrar(){
+  const hoje = new Date(); hoje.setHours(0,0,0,0);
+  const busca = document.getElementById('busca').value.toLowerCase();
+  const fonteSel = document.getElementById('fonte').value;
+  const regiao = document.getElementById('regiao').value;
+  const objeto = document.getElementById('objeto').value;
+
+  // REGRA AUTOMÁTICA: só mostra se fim >= hoje E status vigente/prorrogada
+  const filtradas = ATAS.filter(a => {
+    const fim = new Date(a.fim + "T00:00:00");
+    if(fim < hoje) return false;
+    if(a.status !== "VIGENTE" && a.status !== "PRORROGADA") return false;
+    if(fonteAtual && a.fonte !== fonteAtual) return false;
+    if(fonteSel && a.fonte !== fonteSel) return false;
+    if(regiao && a.regiao !== regiao) return false;
+    if(objeto && a.objeto !== objeto) return false;
+    if(busca && !(a.n+" "+a.orgao+" "+a.item+" "+a.objeto).toLowerCase().includes(busca)) return false;
+    return true;
+  });
+
+  document.getElementById('count').innerHTML = `<b>${filtradas.length}</b> ata(s) vigente(s) encontrada(s) • Atualizado automaticamente em ${hoje.toLocaleDateString('pt-BR')}`;
+  document.getElementById('lista').innerHTML = filtradas.map(a => `
+    <div class="card">
+      <span class="badge ${a.fonte.toLowerCase()}">${a.fonte} ${a.fonte==='FEDERAL'?'• FNDE':''}</span>
+      <span class="badge ${a.status==='VIGENTE'?'vigente':'prorrogada'}">${a.status}</span>
+      <h3>${a.n} - ${a.item}</h3>
+      <p><b>Órgão:</b> ${a.orgao}</p>
+      <p><b>Região:</b> ${a.regiao} | <b>UF:</b> ${a.estado}</p>
+      <p><b>Vigência até:</b> ${new Date(a.fim+"T00:00:00").toLocaleDateString('pt-BR')}</p>
+      <a href="${a.link}" target="_blank">Ver Ata / Aderir →</a>
+    </div>`).join('') || '<p>Nenhuma ata vigente encontrada para esse filtro.</p>';
+}
+filtrar();
+</script>
+</body>
+</html>
