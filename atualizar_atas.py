@@ -1,8 +1,21 @@
 import requests
 import json
-from datetime import datetime, date
+from datetime import date, datetime
 
-# Busca atas no PNCP - últimos 30 dias, página por página
+def montar_link(controle):
+    # Ex: 06554869000164-1-000068/2025-000016 -> https://pncp.gov.br/app/atas/06554869000164/2025/68/16
+    try:
+        if not controle:
+            return ""
+        partes = controle.split("-")
+        cnpj = partes[0]
+        ano_seq = partes[2]  # 000068/2025
+        seq_contratacao, ano = ano_seq.split("/")
+        seq_ata = partes[3]
+        return f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{int(seq_contratacao)}/{int(seq_ata)}"
+    except:
+        return ""
+
 url_base = "https://pncp.gov.br/api/consulta/v1/atas"
 atas_validas = []
 pagina = 1
@@ -21,7 +34,6 @@ while pagina <= 10:
         if not itens:
             break
         for item in itens:
-            # Pega data de fim da vigência
             fim = item.get("dataFimVigencia") or item.get("vigenciaFim") or ""
             if fim:
                 try:
@@ -30,13 +42,19 @@ while pagina <= 10:
                         continue
                 except:
                     pass
+            controle = item.get("numeroControlePNCP", "")
+            orgao = item.get("orgaoEntidade", {})
+            if isinstance(orgao, dict):
+                nome_orgao = orgao.get("razaoSocial", "")
+            else:
+                nome_orgao = str(orgao)
             atas_validas.append({
                 "numero": item.get("numeroAta", ""),
-                "orgao": item.get("orgaoEntidade", {}).get("razaoSocial", "") if isinstance(item.get("orgaoEntidade"), dict) else str(item.get("orgaoEntidade", "")),
-                "objeto": item.get("objeto", "")[:200],
+                "orgao": nome_orgao,
+                "objeto": str(item.get("objeto", ""))[:200],
                 "dataFim": fim[:10],
-                "link": f"https://pncp.gov.br/app/atas/{item.get('numeroControlePNCP','').split('-')[0]}/{item.get('numeroControlePNCP','').split('/')[1].split('-')[0]}/{int(item.get('numeroControlePNCP','').split('-')[2].split('/')[0])}/{int(item.get('numeroControlePNCP','').split('-')[-1])}" if item.get('numeroControlePNCP') else "",
-                "numeroControle": item.get("numeroControlePNCP", "")
+                "link": montar_link(controle),
+                "numeroControle": controle
             })
         pagina += 1
     except Exception as e:
