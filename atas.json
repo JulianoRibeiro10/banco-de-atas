@@ -1,10 +1,965 @@
 [
   {
-    "numero": "PMJ-586",
-    "orgao": "",
-    "objeto": "",
-    "dataFim": "",
-    "link": "",
-    "numeroControle": ""
+    "numero": "45/2024",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE COSTA RICA-MS",
+    "objeto": "Registro de preco para futura e eventual contratacao de empresa especializada em hotelaria  localizada na cidade de Jales   SP  proximo ao Hospital do Amor   dentro de um raio de 2 km de distancia do hospital  para prestacao de servicos de hospedagem",
+    "dataFim": "2027-11-21",
+    "link": "https://pncp.gov.br/app/atas/13996218000190/2024/15/1",
+    "numeroControle": "13996218000190-1-000015/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "188",
+    "orgao": "MUNICIPIO DE CORONEL VIVIDA",
+    "objeto": "REGISTRO DE PRECOS PARA AQUISICAO DE COMBUSTIVEIS  ETANOL  GASOLINA COMUM   OLEO DIESEL S 500 E OLEO DIESEL S 10  PARA ABASTECIMENTO DE TODA A FROTA. EM REGIME DE COMODATO O TANQUE  BOMBA E FILTRO  PARA OLEO DIESEL S 10.",
+    "dataFim": "2027-01-26",
+    "link": "https://pncp.gov.br/app/atas/76995455000156/2024/116/1",
+    "numeroControle": "76995455000156-1-000116/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "189",
+    "orgao": "MUNICIPIO DE CORONEL VIVIDA",
+    "objeto": "REGISTRO DE PRECOS PARA AQUISICAO DE COMBUSTIVEIS  ETANOL  GASOLINA COMUM   OLEO DIESEL S 500 E OLEO DIESEL S 10  PARA ABASTECIMENTO DE TODA A FROTA. EM REGIME DE COMODATO O TANQUE  BOMBA E FILTRO  PARA OLEO DIESEL S 10.",
+    "dataFim": "2027-01-26",
+    "link": "https://pncp.gov.br/app/atas/76995455000156/2024/116/2",
+    "numeroControle": "76995455000156-1-000116/2024-000002",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00117",
+    "orgao": "COMANDO DO EXERCITO",
+    "objeto": "Registro de Preço para aquisição de medicamentos.",
+    "dataFim": "2925-11-29",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2024/20336/4",
+    "numeroControle": "00394452000103-1-020336/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "202411130003",
+    "orgao": "MUNICIPIO DE QUIXADA",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURAS E EVENTUAIS CONTRATAÇÕES DE SERVIÇOS DE EVENTOS POR OCASIÃO DE COMEMORAÇÕES, INAUGURAÇÕES, SOLENIDADES, DATAS COMEMORATIVAS DE INTERESSE PÚBLICO MUNICIPAL, SEMINÁRIOS, PALESTRAS, TREINAMENTOS, EVENTOS EM GERAL, COM FOR",
+    "dataFim": "2028-11-14",
+    "link": "https://pncp.gov.br/app/atas/23444748000189/2024/132/2",
+    "numeroControle": "23444748000189-1-000132/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "32",
+    "orgao": "MUNICIPIO DE CAXAMBU",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAIS AQUISIÇÕES DE MARMITEX, ATENDENDO AS NECESSIDADES DOS SETORES DA SECRETARIA DE MUNICIPAL DE OBRAS E SECRETARIA MUNICIPAL DE SAÚDE, CONFORME TERMO DE REFERÊNCIA E ESTUDO TÉCNICO PRELIMINAR, PARTES INTEGRANTES DO PRESE",
+    "dataFim": "2027-02-02",
+    "link": "https://pncp.gov.br/app/atas/18008870000172/2024/266/1",
+    "numeroControle": "18008870000172-1-000266/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "ARP.0002.01.2025.GOV.PROCAPE.PE",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
+    "dataFim": "2027-01-22",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2024/178/1",
+    "numeroControle": "11022597001597-1-000178/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "392",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "objeto": "Registro de preços para futura e eventual contratação de empresa especializada para aquisição de papel A4, para suprir as necessidade da Secretaria Municipal de Saúde de São Luís.",
+    "dataFim": "2027-12-11",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2024/202/1",
+    "numeroControle": "06307102000130-1-000202/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "39010",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição de Materiais De Informática",
+    "dataFim": "2027-12-16",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3029/10",
+    "numeroControle": "15126437000143-1-003029/2024-000010",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "61",
+    "orgao": "MUNICIPIO DE TIBAU",
+    "objeto": "Aquisição parcelada de medicamentos injetáveis para suprir as necessidades das UBS e Unidade Mista de Saúde Santa Terezinha.",
+    "dataFim": "2027-02-09",
+    "link": "https://pncp.gov.br/app/atas/01622882000190/2024/101/2",
+    "numeroControle": "01622882000190-1-000101/2024-000002",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "35",
+    "orgao": "CAMPO LARGO CAMARA MUNICIPAL",
+    "objeto": "Registro de Preços para futura e eventual aquisição de materiais de expediente para a Câmara Municipal de Campo Largo",
+    "dataFim": "2026-12-31",
+    "link": "https://pncp.gov.br/app/atas/01653199000110/2024/38/2",
+    "numeroControle": "01653199000110-1-000038/2024-000002",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00018",
+    "orgao": "CONSELHO REGIONAL DE ENFERMAGEM DE SC",
+    "objeto": "Aquisição de MATERIAIS DE EXPEDIENTE, DE COPA/COZINHA E DE GÊNEROS ALIMENTÍCIOS, para atender as necessidades do Conselho Regional de Enfermagem de Santa Catarina – Coren-SC.",
+    "dataFim": "2027-01-09",
+    "link": "https://pncp.gov.br/app/atas/75308106000156/2024/46/1",
+    "numeroControle": "75308106000156-1-000046/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00050",
+    "orgao": "COMANDO DO EXERCITO",
+    "objeto": "Eventual Aquisição de material de Acondicionamento e Embalagem ",
+    "dataFim": "2029-12-19",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2024/19315/1",
+    "numeroControle": "00394452000103-1-019315/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00017",
+    "orgao": "CONSELHO REGIONAL DE ENFERMAGEM DE SC",
+    "objeto": "Aquisição de MATERIAIS DE EXPEDIENTE, DE COPA/COZINHA E DE GÊNEROS ALIMENTÍCIOS, para atender as necessidades do Conselho Regional de Enfermagem de Santa Catarina – Coren-SC.",
+    "dataFim": "2027-01-09",
+    "link": "https://pncp.gov.br/app/atas/75308106000156/2024/46/2",
+    "numeroControle": "75308106000156-1-000046/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "465",
+    "orgao": "MUNICIPIO DE PALMITAL",
+    "objeto": "CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICO DE MANUTENCAO DE IMPRESSORAS  COM PROPOSITO DE ATENDER NECESSIDADES DOS DEPARTAMENTOS DO MUNICIPIO DE PALMITAL   SP",
+    "dataFim": "2027-01-02",
+    "link": "https://pncp.gov.br/app/atas/44543981000199/2024/415/1",
+    "numeroControle": "44543981000199-1-000415/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "01711",
+    "orgao": "MINISTERIO DA SAUDE",
+    "objeto": "Retificação de quantitativo da IRP 26/2024",
+    "dataFim": "2026-12-28",
+    "link": "https://pncp.gov.br/app/atas/00394544000185/2024/1494/20",
+    "numeroControle": "00394544000185-1-001494/2024-000020",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00175",
+    "orgao": "TRIBUNAL SUPERIOR ELEITORAL",
+    "objeto": "Registro de Preço visando a eventual contratação de licenciamento permanente do software de sistema operacional Microsoft Windows Server 2022, licenças de acesso cliente e de acesso cliente via área de trabalho remota.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00509018000113/2024/3835/1",
+    "numeroControle": "00509018000113-1-003835/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "231",
+    "orgao": "MUNICIPIO DE ASSIS CHATEAUBRIAND",
+    "objeto": "aquisicao de materiais de expedientes e escolares para a manutencao das Secretarias e Departamentos do Municipio de Assis Chateaubriand   Parana",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/76208479000118/2024/71/18",
+    "numeroControle": "76208479000118-1-000071/2024-000018",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00009",
+    "orgao": "COMANDO DA MARINHA",
+    "objeto": "Registro de Preços para eventual Contratação de empresa especializada na prestação de serviços, sob demanda, de manutenção predial corretiva e preventiva, de acordo com tabela de Itens de serviços necessários descritos no Apêndice II, do Termo de Ref",
+    "dataFim": "2026-12-29",
+    "link": "https://pncp.gov.br/app/atas/00394502000144/2024/9388/3",
+    "numeroControle": "00394502000144-1-009388/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00010",
+    "orgao": "COMANDO DA MARINHA",
+    "objeto": "Registro de Preços para eventual Contratação de empresa especializada na prestação de serviços, sob demanda, de manutenção predial corretiva e preventiva, de acordo com tabela de Itens de serviços necessários descritos no Apêndice II, do Termo de Ref",
+    "dataFim": "2026-12-29",
+    "link": "https://pncp.gov.br/app/atas/00394502000144/2024/9388/4",
+    "numeroControle": "00394502000144-1-009388/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00047",
+    "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+    "objeto": "Aquisição de munição comum/operacional e de treinamento",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394494000136/2024/1233/1",
+    "numeroControle": "00394494000136-1-001233/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "90079",
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO SUL DE MINAS GERAIS",
+    "objeto": "Registro de preços para eventual aquisição de materiais gráficos",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/10648539000105/2024/271/13",
+    "numeroControle": "10648539000105-1-000271/2024-000013",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00069",
+    "orgao": "COMANDO DO EXERCITO",
+    "objeto": "Aquisição de material de intendência (equipamentos)",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2023/15231/21",
+    "numeroControle": "00394452000103-1-015231/2023-000021",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00117",
+    "orgao": "PRESIDENCIA DA REPUBLICA",
+    "objeto": "Registro de Preços para fornecimento de equipamentos audiovisuais, com garantia on-site, serviço de instalação, configuração e treinamento",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394411000109/2024/207/1",
+    "numeroControle": "00394411000109-1-000207/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "90086",
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO SUL DE MINAS GERAIS",
+    "objeto": "Registro de preços para eventual aquisição de materiais gráficos",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/10648539000105/2024/271/16",
+    "numeroControle": "10648539000105-1-000271/2024-000016",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "90089",
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO SUL DE MINAS GERAIS",
+    "objeto": "Registro de preços para eventual aquisição de materiais gráficos",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/10648539000105/2024/271/17",
+    "numeroControle": "10648539000105-1-000271/2024-000017",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "0187/2024/296100-01",
+    "orgao": "ESTADO DO RIO DE JANEIRO",
+    "objeto": "O presente termo de referência tem por objetivo estabelecer as condições para fornecimento do(s) medicamento/insumo(s) listado(s) no item IV através do Pregão Eletrônico para Registro de Preços, visando suprir as necessidades da Assessoria de Atendim",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/42498600000171/2024/7183/1",
+    "numeroControle": "42498600000171-1-007183/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00243",
+    "orgao": "COMANDO DA MARINHA",
+    "objeto": "Eventual aquisição de GÊNEROS ALIMENTÍCIOS (padaria, temperos, engarrafados, grãos, cereais, frutas e verduras) e DESCARTÁVEIS, para atender às demandas do Centro de Intendência da Marinha em Belém e de suas Organizações Militares Apoiadas.",
+    "dataFim": "2027-01-22",
+    "link": "https://pncp.gov.br/app/atas/00394502000144/2024/16663/13",
+    "numeroControle": "00394502000144-1-016663/2024-000013",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "0154/2024/296100-01",
+    "orgao": "ESTADO DO RIO DE JANEIRO",
+    "objeto": "O presente termo de referência tem por objetivo estabelecer as condições para fornecimento do(s) medicamento/insumo(s) listado(s) no item IV através do Pregão Eletrônico para Registro de Preços, visando suprir as necessidades da Assessoria de Atendim",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/42498600000171/2024/6285/1",
+    "numeroControle": "42498600000171-1-006285/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00010",
+    "orgao": "COMANDO DA MARINHA",
+    "objeto": "Contratação de serviços para manutenções preventivas, preditivas e correticas nos equipamentos dos Navios-Patrulha classe \"Grajaú\".",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394502000144/2024/17317/1",
+    "numeroControle": "00394502000144-1-017317/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00008",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS COMUNS DE ENGENHARIA PARA EXECUÇÃO DE PASSAGENS MOLHADAS PARA ATENDIMENTO DE DEMANDAS DO DNOCS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas, Bahia, Ceará, Minas Gerais, Para",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/67/2",
+    "numeroControle": "00043711000143-1-000067/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00009",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS COMUNS DE ENGENHARIA PARA EXECUÇÃO DE PASSAGENS MOLHADAS PARA ATENDIMENTO DE DEMANDAS DO DNOCS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas, Bahia, Ceará, Minas Gerais, Para",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/67/3",
+    "numeroControle": "00043711000143-1-000067/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00010",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS COMUNS DE ENGENHARIA PARA EXECUÇÃO DE PASSAGENS MOLHADAS PARA ATENDIMENTO DE DEMANDAS DO DNOCS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas, Bahia, Ceará, Minas Gerais, Para",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/67/4",
+    "numeroControle": "00043711000143-1-000067/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00012",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS COMUNS DE ENGENHARIA PARA EXECUÇÃO DE PASSAGENS MOLHADAS PARA ATENDIMENTO DE DEMANDAS DO DNOCS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas, Bahia, Ceará, Minas Gerais, Para",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/67/5",
+    "numeroControle": "00043711000143-1-000067/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00153",
+    "orgao": "COMANDO DO EXERCITO",
+    "objeto": "Aquisição de material médico-hospitalar e cirúrgico da categoria ENFERMAGEM IV para as Organizações Militares de Saúde subordinadas à 1ª Região Militar.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2024/13164/5",
+    "numeroControle": "00394452000103-1-013164/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00640",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição Centralizada de Materiais Hospitalares de Uso Geral  para o Complexo Hospitalar da UFRJ / Ebserh.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3084/27",
+    "numeroControle": "15126437000143-1-003084/2024-000027",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00635",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição de Aparelho de Raios-x Móvel Digital conforme condições e quantidades destinadas aos Hospitais Universitários Federais da Empresa Brasileira de Serviços Hospitalares (Ebserh), pelo prazo de 12 (doze) meses, no âmbito do Programa de Reestrut",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3536/1",
+    "numeroControle": "15126437000143-1-003536/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00566",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição Centralizada de Materiais Hospitalares de Uso Geral  para o Complexo Hospitalar da UFRJ / Ebserh.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3084/28",
+    "numeroControle": "15126437000143-1-003084/2024-000028",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "234",
+    "orgao": "MUNICIPIO DE ASSIS CHATEAUBRIAND",
+    "objeto": "aquisicao de materiais de expedientes e escolares para a manutencao das Secretarias e Departamentos do Municipio de Assis Chateaubriand   Parana",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/76208479000118/2024/71/21",
+    "numeroControle": "76208479000118-1-000071/2024-000021",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00534",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição Centralizada de Materiais Diversos (Expediente, Organização, dentre outros), por meio de Sistema de Registro de Preços - SRP, com o objetivo de atender prioritariamente o Complexo Hospitalar da UFRJ, com possibilidade de assistir aos demais",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3162/9",
+    "numeroControle": "15126437000143-1-003162/2024-000009",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00044",
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO,CIENCIA E TECNOLOGIA DO PARA",
+    "objeto": "Aquisição de materiais de consumo para manutenção predial em atendimento a demanda de Coordenação de Serviços do Campus Castanhal.                 ",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/10763998000130/2024/69/3",
+    "numeroControle": "10763998000130-1-000069/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "01170",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Relançamento do PE 90016/2024 - aquisição, em regime de consignação, de órteses, próteses e materiais especiais para o HC-UFMG/EBSERH.",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3169/5",
+    "numeroControle": "15126437000143-1-003169/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "32",
+    "orgao": "FUNDACAO DE SAUDE PUBLICA DE SAO SEBASTIAO - O S",
+    "objeto": "REGISTRO DE PRECOS PARA AQUISICAO DE MATERIAIS DE MANUTENCAO PREDIAL PARA UTILIZACAO EM PEQUENOS REPAROS E CONSERVACAO DA SEDE ADMINISTRATIVA E UNIDADES DE SAUDE GERIDAS PELA FUNDACAO DE SAUDE PUBLICA DE SAO SEBASTIAO.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/19843891000176/2024/28/1",
+    "numeroControle": "19843891000176-1-000028/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "34",
+    "orgao": "FUNDACAO DE SAUDE PUBLICA DE SAO SEBASTIAO - O S",
+    "objeto": "REGISTRO DE PRECOS PARA AQUISICAO DE MATERIAIS DE MANUTENCAO PREDIAL PARA UTILIZACAO EM PEQUENOS REPAROS E CONSERVACAO DA SEDE ADMINISTRATIVA E UNIDADES DE SAUDE GERIDAS PELA FUNDACAO DE SAUDE PUBLICA DE SAO SEBASTIAO.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/19843891000176/2024/28/2",
+    "numeroControle": "19843891000176-1-000028/2024-000002",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "36",
+    "orgao": "FUNDACAO DE SAUDE PUBLICA DE SAO SEBASTIAO - O S",
+    "objeto": "REGISTRO DE PRECOS PARA AQUISICAO DE MATERIAIS DE MANUTENCAO PREDIAL PARA UTILIZACAO EM PEQUENOS REPAROS E CONSERVACAO DA SEDE ADMINISTRATIVA E UNIDADES DE SAUDE GERIDAS PELA FUNDACAO DE SAUDE PUBLICA DE SAO SEBASTIAO.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/19843891000176/2024/28/6",
+    "numeroControle": "19843891000176-1-000028/2024-000006",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "096/2024-5-13-7-15-14-6",
+    "orgao": "MUNICIPIO DE LEME",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CARNES E CONDIMENTOS PARA AS SECRETARIAS MUNICIPAIS E SUAS UNIDADES OPERACIONAIS.",
+    "dataFim": "2027-01-02",
+    "link": "https://pncp.gov.br/app/atas/46362661000168/2024/2271/2",
+    "numeroControle": "46362661000168-1-002271/2024-000002",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00528",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição de material de expediente: caneta, papel, cartolina , pasta classificadora, régua, pilha, lápis , borracha, entre outros",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/1397/12",
+    "numeroControle": "15126437000143-1-001397/2024-000012",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00534",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição de material de expediente: caneta, papel, cartolina , pasta classificadora, régua, pilha, lápis , borracha, entre outros",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/1397/15",
+    "numeroControle": "15126437000143-1-001397/2024-000015",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00058",
+    "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+    "objeto": "Aquisição de equipamentos de automação para processamento de amostras de material biológico de condenados, e insumos  para a quantificação e amplificação de STRs de amostras dos Laboratórios de Genética Forense das Unidades da Federação da Rede Integ",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00394494000136/2024/1407/2",
+    "numeroControle": "00394494000136-1-001407/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "0185/2024/296100-01",
+    "orgao": "ESTADO DO RIO DE JANEIRO",
+    "objeto": "Aquisição de insumos nutricionais TROPHIC BASIC (Enteral com baixo teor de gordura saturada e um mix exclusivo de proteínas) , GAC MED B (Fórmula concentrada de aminoácidos essenciais isenta de lisina e baixa em triptofano) e ALBUMINA PÓ (Suplemento ",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/42498600000171/2024/6411/2",
+    "numeroControle": "42498600000171-1-006411/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00700",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/1",
+    "numeroControle": "15126437000143-1-003439/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "0127/2024/296100-01",
+    "orgao": "ESTADO DO RIO DE JANEIRO",
+    "objeto": "AQUISIÇÃO DE MEDICAMENTOS.",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/42498600000171/2024/5499/1",
+    "numeroControle": "42498600000171-1-005499/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00115",
+    "orgao": "MINISTERIO DA AGRICULTURA, PECUARIA E ABASTECIMENTO",
+    "objeto": "Aquisição de materiais permanentes para atender o Laboratório Federal de Defesa Agropecuária em Minas Gerais (LFDA-MG).",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00396895000125/2024/567/3",
+    "numeroControle": "00396895000125-1-000567/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00054",
+    "orgao": "COMANDO DA MARINHA",
+    "objeto": "O atual objeto diz respeito a eventual e futura aquisição de materiais para manutenção das instalações prediais localizados no Complexo Naval de Val de Cães (CNVC) e Vilas Navais Espadarte, Albatroz e Veleiro.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394502000144/2024/10379/3",
+    "numeroControle": "00394502000144-1-010379/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "0178/2024/296100-01",
+    "orgao": "ESTADO DO RIO DE JANEIRO",
+    "objeto": "O presente termo de referência tem por objetivo estabelecer as condições para fornecimento do(s) medicamento/insumo(s) listado(s) no item IV através do Pregão Eletrônico para Registro de Preços, visando suprir as necessidades da Assessoria de Atendim",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/42498600000171/2024/7184/1",
+    "numeroControle": "42498600000171-1-007184/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00003",
+    "orgao": "MINISTERIO PUBLICO DA UNIAO",
+    "objeto": "Aquisição de equipamentos operacionais e acessórios de suporte às operações de segurança para treinamento e para o cumprimento de diligências e outras missões de segurança.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/26989715000102/2024/2084/4",
+    "numeroControle": "26989715000102-1-002084/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "673",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/1",
+    "numeroControle": "07954605000160-1-000528/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "674",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/2",
+    "numeroControle": "07954605000160-1-000528/2024-000002",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "676",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/3",
+    "numeroControle": "07954605000160-1-000528/2024-000003",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "677",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/4",
+    "numeroControle": "07954605000160-1-000528/2024-000004",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "678",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/5",
+    "numeroControle": "07954605000160-1-000528/2024-000005",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "679",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/6",
+    "numeroControle": "07954605000160-1-000528/2024-000006",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "680",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/7",
+    "numeroControle": "07954605000160-1-000528/2024-000007",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "681",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/8",
+    "numeroControle": "07954605000160-1-000528/2024-000008",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "687",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/9",
+    "numeroControle": "07954605000160-1-000528/2024-000009",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "675",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "objeto": "AQUISIÇÃO DE GENEROS ALIMENTÍCIOS NÃO PERECÍVEIS - FARINÁCEOS E LEITE",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/528/10",
+    "numeroControle": "07954605000160-1-000528/2024-000010",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "1563",
+    "orgao": "SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES",
+    "objeto": "AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):\n0890-MATERIAIS P/HIGIENE PESSOAL/PROFILAXIA;",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/87958658000199/2024/890/5",
+    "numeroControle": "87958658000199-1-000890/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "120",
+    "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
+    "objeto": "REGISTRO DE PREÇOS PARA A FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL (EPI), objetivando atender as necessidades de diversas Secretarias Municipais do Município de Palmeira dos Índios, Estado de Alagoas, nos termos da tabela ab",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/12356879000198/2024/69/10",
+    "numeroControle": "12356879000198-1-000069/2024-000010",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "125",
+    "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
+    "objeto": "REGISTRO DE PREÇOS PARA A FUTURA E EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL (EPI), objetivando atender as necessidades de diversas Secretarias Municipais do Município de Palmeira dos Índios, Estado de Alagoas, nos termos da tabela ab",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/12356879000198/2024/69/11",
+    "numeroControle": "12356879000198-1-000069/2024-000011",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "1599",
+    "orgao": "SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES",
+    "objeto": "AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):\n0400-EQUIPAMENTOS/COMPONENTES/ACESSORIOS P/TELEFONIA;0405-EQUIPAMENTOS/COMPONENTES/ACESSORIOS P/MEDICAO;0420-COMPONENTES P/EQUIPAMENTOS ELETRICOS/ELETRONICOS/ TECNOLOGIA;",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/87958658000199/2024/1023/2",
+    "numeroControle": "87958658000199-1-001023/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00013",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DOS SERVIÇOS COMUNS DE ENGENHARIA PARA PAVIMENTAÇÃO EM BLOCO DE CONCRETO INTERTRAVADO (BLOQUETE), EM VIAS URBANAS E/OU RURAIS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas,",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/63/1",
+    "numeroControle": "00043711000143-1-000063/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00015",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DOS SERVIÇOS COMUNS DE ENGENHARIA PARA PAVIMENTAÇÃO EM BLOCO DE CONCRETO INTERTRAVADO (BLOQUETE), EM VIAS URBANAS E/OU RURAIS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas,",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/63/3",
+    "numeroControle": "00043711000143-1-000063/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00017",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DOS SERVIÇOS COMUNS DE ENGENHARIA PARA PAVIMENTAÇÃO EM BLOCO DE CONCRETO INTERTRAVADO (BLOQUETE), EM VIAS URBANAS E/OU RURAIS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas,",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/63/4",
+    "numeroControle": "00043711000143-1-000063/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00018",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DOS SERVIÇOS COMUNS DE ENGENHARIA PARA PAVIMENTAÇÃO EM BLOCO DE CONCRETO INTERTRAVADO (BLOQUETE), EM VIAS URBANAS E/OU RURAIS, EM DIVERSOS MUNICÍPIOS INSERIDOS NA ÁREA DE ATUAÇÃO DO DNOCS (Alagoas,",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00043711000143/2024/63/5",
+    "numeroControle": "00043711000143-1-000063/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00686",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/2",
+    "numeroControle": "15126437000143-1-003439/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "101",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE QUISSAMA",
+    "objeto": "SERVICO MEDICO HOSPITALAR  ODONTOLOGICOS E LABORATORIAL",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/11892333000199/2024/5/1",
+    "numeroControle": "11892333000199-1-000005/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00688",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/3",
+    "numeroControle": "15126437000143-1-003439/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00692",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/4",
+    "numeroControle": "15126437000143-1-003439/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00694",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/5",
+    "numeroControle": "15126437000143-1-003439/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00695",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/6",
+    "numeroControle": "15126437000143-1-003439/2024-000006",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00696",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência a aquisição de Equipamentos Médicos Hospitalares para suprir a demanda do Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU/EBSERH), além da demanda do novo bloco 8DJU que será inaugur",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3439/7",
+    "numeroControle": "15126437000143-1-003439/2024-000007",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "1611",
+    "orgao": "SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES",
+    "objeto": "AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):\n0515-EQUIPAMENTOS/MATERIAIS DE SEGURANCA E PROTECAO - FARDAMENTO BRIGADA MILITAR;",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/87958658000199/2024/210/2",
+    "numeroControle": "87958658000199-1-000210/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00059",
+    "orgao": "MINISTERIO PUBLICO DA UNIAO",
+    "objeto": "Registro de Preços para eventual aquisição de tapetes.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/26989715000102/2024/2337/1",
+    "numeroControle": "26989715000102-1-002337/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00048",
+    "orgao": "MINISTERIO DA SAUDE",
+    "objeto": "Aquisição de bens de consumo (insumos laboratoriais), originada da DFD342/2023,  nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/00394544000185/2024/2099/4",
+    "numeroControle": "00394544000185-1-002099/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00078",
+    "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+    "objeto": "Registro de Preços para aquisição de Equipamentos de Armazenamento de Dados",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00394494000136/2024/1265/1",
+    "numeroControle": "00394494000136-1-001265/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00089",
+    "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+    "objeto": "Aquisição de equipamentos de automação para processamento de amostras de material biológico de condenados, e insumos  para a quantificação e amplificação de STRs de amostras dos Laboratórios de Genética Forense das Unidades da Federação da Rede Integ",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00394494000136/2024/1407/3",
+    "numeroControle": "00394494000136-1-001407/2024-000003",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00007",
+    "orgao": "MINISTERIO PUBLICO DA UNIAO",
+    "objeto": "Fornecimento, através do Sistema de Registro de Preços, de aparelhos de ar condicionado para atender as necessidades da Procuradoria Regional da República da 1ª Região (PRR1), da Escola Superior do Ministério Público da União (ESMPU), da Procuradoria",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/26989715000102/2024/2435/1",
+    "numeroControle": "26989715000102-1-002435/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00008",
+    "orgao": "MINISTERIO PUBLICO DA UNIAO",
+    "objeto": "Fornecimento, através do Sistema de Registro de Preços, de aparelhos de ar condicionado para atender as necessidades da Procuradoria Regional da República da 1ª Região (PRR1), da Escola Superior do Ministério Público da União (ESMPU), da Procuradoria",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/26989715000102/2024/2435/2",
+    "numeroControle": "26989715000102-1-002435/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00010",
+    "orgao": "MINISTERIO PUBLICO DA UNIAO",
+    "objeto": "Fornecimento, através do Sistema de Registro de Preços, de aparelhos de ar condicionado para atender as necessidades da Procuradoria Regional da República da 1ª Região (PRR1), da Escola Superior do Ministério Público da União (ESMPU), da Procuradoria",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/26989715000102/2024/2435/4",
+    "numeroControle": "26989715000102-1-002435/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "492",
+    "orgao": "MUNICIPIO DE BIRIGUI",
+    "objeto": "Registro de preços para prestação de serviços de limpeza e desobstrução da rede de esgoto - setor de manutenção da rede de esgoto da Secretaria de Meio Ambiente",
+    "dataFim": "2026-12-23",
+    "link": "https://pncp.gov.br/app/atas/46151718000180/2024/507/1",
+    "numeroControle": "46151718000180-1-000507/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00159",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição de Equipamentos Médicos para Monitorização e Suporte à Vida",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/2900/7",
+    "numeroControle": "15126437000143-1-002900/2024-000007",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00842",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição de combustíveis para abastecer a frota de veículos, os geradores de energia e demais necessidades do Hospital Universitário de Brasília/HUB referente ao Pregão 86/2024",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3644/1",
+    "numeroControle": "15126437000143-1-003644/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00159",
+    "orgao": "COMANDO DO EXERCITO",
+    "objeto": "Aquisição de material médico-hospitalar e cirúrgico da categoria ENFERMAGEM IV para as Organizações Militares de Saúde subordinadas à 1ª Região Militar.",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2024/13164/7",
+    "numeroControle": "00394452000103-1-013164/2024-000007",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00058",
+    "orgao": "UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARA - UNIFESSPA",
+    "objeto": "Registro de preços para aquisição de switches de acesso, nos termos da  tabela abaixo,  e  conforme descrição detalhada na especificação técnica anexo deste documento, bem como das  condições e exigências estabelecidas neste instrumento",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/18657063000180/2024/30/1",
+    "numeroControle": "18657063000180-1-000030/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00639",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição Centralizada de Materiais Hospitalares de Uso Geral  para o Complexo Hospitalar da UFRJ / Ebserh.",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3084/31",
+    "numeroControle": "15126437000143-1-003084/2024-000031",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00638",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição Centralizada de Materiais Hospitalares de Uso Geral  para o Complexo Hospitalar da UFRJ / Ebserh.",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3084/32",
+    "numeroControle": "15126437000143-1-003084/2024-000032",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "57",
+    "orgao": "MUNICIPIO DE BOM PRINCIPIO",
+    "objeto": "FORNECIMENTO DE ÓLEO DIESEL",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/90873787000199/2024/2727/1",
+    "numeroControle": "90873787000199-1-002727/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00019",
+    "orgao": "MINISTERIO DA CIENCIA, TECNOLOGIA E INOVACOES",
+    "objeto": "Aquisição de produtos para Alimentação Humana",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/01263896000164/2024/993/1",
+    "numeroControle": "01263896000164-1-000993/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00586",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Aquisição Centralizada de Materiais Hospitalares de Uso Geral  para o Complexo Hospitalar da UFRJ / Ebserh.",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3084/33",
+    "numeroControle": "15126437000143-1-003084/2024-000033",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "79",
+    "orgao": "MUNICIPIO DE PRINCESA",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE PEÇAS GENUÍNAS (LINHA DE MONTAGEM) PARA AS COLHEDORAS DE FORRAGENS/ENSILADEIRAS DA MARCA NOGUEIRA, MODELO 1000 POWER (PM 5398, PM 5399, PM5400 E PM 5401) UTILIZADAS NA SECRETARIA DE AGRICULTURA D",
+    "dataFim": "2026-12-30",
+    "link": "https://pncp.gov.br/app/atas/01612836000100/2024/139/1",
+    "numeroControle": "01612836000100-1-000139/2024-000001",
+    "adesao": "Não informado"
+  },
+  {
+    "numero": "00007",
+    "orgao": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+    "objeto": "Registro de preço visando a eventual aquisição de mobiliário",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/00508903000188/2024/2724/1",
+    "numeroControle": "00508903000188-1-002724/2024-000001",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00605",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência (TR) a escolha da proposta mais vantajosa para aquisição de  INSUMOS PARA O SERVIÇO DE HEMODINÂMICA com fornecimento em regime de consignação e comodato, a fim de abastecer o Complexo Hospitalar da Uni",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3506/2",
+    "numeroControle": "15126437000143-1-003506/2024-000002",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00607",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência (TR) a escolha da proposta mais vantajosa para aquisição de  INSUMOS PARA O SERVIÇO DE HEMODINÂMICA com fornecimento em regime de consignação e comodato, a fim de abastecer o Complexo Hospitalar da Uni",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3506/4",
+    "numeroControle": "15126437000143-1-003506/2024-000004",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00609",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência (TR) a escolha da proposta mais vantajosa para aquisição de  INSUMOS PARA O SERVIÇO DE HEMODINÂMICA com fornecimento em regime de consignação e comodato, a fim de abastecer o Complexo Hospitalar da Uni",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3506/5",
+    "numeroControle": "15126437000143-1-003506/2024-000005",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00610",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência (TR) a escolha da proposta mais vantajosa para aquisição de  INSUMOS PARA O SERVIÇO DE HEMODINÂMICA com fornecimento em regime de consignação e comodato, a fim de abastecer o Complexo Hospitalar da Uni",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3506/6",
+    "numeroControle": "15126437000143-1-003506/2024-000006",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00612",
+    "orgao": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+    "objeto": "Constitui objeto do presente Termo de Referência (TR) a escolha da proposta mais vantajosa para aquisição de  INSUMOS PARA O SERVIÇO DE HEMODINÂMICA com fornecimento em regime de consignação e comodato, a fim de abastecer o Complexo Hospitalar da Uni",
+    "dataFim": "2026-12-26",
+    "link": "https://pncp.gov.br/app/atas/15126437000143/2024/3506/8",
+    "numeroControle": "15126437000143-1-003506/2024-000008",
+    "adesao": "Sim"
+  },
+  {
+    "numero": "00073",
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE SAO PAULO",
+    "objeto": "Registro de Preços, para eventual fornecimento de acervo bibliográfico nacional técnico de nível médio, organizados e elaborados por eixo tecnológico, de acordo com o Catálogo Nacional dos Cursos Técnicos (CNCT), com variedades de títulos por eixos t",
+    "dataFim": "2026-12-24",
+    "link": "https://pncp.gov.br/app/atas/10882594000165/2024/656/1",
+    "numeroControle": "10882594000165-1-000656/2024-000001",
+    "adesao": "Sim"
   }
 ]
