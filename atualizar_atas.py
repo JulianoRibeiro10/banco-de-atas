@@ -1,62 +1,62 @@
 import requests
 import json
-from datetime import date, datetime
+from datetime import date, timedelta, datetime
 
 def montar_link(controle):
-    # Ex: 06554869000164-1-000068/2025-000016 -> https://pncp.gov.br/app/atas/06554869000164/2025/68/16
     try:
         if not controle:
             return ""
         partes = controle.split("-")
         cnpj = partes[0]
-        ano_seq = partes[2]  # 000068/2025
-        seq_contratacao, ano = ano_seq.split("/")
+        seq_ano = partes[2]  # 000068/2025
+        seq_contratacao, ano = seq_ano.split("/")
         seq_ata = partes[3]
         return f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{int(seq_contratacao)}/{int(seq_ata)}"
     except:
         return ""
 
+hoje = date.today()
+amanha_ano = hoje + timedelta(days=365)
+# Formato que o PNCP exige: AAAAMMDD
+data_inicial = hoje.strftime("%Y%m%d")
+data_final = amanha_ano.strftime("%Y%m%d")
+
 url_base = "https://pncp.gov.br/api/consulta/v1/atas"
 atas_validas = []
-pagina = 1
 
-while pagina <= 10:
+for pagina in range(1, 6):
     params = {
         "pagina": pagina,
-        "tamanhoPagina": 100,
-        "dataInicial": "2025-01-01",
-        "dataFinal": date.today().strftime("%Y-%m-%d")
+        "tamanhoPagina": 50,
+        "dataInicial": data_inicial,
+        "dataFinal": data_final
     }
     try:
         r = requests.get(url_base, params=params, timeout=30)
         dados = r.json()
         itens = dados.get("data", [])
+        print(f"Pagina {pagina}: {len(itens)} atas")
         if not itens:
             break
         for item in itens:
-            fim = item.get("dataFimVigencia") or item.get("vigenciaFim") or ""
+            fim = item.get("dataVigenciaFim") or item.get("dataFimVigencia") or ""
+            # So vigentes
             if fim:
                 try:
                     data_fim = datetime.strptime(fim[:10], "%Y-%m-%d").date()
-                    if data_fim < date.today():
+                    if data_fim < hoje:
                         continue
                 except:
                     pass
-            controle = item.get("numeroControlePNCP", "")
-            orgao = item.get("orgaoEntidade", {})
-            if isinstance(orgao, dict):
-                nome_orgao = orgao.get("razaoSocial", "")
-            else:
-                nome_orgao = str(orgao)
+            controle = item.get("numeroControle") or item.get("numeroControlePNCP") or ""
             atas_validas.append({
-                "numero": item.get("numeroAta", ""),
-                "orgao": nome_orgao,
-                "objeto": str(item.get("objeto", ""))[:200],
+                "numero": item.get("numeroAtaRegistroPreco") or item.get("numeroAta") or "",
+                "orgao": item.get("orgaoCompra") or item.get("nomeOrgao") or "",
+                "objeto": str(item.get("objetoCompra") or item.get("objeto") or "")[:250],
                 "dataFim": fim[:10],
                 "link": montar_link(controle),
                 "numeroControle": controle
             })
-        pagina += 1
     except Exception as e:
         print("Erro:", e)
         break
