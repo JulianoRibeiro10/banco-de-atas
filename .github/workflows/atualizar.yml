@@ -29,10 +29,11 @@ jobs:
           from datetime import datetime, date, timedelta
 
           hoje = date.today()
-          # Formato PNCP: AAAAMMDD, max 365 dias
+          # Para pegar só VIGENTES hoje: busca o dia de hoje
           hoje_str = hoje.strftime("%Y%m%d")
-          data_inicial = (hoje - timedelta(days=365)).strftime("%Y%m%d")
           hoje_iso = hoje.isoformat()
+          # Amanhã para garantir que pega o dia cheio
+          amanha_str = (hoje + timedelta(days=1)).strftime("%Y%m%d")
 
           headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
           session = requests.Session()
@@ -44,7 +45,7 @@ jobs:
                       r = session.get(url, params=params, timeout=60)
                       if r.status_code == 200:
                           return r
-                      print(f"Tentativa {t+1} status {r.status_code} - {r.text[:300]}")
+                      print(f"Tentativa {t+1} status {r.status_code}")
                   except Exception as e:
                       print(f"Tentativa {t+1} erro: {e}")
                   time.sleep(5)
@@ -52,12 +53,12 @@ jobs:
 
           atas = []
           pagina = 1
-          while pagina <= 20:
+          while pagina <= 30:
               url = "https://pncp.gov.br/api/consulta/v1/atas"
-              params = {"dataInicial": data_inicial, "dataFinal": hoje_str, "pagina": pagina, "tamanhoPagina": 50}
+              params = {"dataInicial": hoje_str, "dataFinal": amanha_str, "pagina": pagina, "tamanhoPagina": 50}
               r = get_com_retry(url, params)
               if not r:
-                  print(f"Falha pagina {pagina}, parando mas mantendo o que ja pegou")
+                  print(f"Falha pagina {pagina}, mantendo o que ja pegou")
                   break
               try:
                   dados = r.json()
@@ -66,13 +67,14 @@ jobs:
                   break
               itens = dados.get("data", [])
               print(f"Pagina {pagina} veio {len(itens)} atas")
+              if pagina == 1 and itens:
+                  print(f"EXEMPLO ATA: {json.dumps(itens[0], ensure_ascii=False)[:1000]}")
               if not itens:
                   break
               for a in itens:
                   try:
-                      # Nomes reais do PNCP para atas
-                      data_inicio = (a.get("dataVigenciaInicio") or a.get("dataAssinatura") or a.get("vigenciaInicio") or "")[:10]
-                      data_fim = (a.get("dataVigenciaFim") or a.get("vigenciaFim") or "")[:10]
+                      data_inicio = (a.get("dataVigenciaInicio") or a.get("dataAssinatura") or "")[:10]
+                      data_fim = (a.get("dataVigenciaFim") or "")[:10]
                       if not data_fim or data_fim < hoje_iso:
                           continue
                       prorrogada = False
@@ -83,13 +85,12 @@ jobs:
                               prorrogada = True
                       except:
                           pass
-                      cnpj = a.get("cnpjOrgao") or a.get("cnpj") or ""
-                      ano = a.get("anoAta") or a.get("anoCompra") or ""
-                      seq = a.get("sequencialAta") or a.get("numeroAta") or ""
+                      cnpj = a.get("cnpjOrgao") or ""
+                      ano = a.get("anoAta") or ""
+                      seq = a.get("sequencialAta") or ""
                       numero = a.get("numeroAtaRegistroPreco") or a.get("numeroAta") or ""
-                      # Campos de compra dentro da ata, se vierem
-                      orgao = a.get("nomeOrgao") or a.get("orgaoCompra") or a.get("orgaoEntidade", {}).get("nome", "") if isinstance(a.get("orgaoEntidade"), dict) else (a.get("nomeOrgao") or a.get("orgaoCompra") or "")
-                      objeto = a.get("objetoContratacao") or a.get("objetoCompra") or a.get("objeto") or ""
+                      orgao = a.get("nomeOrgao") or a.get("orgaoCompra") or ""
+                      objeto = a.get("objetoContratacao") or a.get("objetoCompra") or ""
                       link = f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
                       atas.append({
                           "numero": str(numero),
@@ -100,12 +101,9 @@ jobs:
                           "adesao": "Permitida" if a.get("possibilidadeAdesao") else "Não informado",
                           "link": link,
                           "prorrogada": prorrogada,
-                          "itensTexto": "",
-                          "_cnpj": cnpj,
-                          "_ano": str(ano),
-                          "_seq": str(seq)
+                          "itensTexto": ""
                       })
-                  except Exception as e:
+                  except:
                       continue
               print(f"Total vigentes: {len(atas)}")
               pagina += 1
@@ -114,29 +112,6 @@ jobs:
           if len(atas) == 0:
               print("ERRO: 0 atas - mantendo atas.json antigo.")
               exit(0)
-
-          print(f"Buscando itens de {len(atas)} atas...")
-          for i, ata in enumerate(atas):
-              try:
-                  url_itens = f"https://pncp.gov.br/api/consulta/v1/atas/{ata['_cnpj']}/{ata['_ano']}/{ata['_seq']}/itens"
-                  r = get_com_retry(url_itens, tentativas=2)
-                  if r and r.status_code == 200:
-                      lista_itens = r.json().get("data", [])
-                      textos = []
-                      for it in lista_itens[:50]:
-                          desc = it.get("descricaoItem") or it.get("descricao") or ""
-                          if desc:
-                              textos.append(desc)
-                      ata["itensTexto"] = " | ".join(textos)[:5000]
-                  if i % 50 == 0:
-                      print(f"Itens {i}/{len(atas)}")
-              except:
-                  pass
-
-          for ata in atas:
-              ata.pop("_cnpj", None)
-              ata.pop("_ano", None)
-              ata.pop("_seq", None)
 
           with open("atas.json", "w", encoding="utf-8") as f:
               json.dump(atas, f, ensure_ascii=False, indent=2)
