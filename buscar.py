@@ -10,11 +10,15 @@ def get_com_retry(url, params):
     for t in range(3):
         try:
             r = session.get(url, params=params, timeout=60)
+            print(f"Tentativa {t+1}: status={r.status_code} url={r.url[:250]}")
             if r.status_code == 200:
                 return r
+            else:
+                print(f"ERRO PNCP corpo: {r.text[:1000]}")
         except Exception as e:
-            print(f"Tentativa {t+1}: {e}")
+            print(f"Tentativa {t+1} EXCECAO: {e}")
         time.sleep(5 * (t + 1))
+    print("FALHOU 3 vezes, desistindo dessa pagina")
     return None
 
 def parse_data(s):
@@ -29,8 +33,7 @@ def extrai_seq(a):
         return c.split("/")[-1].split("-")[-1]
     return ""
 
-# CORRECAO: comeca da janela MAIS NOVA (mes atual) e volta para tras
-# Antes estava comecando da mais velha, por isso so vinha ata vencida
+# Comeca da janela MAIS NOVA (mes atual) e volta para tras
 janelas = []
 for m in range(0, 13):
     fim = hoje - timedelta(days=m*30)
@@ -74,10 +77,12 @@ print(f"Continuando janela {janela_idx+1}/{len(janelas)} pag {pagina_atual} peri
 for _ in range(4):
     r = get_com_retry("https://pncp.gov.br/api/consulta/v1/atas", {"dataInicial": di, "dataFinal": df, "pagina": pagina_atual, "tamanhoPagina": 50})
     if not r:
+        print("Sem resposta do PNCP, parando sem apagar nada e sem avancar o progresso")
         break
     try:
         dados = r.json()
-    except:
+    except Exception as e:
+        print(f"Erro ao ler JSON: {e} texto: {r.text[:500]}")
         break
     itens = dados.get("data", [])
     total_pag = dados.get("totalPaginas", 1)
