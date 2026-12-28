@@ -1,8 +1,8 @@
 name: Atualizar Atas
 
-on:
+"on":
   schedule:
-        - cron: '0 6 * * *'
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -12,62 +12,47 @@ jobs:
   atualizar:
     runs-on: ubuntu-latest
     steps:
-            - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-            - name: Setup Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-            - name: Instalar dependências
+      - name: Instalar dependencias
         run: pip install requests
 
-            - name: Buscar Atas PNCP
+      - name: Buscar Atas PNCP
         run: |
           cat > buscar.py << 'PY'
           import requests, json, time, re
           from datetime import datetime, date, timedelta
-
           hoje = date.today()
-
           headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
           session = requests.Session()
           session.headers.update(headers)
-
           def get_com_retry(url, params=None, tentativas=5):
               for t in range(tentativas):
                   try:
                       r = session.get(url, params=params, timeout=120)
                       if r.status_code == 200:
                           return r
-                      print(f"Tentativa {t+1} status {r.status_code}")
                   except Exception as e:
                       print(f"Tentativa {t+1} erro: {e}")
                   time.sleep(10 * (t + 1))
               return None
-
           def parse_data(s):
               try:
                   return datetime.strptime(str(s)[:10], "%Y-%m-%d").date()
               except:
                   return None
-
           def extrai_sequencial(a):
-              # CORREÇÃO ITEM 3: sequencial está dentro do numeroControlePNCPAta
-              # Ex: "45780103000150-1-000001/2023-000001" -> sequencial = 000001
               controle = a.get("numeroControlePNCPAta") or ""
               if "/" in controle and "-" in controle.split("/")[-1]:
                   return controle.split("/")[-1].split("-")[-1]
-              # Fallback: últimos 6 dígitos
-              nums = re.findall(r"\d+", controle)
-              if nums:
-                  return nums[-1]
-              return a.get("sequencialAta") or a.get("numeroAtaRegistroPreco") or ""
-
+              return a.get("sequencialAta") or ""
           atas = []
           vistos = set()
-
-          # Busca mês a mês pra não dar timeout
           for meses_atras in range(12, -1, -1):
               fim_janela = hoje - timedelta(days=meses_atras*30)
               inicio_janela = fim_janela - timedelta(days=30)
@@ -75,8 +60,7 @@ jobs:
               df = fim_janela.strftime("%Y%m%d")
               pagina = 1
               while pagina <= 30:
-                  r = get_com_retry("https://pncp.gov.br/api/consulta/v1/atas",
-                      {"dataInicial": di, "dataFinal": df, "pagina": pagina, "tamanhoPagina": 50})
+                  r = get_com_retry("https://pncp.gov.br/api/consulta/v1/atas", {"dataInicial": di, "dataFinal": df, "pagina": pagina, "tamanhoPagina": 50})
                   if not r:
                       break
                   try:
@@ -84,13 +68,10 @@ jobs:
                   except:
                       break
                   itens = dados.get("data", [])
-                  if pagina == 1 and meses_atras == 12 and itens:
-                      print(f"EXEMPLO ATA: {json.dumps(itens[0], ensure_ascii=False)[:1200]}")
                   if not itens:
                       break
                   for a in itens:
                       try:
-                          # CAMPOS CERTOS DO PNCP
                           cnpj = str(a.get("cnpjOrgao") or "").replace(".", "").replace("/", "").replace("-", "")
                           ano = a.get("anoAta") or ""
                           seq = extrai_sequencial(a)
@@ -99,37 +80,18 @@ jobs:
                           if chave in vistos or not cnpj or not seq:
                               continue
                           vistos.add(chave)
-
                           d_inicio = parse_data(a.get("vigenciaInicio") or a.get("dataAssinatura") or "")
                           d_fim_raw = parse_data(a.get("vigenciaFim") or "")
-
-                          # CORREÇÃO 7203: PNCP manda 7203-07-27 como "sem fim definido"
-                          # Não descarta, considera vigente e marca como indeterminada
                           indeterminada = False
                           if d_fim_raw and d_fim_raw.year > 2100:
                               indeterminada = True
                               d_fim = None
                           else:
                               d_fim = d_fim_raw
-
-                          # Se tem fim válido e já venceu, descarta
                           if d_fim and d_fim < hoje:
                               continue
-
                           link = f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
-
-                          atas.append({
-                              "numero": str(numero),
-                              "objeto": (a.get("objetoContratacao") or "")[:500],
-                              "orgao": a.get("nomeOrgao") or "",
-                              "dataInicio": d_inicio.isoformat() if d_inicio else "",
-                              "dataFim": d_fim.isoformat() if d_fim else "",
-                              "indeterminada": indeterminada,
-                              "adesao": "Permitida" if a.get("possibilidadeAdesao") else "Não informado",
-                              "link": link,
-                              "prorrogada": False,
-                              "itensTexto": ""
-                          })
+                          atas.append({"numero": str(numero), "objeto": (a.get("objetoContratacao") or "")[:500], "orgao": a.get("nomeOrgao") or "", "dataInicio": d_inicio.isoformat() if d_inicio else "", "dataFim": d_fim.isoformat() if d_fim else "", "indeterminada": indeterminada, "adesao": "Permitida" if a.get("possibilidadeAdesao") else "Nao informado", "link": link, "prorrogada": False, "itensTexto": ""})
                       except Exception as e:
                           print(f"Erro item: {e}")
                           continue
@@ -138,21 +100,19 @@ jobs:
                       break
                   pagina += 1
                   time.sleep(2)
-
           if len(atas) == 0:
               print("ERRO: 0 atas - mantendo atas.json antigo.")
               exit(0)
-
           with open("atas.json", "w", encoding="utf-8") as f:
               json.dump(atas, f, ensure_ascii=False, indent=2)
           print(f"TOTAL FINAL: {len(atas)} atas salvas")
           PY
           python buscar.py
 
-            - name: Commit
+      - name: Commit
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add atas.json
-          git commit -m "Atualizar atas" || echo "Sem mudanças"
+          git commit -m "Atualizar atas" || echo "Sem mudancas"
           git push
