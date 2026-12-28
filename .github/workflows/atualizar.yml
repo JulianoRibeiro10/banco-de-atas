@@ -2,7 +2,7 @@ name: Atualizar Atas
 
 "on":
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -22,90 +22,157 @@ jobs:
       - name: Instalar dependencias
         run: pip install requests
 
-      - name: Buscar Atas PNCP
+      - name: Buscar Atas PNCP - 4 paginas por hora
         run: |
           cat > buscar.py << 'PY'
-          import requests, json, time, re
+          import requests, json, time, os
           from datetime import datetime, date, timedelta
+
           hoje = date.today()
+          limite_12m = hoje - timedelta(days=365)
           headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
           session = requests.Session()
           session.headers.update(headers)
-          def get_com_retry(url, params=None, tentativas=5):
+
+          def get_com_retry(url, params=None, tentativas=3):
               for t in range(tentativas):
                   try:
-                      r = session.get(url, params=params, timeout=120)
+                      r = session.get(url, params=params, timeout=60)
                       if r.status_code == 200:
                           return r
                   except Exception as e:
                       print(f"Tentativa {t+1} erro: {e}")
-                  time.sleep(10 * (t + 1))
+                  time.sleep(5 * (t + 1))
               return None
+
           def parse_data(s):
               try:
                   return datetime.strptime(str(s)[:10], "%Y-%m-%d").date()
               except:
                   return None
+
           def extrai_sequencial(a):
               controle = a.get("numeroControlePNCPAta") or ""
               if "/" in controle and "-" in controle.split("/")[-1]:
                   return controle.split("/")[-1].split("-")[-1]
-              return a.get("sequencialAta") or ""
-          atas = []
-          vistos = set()
+              return ""
+
+          # 13 janelas de 30 dias = 12 meses contados da data de hoje
+          janelas = []
           for meses_atras in range(12, -1, -1):
-              fim_janela = hoje - timedelta(days=meses_atras*30)
-              inicio_janela = fim_janela - timedelta(days=30)
-              di = inicio_janela.strftime("%Y%m%d")
-              df = fim_janela.strftime("%Y%m%d")
-              pagina = 1
-              while pagina <= 30:
-                  r = get_com_retry("https://pncp.gov.br/api/consulta/v1/atas", {"dataInicial": di, "dataFinal": df, "pagina": pagina, "tamanhoPagina": 50})
-                  if not r:
+              fim = hoje - timedelta(days=meses_atras*30)
+              ini = fim - timedelta(days=30)
+              janelas.append((ini.strftime("%Y%m%d"), fim.strftime("%Y%m%d")))
+
+          progresso = {"janela": 0, "pagina": 1}
+          if os.path.exists("progresso.json"):
+              try:
+                  progresso = json.load(open("progresso.json", encoding="utf-8"))
+              except:
+                  pass
+
+          # NUNCA ZERA: carrega o que já tem e mantém
+          atas = []
+          vistos = {}
+          if os.path.exists("atas.json"):
+              try:
+                  atas = json.load(open("atas.json", encoding="utf-8"))
+                  for idx, x in enumerate(atas):
+                      vistos[x.get("link", "")] = idx
+              except:
+                  atas = []
+
+          # LIMPEZA LEVE: tira só o que venceu ou ficou mais velho que 12 meses
+          atas_limpas = []
+          for x in atas:
+              d_fim = parse_data(x.get("dataFim") or "")
+              d_ini = parse_data(x.get("dataInicio") or "")
+              if d_fim and d_fim < hoje:
+                  continue
+              if d_ini and d_ini < limite_12m and not x.get("indeterminada"):
+                  continue
+              atas_limpas.append(x)
+          atas = atas_limpas
+          vistos = {x.get("link", ""): i for i, x in enumerate(atas)}
+          print(f"Mantidas {len(atas)} atas apos limpeza de 12 meses")
+
+          # Se terminou o ciclo, VOLTA PRO INICIO SEM APAGAR NADA
+          if progresso.get("janela", 0) >= len(janelas):
+              print("Ciclo completo - voltando pro inicio mantendo as atas")
+              progresso = {"janela": 0, "pagina": 1}
+
+          janela_idx = progresso["janela"]
+          pagina_atual = progresso["pagina"]
+          di, df = janelas[janela_idx]
+          print(f"Continuando: janela {janela_idx+1}/{len(janelas)} ({di} a {df}) pagina {pagina_atual}")
+
+          # COMBINADO: só 4 páginas por hora, leve pro site e pra ferramenta
+          for i in range(4):
+              r = get_com_retry("https://pncp.gov.br/api/consulta/v1/atas",
+                  {"dataInicial": di, "dataFinal": df, "pagina": pagina_atual, "tamanhoPagina": 50})
+              if not r:
+                  print("Sem resposta, tenta na proxima hora")
+                  break
+              try:
+                  dados = r.json()
+              except:
+                  break
+              itens = dados.get("data", [])
+              total_pag = dados.get("totalPaginas", 1)
+              print(f"Janela {di} pag {pagina_atual}/{total_pag} veio {len(itens)} - total salvo: {len(atas)}")
+              if not itens:
+                  janela_idx += 1
+                  pagina_atual = 1
+                  if janela_idx >= len(janelas):
                       break
+                  di, df = janelas[janela_idx]
+                  continue
+              for a in itens:
                   try:
-                      dados = r.json()
-                  except:
-                      break
-                  itens = dados.get("data", [])
-                  if not itens:
-                      break
-                  for a in itens:
-                      try:
-                          cnpj = str(a.get("cnpjOrgao") or "").replace(".", "").replace("/", "").replace("-", "")
-                          ano = a.get("anoAta") or ""
-                          seq = extrai_sequencial(a)
-                          numero = a.get("numeroAtaRegistroPreco") or ""
-                          chave = f"{cnpj}-{ano}-{seq}"
-                          if chave in vistos or not cnpj or not seq:
-                              continue
-                          vistos.add(chave)
-                          d_inicio = parse_data(a.get("vigenciaInicio") or a.get("dataAssinatura") or "")
-                          d_fim_raw = parse_data(a.get("vigenciaFim") or "")
-                          indeterminada = False
-                          if d_fim_raw and d_fim_raw.year > 2100:
-                              indeterminada = True
-                              d_fim = None
-                          else:
-                              d_fim = d_fim_raw
-                          if d_fim and d_fim < hoje:
-                              continue
-                          link = f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
-                          atas.append({"numero": str(numero), "objeto": (a.get("objetoContratacao") or "")[:500], "orgao": a.get("nomeOrgao") or "", "dataInicio": d_inicio.isoformat() if d_inicio else "", "dataFim": d_fim.isoformat() if d_fim else "", "indeterminada": indeterminada, "adesao": "Permitida" if a.get("possibilidadeAdesao") else "Nao informado", "link": link, "prorrogada": False, "itensTexto": ""})
-                      except Exception as e:
-                          print(f"Erro item: {e}")
+                      cnpj = str(a.get("cnpjOrgao") or "").replace(".", "").replace("/", "").replace("-", "")
+                      ano = a.get("anoAta") or ""
+                      seq = extrai_sequencial(a)
+                      if not cnpj or not seq:
                           continue
-                  print(f"Janela {di} pag {pagina} total {len(atas)}")
-                  if pagina >= dados.get("totalPaginas", 1):
+                      link = f"https://pncp.gov.br/app/atas/{cnpj}/{ano}/{seq}"
+                      d_inicio = parse_data(a.get("vigenciaInicio") or a.get("dataAssinatura") or "")
+                      d_fim_raw = parse_data(a.get("vigenciaFim") or "")
+                      indeterminada = False
+                      if d_fim_raw and d_fim_raw.year > 2100:
+                          indeterminada = True
+                          d_fim = None
+                      else:
+                          d_fim = d_fim_raw
+                      if d_fim and d_fim < hoje:
+                          continue
+                      if d_inicio and d_inicio < limite_12m and not indeterminada:
+                          continue
+                      novo = {"numero": str(a.get("numeroAtaRegistroPreco") or ""), "objeto": (a.get("objetoContratacao") or "")[:500], "orgao": a.get("nomeOrgao") or "", "dataInicio": d_inicio.isoformat() if d_inicio else "", "dataFim": d_fim.isoformat() if d_fim else "", "indeterminada": indeterminada, "adesao": "Permitida" if a.get("possibilidadeAdesao") else "Nao informado", "link": link, "prorrogada": False, "itensTexto": ""}
+                      # Se já existe, atualiza. Se não, adiciona. Nunca duplica.
+                      if link in vistos:
+                          atas[vistos[link]] = novo
+                      else:
+                          vistos[link] = len(atas)
+                          atas.append(novo)
+                  except Exception as e:
+                      print(f"Erro item: {e}")
+                      continue
+              pagina_atual += 1
+              if pagina_atual > total_pag:
+                  janela_idx += 1
+                  pagina_atual = 1
+                  if janela_idx >= len(janelas):
+                      print("Fim do ciclo - proxima hora volta pro inicio")
                       break
-                  pagina += 1
-                  time.sleep(2)
-          if len(atas) == 0:
-              print("ERRO: 0 atas - mantendo atas.json antigo.")
-              exit(0)
+                  di, df = janelas[janela_idx]
+              time.sleep(2)
+
+          progresso = {"janela": janela_idx, "pagina": pagina_atual}
+          with open("progresso.json", "w", encoding="utf-8") as f:
+              json.dump(progresso, f)
           with open("atas.json", "w", encoding="utf-8") as f:
               json.dump(atas, f, ensure_ascii=False, indent=2)
-          print(f"TOTAL FINAL: {len(atas)} atas salvas")
+          print(f"FIM DESTA HORA: janela {janela_idx} pagina {pagina_atual} - total guardado {len(atas)} atas")
           PY
           python buscar.py
 
@@ -113,6 +180,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add atas.json
-          git commit -m "Atualizar atas" || echo "Sem mudancas"
+          git add atas.json progresso.json
+          git commit -m "Atualizar atas - progresso" || echo "Sem mudancas"
           git push
