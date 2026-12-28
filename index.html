@@ -9,59 +9,39 @@
   body { background: #f2f2f2; color: #222; }
   header { background: #0b3d91; color: #fff; padding: 20px; text-align: center; }
   header h1 { font-size: 22px; }
-  header p { font-size: 13px; opacity: 0.9; margin-top: 4px; }
-
   .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
-
-  /* Busca + esferas na mesma linha */
   .busca-linha { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
   .busca-linha input[type="text"] { flex: 1; min-width: 220px; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; }
   .busca-linha select { padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 14px; background: #fff; }
   .busca-linha button { padding: 12px 18px; background: #0b3d91; color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; }
-  .busca-linha button:hover { background: #093072; }
-
   #contador { font-size: 14px; margin: 8px 0 14px; color: #444; font-weight: bold; }
 
-  .card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
-  .card-top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: flex-start; }
+  /* ITEM 2: 2 colunas */
+  #lista { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 700px) { #lista { grid-template-columns: 1fr; } }
+
+  .card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
   .card h3 { font-size: 16px; color: #0b3d91; margin-bottom: 4px; }
   .card .orgao { font-size: 13px; color: #555; margin-bottom: 8px; }
-  .card .objeto { font-size: 14px; line-height: 1.4; margin-bottom: 10px; }
+  .card .objeto { font-size: 14px; line-height: 1.4; margin-bottom: 10px; flex: 1; }
   .card .datas { font-size: 13px; color: #333; margin-bottom: 10px; }
-  .card .datas b { color: #000; }
-
-  .selos { display: flex; gap: 6px; flex-wrap: wrap; }
+  .selos { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
   .selo { font-size: 11px; font-weight: bold; padding: 4px 8px; border-radius: 20px; color: #fff; white-space: nowrap; }
+  .selo-municipio { background: #e67e22; }
   .selo-federal { background: #0b3d91; }
   .selo-estadual { background: #1a7a3a; }
-  .selo-municipio { background: #e67e22; }
   .selo-consorcio { background: #7d3c98; }
   .selo-vigente { background: #27ae60; }
   .selo-prorrogada { background: #c0392b; }
   .selo-adesao { background: #555; }
-
-  .acoes { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
-  .btn { padding: 9px 14px; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: bold; }
+  .btn { padding: 9px 14px; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: bold; text-align: center; }
   .btn-ver { background: #0b3d91; color: #fff; }
-  .btn-aderir { background: #27ae60; color: #fff; }
-  .btn-ver:hover, .btn-aderir:hover { opacity: 0.9; }
-
-  #lista { min-height: 200px; }
-  .vazio { text-align: center; padding: 40px; color: #666; background: #fff; border-radius: 10px; }
-
-  @media (max-width: 600px) {
-    .busca-linha { flex-direction: column; }
-    .busca-linha input, .busca-linha select, .busca-linha button { width: 100%; }
-  }
+  .vazio { text-align: center; padding: 40px; color: #666; background: #fff; border-radius: 10px; grid-column: 1 / -1; }
+  @media (max-width: 600px) { .busca-linha { flex-direction: column; } .busca-linha input, .busca-linha select, .busca-linha button { width: 100%; } }
 </style>
 </head>
 <body>
-
-<header>
-  <h1>Banco de Atas de Registro de Preços</h1>
-  <p>Pesquisa automática no PNCP - Federal, Estadual, Municipal e Consórcios</p>
-</header>
-
+<header><h1>Banco de Atas de Registro de Preços</h1></header>
 <div class="container">
   <div class="busca-linha">
     <input type="text" id="busca" placeholder="Buscar por objeto, órgão ou item... ex: Papel A4" onkeyup="if(event.key==='Enter') filtrar()">
@@ -86,125 +66,71 @@
     </select>
     <button onclick="filtrar()">Buscar</button>
   </div>
-
   <div id="contador">Carregando atas...</div>
   <div id="lista"></div>
 </div>
-
 <script>
 let ATAS = [];
-
-// CORREÇÃO ITEM 2: trava data absurda tipo 7203-07-27
 function formataData(dataStr) {
   if (!dataStr) return "—";
   const ano = parseInt(dataStr.substring(0, 4));
   if (isNaN(ano) || ano < 2020 || ano > 2100) return "—";
-  const partes = dataStr.split("-");
-  if (partes.length < 3) return "—";
-  return `${partes[2]}/${partes[1]}/${partes[0]}`;
+  const p = dataStr.split("-");
+  return `${p[2]}/${p[1]}/${p[0]}`;
 }
-
-function dataEhValida(dataStr) {
-  if (!dataStr) return false;
-  const ano = parseInt(dataStr.substring(0, 4));
-  return !isNaN(ano) && ano >= 2020 && ano <= 2100;
-}
-
 function classificaFonte(ata) {
-  // Se o robô já mandou fonte, usa ela
   if (ata.fonte) return ata.fonte.toUpperCase();
-  const orgao = (ata.orgao || "").toUpperCase();
-  if (orgao.includes("CONSORCIO") || orgao.includes("CONSÓRCIO")) return "CONSORCIO";
-  if (orgao.includes("FNDE") || orgao.includes("FUNDO NACIONAL")) return "FEDERAL";
-  if (orgao.includes("ESTADO") || orgao.includes("SECRETARIA DE ESTADO") || orgao.includes("GOVERNO DO ESTADO")) return "ESTADUAL";
-  if (orgao.includes("MUNICIPIO") || orgao.includes("MUNICÍPIO") || orgao.includes("PREFEITURA")) return "MUNICIPIO";
+  const o = (ata.orgao || "").toUpperCase();
+  if (o.includes("CONSORCIO") || o.includes("CONSÓRCIO")) return "CONSORCIO";
+  if (o.includes("FNDE") || o.includes("FUNDO NACIONAL")) return "FEDERAL";
+  if (o.includes("ESTADO") || o.includes("GOVERNO DO ESTADO")) return "ESTADUAL";
   return "MUNICIPIO";
 }
-
-function seloFonte(fonte) {
-  if (fonte === "FEDERAL") return `<span class="selo selo-federal">FEDERAL</span>`;
-  if (fonte === "ESTADUAL") return `<span class="selo selo-estadual">ESTADUAL</span>`;
-  if (fonte === "CONSORCIO") return `<span class="selo selo-consorcio">CONSÓRCIO</span>`;
+function seloFonte(f) {
+  if (f === "FEDERAL") return `<span class="selo selo-federal">FEDERAL</span>`;
+  if (f === "ESTADUAL") return `<span class="selo selo-estadual">ESTADUAL</span>`;
+  if (f === "CONSORCIO") return `<span class="selo selo-consorcio">CONSÓRCIO</span>`;
   return `<span class="selo selo-municipio">MUNICÍPIO</span>`;
 }
-
 function filtrar() {
   const termo = document.getElementById("busca").value.toLowerCase().trim();
   const esfera = document.getElementById("esfera").value;
   const estado = document.getElementById("estado").value;
   const listaEl = document.getElementById("lista");
   const contadorEl = document.getElementById("contador");
-
   const filtradas = ATAS.filter(ata => {
-    // Filtro de esfera
     if (esfera && classificaFonte(ata) !== esfera) return false;
-    // Filtro de estado
-    if (estado && (ata.estado || "") !== estado && !(ata.orgao || "").includes(estado)) {
-      // tenta pegar do campo regiao também
-      if ((ata.regiao || "") !== estado) return false;
-    }
-    // Filtro de busca
+    if (estado && (ata.estado || "") !== estado && !(ata.orgao || "").includes(estado) && (ata.regiao || "") !== estado) return false;
     if (termo) {
-      const texto = `${ata.numero || ""} ${ata.objeto || ""} ${ata.orgao || ""} ${ata.item || ""} ${ata.itensTexto || ""}`.toLowerCase();
+      const texto = `${ata.numero || ""} ${ata.objeto || ""} ${ata.orgao || ""} ${ata.itensTexto || ""}`.toLowerCase();
       if (!texto.includes(termo)) return false;
     }
     return true;
   });
-
   contadorEl.textContent = `${filtradas.length} atas vigentes encontradas`;
-
   if (filtradas.length === 0) {
-    listaEl.innerHTML = `<div class="vazio">Nenhuma ata encontrada com esse filtro.<br>Tente outro termo ou limpe a busca.</div>`;
+    listaEl.innerHTML = `<div class="vazio">Nenhuma ata encontrada.<br>Tente outro termo.</div>`;
     return;
   }
-
   listaEl.innerHTML = filtradas.map(ata => {
     const fonte = classificaFonte(ata);
-    // CORREÇÃO ITEM 2: só mostra PRORROGADA se a data for válida
-    const ehProrrogada = ata.prorrogada === true && dataEhValida(ata.dataFim);
-    const seloStatus = ehProrrogada
-      ? `<span class="selo selo-prorrogada">PRORROGADA</span>`
-      : `<span class="selo selo-vigente">VIGENTE</span>`;
-
-    const objetoResumido = (ata.objeto || "Sem objeto informado").substring(0, 200);
-    const link = ata.link || "#";
-
+    const seloStatus = ata.prorrogada ? `<span class="selo selo-prorrogada">PRORROGADA</span>` : `<span class="selo selo-vigente">VIGENTE</span>`;
+    const vigenciaTxt = ata.indeterminada ? "Indeterminada" : `${formataData(ata.dataInicio)} até <b>${formataData(ata.dataFim)}</b>`;
     return `
     <div class="card">
-      <div class="card-top">
-        <div>
-          <h3>ARP ${ata.numero || "—"}</h3>
-          <div class="orgao">${ata.orgao || "Órgão não informado"}</div>
-        </div>
-        <div class="selos">
-          ${seloFonte(fonte)}
-          ${seloStatus}
-          <span class="selo selo-adesao">Adesão: ${ata.adesao || "Não informado"}</span>
-        </div>
-      </div>
-      <div class="objeto">${objetoResumido}${(ata.objeto || "").length > 200 ? "..." : ""}</div>
-      <div class="datas">
-        <b>Vigência:</b> ${formataData(ata.dataInicio)} até <b>${formataData(ata.dataFim)}</b>
-      </div>
-      <div class="acoes">
-        <a class="btn btn-ver" href="${link}" target="_blank" rel="noopener">Ver Ata no PNCP</a>
-        <a class="btn btn-aderir" href="${link}" target="_blank" rel="noopener">Aderir</a>
-      </div>
+      <h3>ARP ${ata.numero || "—"}</h3>
+      <div class="orgao">${ata.orgao || "Órgão não informado"}</div>
+      <div class="selos">${seloFonte(fonte)}${seloStatus}<span class="selo selo-adesao">Adesão: ${ata.adesao || "Não informado"}</span></div>
+      <div class="objeto">${(ata.objeto || "Sem objeto informado").substring(0, 200)}${(ata.objeto || "").length > 200 ? "..." : ""}</div>
+      <div class="datas"><b>Vigência:</b> ${vigenciaTxt}</div>
+      <a class="btn btn-ver" href="${ata.link || "#"}" target="_blank" rel="noopener">Ver Ata no PNCP</a>
     </div>`;
   }).join("");
 }
-
-// Carrega atas.json gerado pelo robô
-fetch('atas.json')
-  .then(r => r.json())
-  .then(dados => {
-    ATAS = Array.isArray(dados) ? dados : [];
-    filtrar();
-  })
-  .catch(() => {
-    document.getElementById("lista").innerHTML = `<div class="vazio">Aguarde a primeira atualização automática...<br>Se já rodou o robô, verifique se o arquivo atas.json foi criado.</div>`;
-    document.getElementById("contador").textContent = `0 atas vigentes encontradas`;
-  });
+fetch('atas.json').then(r => r.json()).then(d => { ATAS = Array.isArray(d) ? d : []; filtrar(); }).catch(() => {
+  document.getElementById("lista").innerHTML = `<div class="vazio">Aguarde a primeira atualização...</div>`;
+  document.getElementById("contador").textContent = `0 atas vigentes encontradas`;
+});
 </script>
 </body>
 </html>
