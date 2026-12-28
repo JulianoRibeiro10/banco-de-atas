@@ -38,7 +38,11 @@ for m in range(12, -1, -1):
 progresso = {"janela": 0, "pagina": 1}
 if os.path.exists("progresso.json"):
     try:
-        progresso = json.load(open("progresso.json", encoding="utf-8"))
+        _p = json.load(open("progresso.json", encoding="utf-8"))
+        if isinstance(_p, dict) and "janela" in _p and "pagina" in _p:
+            progresso = _p
+        else:
+            print("progresso.json velho, comecando do inicio sem apagar as atas")
     except:
         pass
 
@@ -60,8 +64,8 @@ if progresso.get("janela", 0) >= len(janelas):
     print("Ciclo completo - volta pro inicio mantendo as atas")
     progresso = {"janela": 0, "pagina": 1}
 
-janela_idx = progresso["janela"]
-pagina_atual = progresso["pagina"]
+janela_idx = progresso.get("janela", 0)
+pagina_atual = progresso.get("pagina", 1)
 di, df = janelas[janela_idx]
 print(f"Continuando janela {janela_idx+1}/{len(janelas)} pag {pagina_atual}")
 
