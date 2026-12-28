@@ -1,5 +1,17 @@
 [
   {
+    "numero": "133",
+    "objeto": "Constitui objeto do Termo de Referência a aquisição de medicamentos para a Farmácia Básica do município de Jardim do Seridó/RN, nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
+    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
+    "dataInicio": "2026-12-21",
+    "dataFim": "2027-12-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08086662000138/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "392",
     "objeto": "Registro de preços para futura e eventual contratação de empresa especializada para aquisição de papel A4, para suprir as necessidade da Secretaria Municipal de Saúde de São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -92,6 +104,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/22835076000170/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "55",
+    "objeto": "Procedimento licitatório visando à contratação de uma empresa especializada na aquisição de novos equipamentos, bem como na manutenção e recarga dos extintores dos diversos prédios públicos pertencentes a este município, incluindo escolas, sede das secretarias municipais, prefeitura e também para eventos promovidos pelo município.",
+    "orgao": "MUNICIPIO DE PASSA E FICA",
+    "dataInicio": "2026-08-14",
+    "dataFim": "2027-08-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144982000105/2024/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -200,6 +224,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "096/2024-5-13-7-15-14-6",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CARNES E CONDIMENTOS PARA AS SECRETARIAS MUNICIPAIS E SUAS UNIDADES OPERACIONAIS.",
+    "orgao": "MUNICIPIO DE LEME",
+    "dataInicio": "2026-01-02",
+    "dataFim": "2027-01-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
