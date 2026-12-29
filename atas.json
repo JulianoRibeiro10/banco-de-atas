@@ -156,6 +156,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "017",
+    "objeto": "[Portal de Compras Públicas] - Registro de Preços para a aquisição de combustível automotivo (Óleo Diesel S10), no atacado, visando abastecer os veículos/equipamentos lotados na Assessoria de Assuntos Estratégicos, Secretaria Municipal de Educação, Secretaria Municipal de Saúde e Secretaria Municipal de Obras e Serviços Urbanos do Município de Curvelo – Minas Gerais.",
+    "orgao": "MUNICIPIO DE CURVELO",
+    "dataInicio": "2026-05-15",
+    "dataFim": "2027-05-15",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/17695024000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "095",
     "objeto": "[Portal de Compras Públicas] - Registro de Preços para a contratação do serviço de Inspeção de segurança veicular para veículos destinados exclusivamente ao transporte escolar, em atendimento ao artigo 136 da CTB – Código de Trânsito Brasileiro e da Portaria 134/2019 do DETRAN-MG.",
     "orgao": "MUNICIPIO DE CURVELO",
@@ -228,6 +240,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "0001",
+    "objeto": "Aquisição de Água e Gelo",
+    "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
+    "dataInicio": "2026-02-01",
+    "dataFim": "2027-01-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00002",
+    "objeto": "Registro de preços para contratação(ões) futura(s) de Serviço de Agenciamento Sistematizado de Viagens Corporativas.  ",
+    "orgao": "SAO PAULO SECRETARIA DA EDUCACAO",
+    "dataInicio": "2026-01-31",
+    "dataFim": "2027-01-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46384111000140/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "03/2025-UNIGÁS DISTRIBUIDORA DE ÁGUA E GÁS LTDA -ME",
     "objeto": "REGISTRO DE PREÇOS NA AQUISIÇÃO DE ÁGUA MINERAL E DE GARRAFÕES DE 20 LITROS VAZIOS, PARA ATENDER À NECESSIDADE DA CÂMARA MUNICIPAL DE ARACAJU.",
     "orgao": "ARACAJU CAMARA MUNICIPAL",
@@ -236,6 +272,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0005.00.2025.GOV.HR.PE",
+    "objeto": "Registro de Preços para o eventual fornecimento de ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS – OPME’S (BROCAS E FRESAS), com cessão gratuita, a título de comodato, de 12 (doze) equipamentos (Drill), visando atender as necessidades do Hospital da Restauração - HR",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-01-29",
+    "dataFim": "2027-01-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00811",
+    "objeto": "Registro de Preço para futuros e eventuais serviços de gerenciamento do fornecimento de material de construção civil, através da utilização de plataforma online própria da contratada, compreendendo o pagamento por meio de cartão   magnético e/ou com chip e/ou virtual e/ou tecnologia similar aos fornecedores credenciados pela contratada, localizados no Estado do Ceará.",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-01-29",
+    "dataFim": "2027-01-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -252,14 +312,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0001.00.2025.GOV.SECTI.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de Bancadas de Laboratório para o Programa Espaço CRIA",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-01-26",
+    "numero": "ARP.0002.00.2025.GOV.FUNDARPE.PE",
+    "objeto": "Contratação de empresa especializada no ramo da construção civil, visando a inserção no sistema de Registro de Preços, pelo prazo de 24 (vinte e quatro) meses, para a execução de serviços de engenharia de manutenção e conservação predial - preventiva e corretiva, a fim de atender às edificações sob a responsabilidade da  FUNDARPE - Fundação do Patrimônio Histórico e Artístico de Pernambuco",
+    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
+    "dataInicio": "2026-01-27",
     "dataFim": "2027-01-26",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0001.00.2025.GOV.UPEGARANHUNS.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA FORNECIMENTO EVENTUAL DE AÇUCAR E CAFÉ",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-24",
+    "dataFim": "2027-01-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -504,18 +576,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0001.00.2025.GOV.FUNDARPE.PE",
-    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS para contratação de prestação de serviços de LOCAÇÃO E MANUTENÇÃO DE GERADORES, visando atender às necessidades do(s) Festivais, Ciclos e Eventos Culturais, promovidos e/ou apoiados pelo Estado de Pernambuco.",
-    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
-    "dataInicio": "2026-01-13",
-    "dataFim": "2027-01-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "86",
     "objeto": "REGISTRO DE PREÇO, para futuras aquisições de materiais elétricos, para atender a necessidade da Secretaria Municipal de Administração, Planejamento e Habitação.",
     "orgao": "MUNICIPIO DE HIDROLANDIA",
@@ -656,6 +716,54 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/03507415000497/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "003/2025 A",
+    "objeto": "Registro de Preço para futura aquisição parcelado de lubrificantes e serviços de troca de óleo e filtro de ar, objetivando atender as necessidades do município de Luzilândia e suas Secretarias",
+    "orgao": "MUNICIPIO DE LUZILANDIA",
+    "dataInicio": "2025-12-30",
+    "dataFim": "2026-12-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06554190000175/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "326",
+    "objeto": "Registro de precos para o servico de transporte  perfuracao de solo e instalacao de postes de concreto padrao DEMEI",
+    "orgao": "MUNICIPIO DE IJUI",
+    "dataInicio": "2025-12-30",
+    "dataFim": "2027-12-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/90738196000109/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "327",
+    "objeto": "Registro de precos para a aquisicao de agua mineral",
+    "orgao": "MUNICIPIO DE IJUI",
+    "dataInicio": "2025-12-30",
+    "dataFim": "2026-12-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/90738196000109/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00008",
+    "objeto": "Registro de preços, com validade de 12 (doze) meses, de reagentes e materiais diversos através do GCALC - Grupo de Controle de Aquisições, Licitações e Contratos.",
+    "orgao": "COMANDO DO EXERCITO",
+    "dataInicio": "2025-01-31",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2025/000013",
     "prorrogada": false,
     "itensTexto": ""
   },
