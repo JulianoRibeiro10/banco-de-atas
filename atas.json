@@ -204,6 +204,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "0003",
+    "objeto": "Aquisição de Fralda Descartável",
+    "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
+    "dataInicio": "2026-02-19",
+    "dataFim": "2027-02-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "21",
     "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA AQUISIÇÃO E ENTREGA PARCELADA DE MATERIAIS E PEÇAS PARA CONDICIONADORES DE AR PARA CÂMARA MUNICIPAL DE BARUERI.",
     "orgao": "CAMARA MUNICIPAL DE BARUERI",
@@ -228,6 +240,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "86",
+    "objeto": "Registro de preços para a Aquisição de peças para uso em manutenção corretiva e preventiva e serviços em veículos da linha Pesada das Secretarias Municipais de Desenvolvimento Rural, Obras e Administração da Prefeitura Municipal de Resende, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE RESENDE",
+    "dataInicio": "2026-02-13",
+    "dataFim": "2027-02-12",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/29178233000160/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "01",
     "objeto": "Contratação de empresa para fornecimento de mobiliário de escritório, para atender a demanda da Secretaria de Estado de Desenvolvimento Social (SEDS), pelo período de 12 (doze) meses.",
     "orgao": "ESTADO DE GOIAS",
@@ -240,6 +264,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0002.00.2025.GOV.DAG-SDS.PE",
+    "objeto": "Registro de Preços para contratação eventual de prestação de serviços de CAPACITAÇÃO DE PESSOAL - CURSO PRESENCIAL DE VOO POR INSTRUMENTO EM SIMULADOR E AERONAVE DE ASA ROTATIVA, visando atender as necessidades do Grupamento Tático Aéreo de Pernambuco (GTA/SDS/PE)",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-12",
+    "dataFim": "2027-02-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "4",
+    "objeto": "Contratação de uma empresa especializada para fornecer materiais de consumo e equipamentos permanentes de tecnologia da informação, destinados à reposição e ao atendimento das demandas das escolas da Rede Pública Municipal de Ensino e da Secretaria Municipal de Educação de Macaíba/RN.",
+    "orgao": "MUNICIPIO DE MACAIBA",
+    "dataInicio": "2026-02-12",
+    "dataFim": "2027-02-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "085/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de veículos, inclusive adaptados, zero km, primeiro emplacamento, para atender as necessidades dos municípios consorciados ao CODANORTE",
     "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
@@ -248,6 +296,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/19193527000108/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "1",
+    "objeto": "Registro de Preços para futura e eventual fornecimento, reserva, emissão, marcação, remarcação e cancelamento de bilhetes de passagens aéreas e bagagens, em âmbito nacional, emissão de seguro -viagem, bem como intermediação de serviços de translado, para atender as necessidades do CONISA.",
+    "orgao": "CONSORCIO INTERMUNICIPAL DE SANEAMENTO DA SERRA DE SANTANA",
+    "dataInicio": "2026-02-11",
+    "dataFim": "2027-02-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08313923000105/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -324,18 +384,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0002.00.2025.GOV.HEMOPE.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Reagentes e Ponteiras para Testes Imuno-hematológicos, com Cessão em Comodato de Equipamentos e Fornecimento de Acessórios para Testes em Microtubos visando abastecimento do Hemocentro Recife e Hemorrede (Caruaru , Garanhuns e Petrolina), conforme as condições, especificações, quantidades e exigências contidas nos Estudos Técnicos Preliminares e no Termo de Referência.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-06",
-    "dataFim": "2027-02-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0002.02.2025.GOV.HEMOPE.PE",
     "objeto": "Formação de Registro de Preços para o fornecimento eventual de Reagentes e Ponteiras para Testes Imuno-hematológicos, com Cessão em Comodato de Equipamentos e Fornecimento de Acessórios para Testes em Microtubos visando abastecimento do Hemocentro Recife e Hemorrede (Caruaru , Garanhuns e Petrolina), conforme as condições, especificações, quantidades e exigências contidas nos Estudos Técnicos Preliminares e no Termo de Referência.",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
@@ -356,6 +404,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001325/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "1",
+    "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO FUTURA E PARCELADA DE DUTOS (PEAD) PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA.",
+    "orgao": "MUNICIPIO DE FLORES DE GOIAS",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-06",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/01740497000147/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -404,18 +464,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0001",
-    "objeto": "Aquisição de Água e Gelo",
-    "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
-    "dataInicio": "2026-02-01",
-    "dataFim": "2027-01-31",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
