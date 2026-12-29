@@ -228,6 +228,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "2",
+    "objeto": "AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ELÉTRICO E HIDRÁULICO.",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-02-20",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ELÉTRICO E HIDRÁULICO.",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-02-20",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0003",
     "objeto": "Aquisição de Fralda Descartável",
     "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
@@ -240,6 +264,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARPC.0011.00.2025.GOV.SAD.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de material de expediente sustentável visando atender as necessidades dos órgãos da Administração Direta, dos fundos especiais, Autarquias e Fundações Públicas integrantes do Poder Executivo do Estado de Pernambuco",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-19",
+    "dataFim": "2027-02-18",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0004.00.2025.GOV.FUNDARPE.PE",
+    "objeto": "Formação de Ata de Registro de Preços para a eventual prestação de serviços de agenciamento de reserva e hospedagem em hotéis e/ou pousadas em todo território brasileiro",
+    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
+    "dataInicio": "2026-02-19",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "01866",
     "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
     "orgao": "ESTADO DO CEARA",
@@ -248,18 +296,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "1",
-    "objeto": "Aquisição de Kit de Material Escolar - PCRA-69/2024",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-02-17",
-    "dataFim": "2027-02-16",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -296,6 +332,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/29178233000160/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "007/2024-1",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA À PRESTAÇÃO DE SERVIÇOS DE PRODUÇÃO, FILMAGEM E EDIÇÃO DE VÍDEOS INSTITUCIONAIS, VISANDO ATENDER AS NECESSIDADES DO INSTITUTO DE METROLOGIA DO ESTADO PIAUÍ – IMEPI, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO EDITAL E SEUS ANEXOS",
+    "orgao": "INSTITUTO DE METROLOGIA DO ESTADO DO PIAUI IMEPI",
+    "dataInicio": "2026-02-13",
+    "dataFim": "2027-02-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/41522079000106/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -348,18 +396,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0002.00.2025.GOV.DEFN.PE",
-    "objeto": "Formação de Ata de Registro de Preçosparaofornecimento eventual de Gêneros Alimentícios",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-09",
-    "dataFim": "2027-02-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "61",
     "objeto": "Aquisição parcelada de medicamentos injetáveis para suprir as necessidades das UBS e Unidade Mista de Saúde Santa Terezinha.",
     "orgao": "MUNICIPIO DE TIBAU",
@@ -368,6 +404,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01622882000190/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.05.2025.GOV.DEFN.PE",
+    "objeto": "Formação de Ata de Registro de Preçosparaofornecimento eventual de Gêneros Alimentícios",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-09",
+    "dataFim": "2027-02-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000006",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -480,18 +528,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0003.00.2025.GOV.FUNDARPE.PE",
-    "objeto": "Formação de Registro de Preços para eventual contratação de empresa especializada em  prestação de serviços profissionais de BOMBEIRO CIVIL NA PREVENÇÃO E COMBATE A INCÊNDIO E PÂNICO, COM REALIZAÇÃO DE PRIMEIROS SOCORROS, POR MEIO DE BRIGADA DE INCÊNDIO PARTICULAR, visando atender as demandas dos Festivais, Ciclos, Eventos e Ações Culturais promovidos e/ou apoiados pelo Estado de Pernambuco",
-    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
-    "dataInicio": "2026-02-04",
-    "dataFim": "2027-02-03",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "00002",
     "objeto": "Registro de preços para contratação(ões) futura(s) de Serviço de Agenciamento Sistematizado de Viagens Corporativas.  ",
     "orgao": "SAO PAULO SECRETARIA DA EDUCACAO",
@@ -524,6 +560,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0017.08.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-30",
+    "dataFim": "2027-01-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000008",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -648,6 +696,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0017.06.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-24",
+    "dataFim": "2027-01-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0012.01.2025.GOV.HUOC.PE",
     "objeto": "Registro de Preço para o eventual fornecimento de REAGENTES E OUTROS INSUMOS DESTINADOS A AGÊNCIA TRANSFUSIONAL COM CESSÃO DE EQUIPAMENTOS A TÍTULO DE COMODATO, visando atender a necessidade das Unidades do Complexo Hospitalar da UPE - UCH/UPE (SEI Nº 0040609916.000029/2024-10)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -680,6 +740,54 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07744303000168/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0007.02.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-22",
+    "dataFim": "2027-01-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0018.05.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HSOPITALAR (FIO CIRÚRGICO E CÊRA PARA OSSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-22",
+    "dataFim": "2027-01-21",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0017.09.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-22",
+    "dataFim": "2027-01-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0017.07.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-22",
+    "dataFim": "2027-01-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000009",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -828,18 +936,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0011.03.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-17",
-    "dataFim": "2027-01-16",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "264",
     "objeto": "Contratação de empresa para impressão de material para aplicação das provas do Programa RENALFA - Rede Nacional de Articulação e mobilização do Compromisso Nacional da Criança Alfabetizada do Município de Macaíba/RN.",
     "orgao": "MUNICIPIO DE MACAIBA",
@@ -956,18 +1052,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0005.08.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-14",
-    "dataFim": "2027-01-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000006",
     "prorrogada": false,
     "itensTexto": ""
   },
