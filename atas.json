@@ -300,11 +300,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "PE016",
-    "objeto": "Registro de Preço para fornecimento de refeições tipo marmitex destinadas às diversas secretarias do Município de Porto Seguro – BA.",
+    "numero": "PE011",
+    "objeto": "SERVIÇOS DE BUFFET E KIT LANCHE",
     "orgao": "MUNICIPIO DE PORTO SEGURO",
-    "dataInicio": "2026-01-08",
-    "dataFim": "2027-01-08",
+    "dataInicio": "2026-01-06",
+    "dataFim": "2027-01-06",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13635016000112/2024/000001",
