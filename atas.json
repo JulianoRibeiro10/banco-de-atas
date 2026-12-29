@@ -216,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "01",
+    "objeto": "Contratação de empresa para fornecimento de mobiliário de escritório, para atender a demanda da Secretaria de Estado de Desenvolvimento Social (SEDS), pelo período de 12 (doze) meses.",
+    "orgao": "ESTADO DE GOIAS",
+    "dataInicio": "2026-02-12",
+    "dataFim": "2027-02-12",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01409580000138/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "085/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de veículos, inclusive adaptados, zero km, primeiro emplacamento, para atender as necessidades dos municípios consorciados ao CODANORTE",
     "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
@@ -264,6 +276,66 @@
     "itensTexto": ""
   },
   {
+    "numero": "220",
+    "objeto": "AQUISIÇÕES DE MEDICAMENTOS INJETAVEIS (LINHA GERAL III - FUROSEMIDA, GLICOSE E OUTROS)",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "dataInicio": "2026-02-07",
+    "dataFim": "2027-02-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00993",
+    "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR COM EQUIPAMENTO EM COMODATO (EMBALAGEM DESCARTÁVEL TIPO PAPEL GRAU CIRURGICO)",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.01.2025.GOV.HEMOPE.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Reagentes e Ponteiras para Testes Imuno-hematológicos, com Cessão em Comodato de Equipamentos e Fornecimento de Acessórios para Testes em Microtubos visando abastecimento do Hemocentro Recife e Hemorrede (Caruaru , Garanhuns e Petrolina), conforme as condições, especificações, quantidades e exigências contidas nos Estudos Técnicos Preliminares e no Termo de Referência.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.00.2025.GOV.HEMOPE.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Reagentes e Ponteiras para Testes Imuno-hematológicos, com Cessão em Comodato de Equipamentos e Fornecimento de Acessórios para Testes em Microtubos visando abastecimento do Hemocentro Recife e Hemorrede (Caruaru , Garanhuns e Petrolina), conforme as condições, especificações, quantidades e exigências contidas nos Estudos Técnicos Preliminares e no Termo de Referência.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.02.2025.GOV.HEMOPE.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Reagentes e Ponteiras para Testes Imuno-hematológicos, com Cessão em Comodato de Equipamentos e Fornecimento de Acessórios para Testes em Microtubos visando abastecimento do Hemocentro Recife e Hemorrede (Caruaru , Garanhuns e Petrolina), conforme as condições, especificações, quantidades e exigências contidas nos Estudos Técnicos Preliminares e no Termo de Referência.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "117",
     "objeto": "REGISTRO DE PREÇO para futuras e eventuais aquisições de Gêneros Alimentícios para atender as necessidades da Administração Municipal.",
     "orgao": "FUNDO MUNICIPAL DE EDUCACAO",
@@ -276,14 +348,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "00735",
-    "objeto": "REGISTRO DE PREÇOS MATERIAL DE HIGIENE PESSOAL ",
-    "orgao": "ESTADO DO CEARA",
+    "numero": "3",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA RECARGA DE TONER E REFIS DE TINTA EM ATENDIMENTO A DEMANDA DA CÂMARA MUNICIPAL BODÓ/RN.",
+    "orgao": "CAMARA MUNICIPAL DE BODO",
     "dataInicio": "2026-02-05",
     "dataFim": "2027-02-04",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02301773000133/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -300,14 +372,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0005.01.2025.GOV.HAM.PE",
-    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR  (MARCAPASSOS) SOB SISTEMA DE CONSIGNAÇÃO, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL AGAMENON MAGALHÃES.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-02",
-    "dataFim": "2027-02-02",
+    "numero": "ARP.0003.00.2025.GOV.FUNDARPE.PE",
+    "objeto": "Formação de Registro de Preços para eventual contratação de empresa especializada em  prestação de serviços profissionais de BOMBEIRO CIVIL NA PREVENÇÃO E COMBATE A INCÊNDIO E PÂNICO, COM REALIZAÇÃO DE PRIMEIROS SOCORROS, POR MEIO DE BRIGADA DE INCÊNDIO PARTICULAR, visando atender as demandas dos Festivais, Ciclos, Eventos e Ações Culturais promovidos e/ou apoiados pelo Estado de Pernambuco",
+    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
+    "dataInicio": "2026-02-04",
+    "dataFim": "2027-02-03",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -344,18 +416,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/13128780004431/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0006.00.2025.GOV.HAM.PE",
-    "objeto": "Formação de Ata de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição material cirurgia Otorrinolaringologia) com cessão em comodato de equipamentos,conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender as necessidades do Hospital Agamenon Magalhães",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-01-30",
-    "dataFim": "2027-01-30",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -444,18 +504,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0002.00.2025.GOV.FUNDARPE.PE",
-    "objeto": "Contratação de empresa especializada no ramo da construção civil, visando a inserção no sistema de Registro de Preços, pelo prazo de 24 (vinte e quatro) meses, para a execução de serviços de engenharia de manutenção e conservação predial - preventiva e corretiva, a fim de atender às edificações sob a responsabilidade da  FUNDARPE - Fundação do Patrimônio Histórico e Artístico de Pernambuco",
-    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
-    "dataInicio": "2026-01-27",
-    "dataFim": "2027-01-26",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0001.00.2025.GOV.UPEGARANHUNS.PE",
     "objeto": "REGISTRO DE PREÇOS PARA FORNECIMENTO EVENTUAL DE AÇUCAR E CAFÉ",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -476,6 +524,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46523056000121/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "1",
+    "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE UTENSÍLIOS DE LIMPEZA, DESTINADOS LIMPEZA E CONSERVAÇÃO DAS DEPENDÊNCIAS DA CÂMARA MUNICIPAL DE BARUERI, ATRAVÉS DO SISTEMA DE ATA DE REGISTRO DE PREÇO, COM BASE NO DISPOSTO NO ART. 82, SEÇÃO V, DA LEI Nº 14.133, DE 1º DE ABRIL DE 2021, O QUAL DISPÕE SOBRE O SISTEMA DE REGISTRO DE PREÇOS.",
+    "orgao": "CAMARA MUNICIPAL DE BARUERI",
+    "dataInicio": "2026-01-24",
+    "dataFim": "2027-01-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -720,11 +780,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.04.2025.GOV.PROCAPE.PE",
+    "numero": "ARP.0005.05.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-16",
-    "dataFim": "2027-01-15",
+    "dataInicio": "2026-01-15",
+    "dataFim": "2027-01-14",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
@@ -768,11 +828,23 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0003.11.2025.GOV.PROCAPE.PE",
+    "numero": "ARP.0005.06.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
     "dataInicio": "2026-01-15",
     "dataFim": "2027-01-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0005.09.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-14",
+    "dataFim": "2027-01-13",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000005",
@@ -792,19 +864,7 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.05.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-14",
-    "dataFim": "2027-01-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0003.07.2025.GOV.PROCAPE.PE",
+    "numero": "ARP.0005.07.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
     "dataInicio": "2026-01-14",
@@ -932,18 +992,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2024/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "672",
-    "objeto": "AQUISIÇÕES DE AQUISIÇÃO DE INSUMOS ODONTOLÓGICOS - ENDODONTIA III",
-    "orgao": "MUNICIPIO DE FORTALEZA",
-    "dataInicio": "2025-12-31",
-    "dataFim": "2026-12-31",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954605000160/2024/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
