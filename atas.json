@@ -216,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "00201",
+    "objeto": "Registro de Preços Bem Consumo - Aquisição de Fórmulas Nutricionais em Sistema Aberto Manipuladas e Envasados",
+    "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+    "dataInicio": "2026-02-14",
+    "dataFim": "2027-02-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/27080605000196/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "01",
     "objeto": "Contratação de empresa para fornecimento de mobiliário de escritório, para atender a demanda da Secretaria de Estado de Desenvolvimento Social (SEDS), pelo período de 12 (doze) meses.",
     "orgao": "ESTADO DE GOIAS",
@@ -336,6 +348,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0017.00.2025.GOV.HUOC.PE",
+    "objeto": "Registro de Preços para a eventual fornecimento de REAGENTES PARA O LABORATÓRIO CLINICO COM CESSÃO DE EQUIPAMENTOS EM REGIME DE COMODATO PARA REALIZAÇÃO DE DOSAGEM EM BIOQUÍMICA, HORMÔNIOS E MARCADORES TUMORAIS (SEI Nº 0040609536.000028/2024-31)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001325/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "117",
     "objeto": "REGISTRO DE PREÇO para futuras e eventuais aquisições de Gêneros Alimentícios para atender as necessidades da Administração Municipal.",
     "orgao": "FUNDO MUNICIPAL DE EDUCACAO",
@@ -416,6 +440,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/13128780004431/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.00.2025.GOV.UPEGARANHUNS.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE ÁGUA MINERAL E GARRAFÕES DE 20 LITROS VAZIOS PARA ATENDER AS NECESSIDADE DA UNIVERSIDADE DE PERNAMBUCO",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-30",
+    "dataFim": "2027-01-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -504,18 +540,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0001.00.2025.GOV.UPEGARANHUNS.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA FORNECIMENTO EVENTUAL DE AÇUCAR E CAFÉ",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-24",
-    "dataFim": "2027-01-23",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "28",
     "objeto": "AQUISIÇÃO DE OVOS DE GALINHA E OVOS DE CODORNA",
     "orgao": "MUNICIPIO DE SUZANO",
@@ -540,14 +564,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0012.00.2025.GOV.HUOC.PE",
-    "objeto": "Registro de Preço para o eventual fornecimento de REAGENTES E OUTROS INSUMOS DESTINADOS A AGÊNCIA TRANSFUSIONAL COM CESSÃO DE EQUIPAMENTOS A TÍTULO DE COMODATO, visando atender a necessidade das Unidades do Complexo Hospitalar da UPE - UCH/UPE (SEI Nº 0040609916.000029/2024-10)",
+    "numero": "ARP.0024.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEIO DE CONTRASTE)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-23",
-    "dataFim": "2027-01-21",
+    "dataInicio": "2026-01-24",
+    "dataFim": "2027-01-23",
     "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001325/2026/000001",
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -732,6 +756,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0011.03.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-17",
+    "dataFim": "2027-01-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "264",
     "objeto": "Contratação de empresa para impressão de material para aplicação das provas do Programa RENALFA - Rede Nacional de Articulação e mobilização do Compromisso Nacional da Criança Alfabetizada do Município de Macaíba/RN.",
     "orgao": "MUNICIPIO DE MACAIBA",
@@ -792,18 +828,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.03.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-15",
-    "dataFim": "2027-01-14",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "1",
     "objeto": "Aquisição de medicamentos.",
     "orgao": "MUNICIPIO DE CAMPO REDONDO",
@@ -824,18 +848,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/12262721000159/2024/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0005.06.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-15",
-    "dataFim": "2027-01-14",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -876,7 +888,7 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0003.10.2025.GOV.PROCAPE.PE",
+    "numero": "ARP.0005.08.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
     "dataInicio": "2026-01-14",
