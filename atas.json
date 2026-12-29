@@ -228,6 +228,66 @@
     "itensTexto": ""
   },
   {
+    "numero": "001/SESP",
+    "objeto": "ID:24.12.4.017; 24.12.4.001; 24.12.3.002; 24.12.3.011;\r\nRegistro de Preços para aquisição de infraestrutura e equipamentos para implantação de solução para interconexão e transporte de dados e imagens entre os postos avançados do GEFRON, Base Operacional do GEFRON, Pontos de fiscalização e Pontos de monitoramento eletrônico, para atender as demandas do Grupo Especial de Segurança de Fronteira  GEFRON.\r\n",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-01-09",
+    "dataFim": "2027-01-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARPC.0001.00.2025.GOV.SAD.PE",
+    "objeto": "Formação de Registro de Preços Corporativo para o fornecimento eventual de Etiqueta Patrimonial, visando atender às necessidades dos órgãos da Administração Direta, Fundos Especiais, Autarquias e Fundações Públicas integrantes do Poder Executivo do Estado de Pernambuco",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-01-09",
+    "dataFim": "2027-01-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "1",
+    "objeto": "Registro de preço para locação de veículos automotores, para atender as necessidades da Prefeitura Municipal de Barra Velha/SC e suas respectivas secretarias conforme detalhado na tabela a seguir, de acordo com as condições e exigências estipuladas neste documento.",
+    "orgao": "MUNICIPIO DE BARRA VELHA",
+    "dataInicio": "2026-01-08",
+    "dataFim": "2027-01-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "2",
+    "objeto": "Registro de preço para locação de veículos automotores, para atender as necessidades da Prefeitura Municipal de Barra Velha/SC e suas respectivas secretarias conforme detalhado na tabela a seguir, de acordo com as condições e exigências estipuladas neste documento.",
+    "orgao": "MUNICIPIO DE BARRA VELHA",
+    "dataInicio": "2026-01-08",
+    "dataFim": "2027-01-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "Registro de preço para locação de veículos automotores, para atender as necessidades da Prefeitura Municipal de Barra Velha/SC e suas respectivas secretarias conforme detalhado na tabela a seguir, de acordo com as condições e exigências estipuladas neste documento.",
+    "orgao": "MUNICIPIO DE BARRA VELHA",
+    "dataInicio": "2026-01-08",
+    "dataFim": "2027-01-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "114",
     "objeto": "FORMALIZAÇÃO DE ATA REGISTRO DE PREÇOS, ATRAVÉS DE PREGÃO ELETRÔNICO DO TIPO MENOR PREÇO POR ITEM, PARA EVENTUAL CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA PARA AQUISIÇÃO DE CESTAS BÁSICAS DEVIDAMENTE ACONDICIONADA, DESTINADOS A ATENDER A DEMANDA DO BENEFÍCIOS EVENTUAIS DA DIRETORIA DE POLÍTICAS PÚBLICAS SETORIAIS OFERTADA PELA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO.",
     "orgao": "SECRETARIA MUNICIPAL DA ASSISTENCIA SOCIAL - SEMAS",
@@ -284,6 +344,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2024/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "017/SEPLAG",
+    "objeto": "RP para contratação de empresa especializada no fornecimento de mão de obra na prestação de serviços de VIGILÂNCIA ARMADA E DESARMADA - Interior Estado de Mato Grosso.",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2025-12-30",
+    "dataFim": "2026-12-29",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415000497/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
