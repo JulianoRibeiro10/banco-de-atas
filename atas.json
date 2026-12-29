@@ -264,14 +264,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "6",
-    "objeto": "Aquisição de material hospitalar",
+    "numero": "2",
+    "objeto": "Aquisição de medicamentos.",
     "orgao": "MUNICIPIO DE CAMPO REDONDO",
-    "dataInicio": "2026-01-20",
-    "dataFim": "2027-01-19",
+    "dataInicio": "2026-01-21",
+    "dataFim": "2027-01-20",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08358723000179/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "Aquisição de medicamentos.",
+    "orgao": "MUNICIPIO DE CAMPO REDONDO",
+    "dataInicio": "2026-01-21",
+    "dataFim": "2027-01-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08358723000179/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -312,8 +324,8 @@
     "itensTexto": ""
   },
   {
-    "numero": "5",
-    "objeto": "Aquisição de combustível tipo Óleo Diesel Comum",
+    "numero": "1",
+    "objeto": "Aquisição de medicamentos.",
     "orgao": "MUNICIPIO DE CAMPO REDONDO",
     "dataInicio": "2026-01-15",
     "dataFim": "2027-01-14",
@@ -332,6 +344,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0001.00.2025.GOV.FUNDARPE.PE",
+    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS para contratação de prestação de serviços de LOCAÇÃO E MANUTENÇÃO DE GERADORES, visando atender às necessidades do(s) Festivais, Ciclos e Eventos Culturais, promovidos e/ou apoiados pelo Estado de Pernambuco.",
+    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
+    "dataInicio": "2026-01-13",
+    "dataFim": "2027-01-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
