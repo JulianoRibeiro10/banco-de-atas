@@ -204,6 +204,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "9",
+    "objeto": "REGISTRO DE PREÇO PARA EVENTUAL E FUTURA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM AR-CONDICIONADO, PARA ATENDER AS NECESSIDADES DA CÂMARA MUNICIPAL DE BODÓ/RN.",
+    "orgao": "CAMARA MUNICIPAL DE BODO",
+    "dataInicio": "2026-02-20",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02301773000133/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "06/2025-LABORESE MEDICINA OCUPACIONAL LTDA",
+    "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MEDICINA DO TRABALHO PARA ELABORAÇÃO DE LAUDOS DE INSALUBRIDADE E PERICULOSIDADE, E DE ELABORAÇÃO/ATUALIZAÇÃO DE LAUDO TÉCNICO DE CONDIÇÕES AMBIENTAIS DE TRABALHO (LTCAT), EM ATENDIMENTO ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE ARACAJU (CMA) E EM CUMPRIMENTO ÀS NORMAS REGULAMENTADORAS E LEGISLAÇÕES PERTINENTES VIGENTES RELACIONADAS À SAÚDE E SEGURANÇA DO TRABALHO.",
+    "orgao": "ARACAJU CAMARA MUNICIPAL",
+    "dataInicio": "2026-02-20",
+    "dataFim": "2027-02-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0003",
     "objeto": "Aquisição de Fralda Descartável",
     "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
@@ -212,6 +236,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01866",
+    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-02-18",
+    "dataFim": "2027-02-17",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "1",
+    "objeto": "Aquisição de Kit de Material Escolar - PCRA-69/2024",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-02-17",
+    "dataFim": "2027-02-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -264,18 +312,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0002.00.2025.GOV.DAG-SDS.PE",
-    "objeto": "Registro de Preços para contratação eventual de prestação de serviços de CAPACITAÇÃO DE PESSOAL - CURSO PRESENCIAL DE VOO POR INSTRUMENTO EM SIMULADOR E AERONAVE DE ASA ROTATIVA, visando atender as necessidades do Grupamento Tático Aéreo de Pernambuco (GTA/SDS/PE)",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-12",
-    "dataFim": "2027-02-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "4",
     "objeto": "Contratação de uma empresa especializada para fornecer materiais de consumo e equipamentos permanentes de tecnologia da informação, destinados à reposição e ao atendimento das demandas das escolas da Rede Pública Municipal de Ensino e da Secretaria Municipal de Educação de Macaíba/RN.",
     "orgao": "MUNICIPIO DE MACAIBA",
@@ -308,6 +344,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08313923000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.00.2025.GOV.DEFN.PE",
+    "objeto": "Formação de Ata de Registro de Preçosparaofornecimento eventual de Gêneros Alimentícios",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-09",
+    "dataFim": "2027-02-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -356,18 +404,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2024/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "00993",
-    "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR COM EQUIPAMENTO EM COMODATO (EMBALAGEM DESCARTÁVEL TIPO PAPEL GRAU CIRURGICO)",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-02-06",
-    "dataFim": "2027-02-05",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -428,18 +464,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/44956238000160/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "3",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA RECARGA DE TONER E REFIS DE TINTA EM ATENDIMENTO A DEMANDA DA CÂMARA MUNICIPAL BODÓ/RN.",
-    "orgao": "CAMARA MUNICIPAL DE BODO",
-    "dataInicio": "2026-02-05",
-    "dataFim": "2027-02-04",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02301773000133/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
