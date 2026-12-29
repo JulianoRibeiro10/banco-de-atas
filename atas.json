@@ -180,6 +180,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "21",
+    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA AQUISIÇÃO E ENTREGA PARCELADA DE MATERIAIS E PEÇAS PARA CONDICIONADORES DE AR PARA CÂMARA MUNICIPAL DE BARUERI.",
+    "orgao": "CAMARA MUNICIPAL DE BARUERI",
+    "dataInicio": "2026-02-14",
+    "dataFim": "2027-02-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06289000000130/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "085/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de veículos, inclusive adaptados, zero km, primeiro emplacamento, para atender as necessidades dos municípios consorciados ao CODANORTE",
     "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
@@ -228,6 +240,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "4",
+    "objeto": "Registro de preço para fornecimento de óleo diesel tipo (B S10), para abastecimento da frota da Secretaria Municipal de Obras e Serviços Públicos e Secretaria Municipal de Agricultura, Pecuária e Pesca. Conforme Termo de Referência.",
+    "orgao": "MUNICIPIO DE BARRA VELHA",
+    "dataInicio": "2026-01-14",
+    "dataFim": "2027-01-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "001/SESP",
     "objeto": "ID:24.12.4.017; 24.12.4.001; 24.12.3.002; 24.12.3.011;\r\nRegistro de Preços para aquisição de infraestrutura e equipamentos para implantação de solução para interconexão e transporte de dados e imagens entre os postos avançados do GEFRON, Base Operacional do GEFRON, Pontos de fiscalização e Pontos de monitoramento eletrônico, para atender as demandas do Grupo Especial de Segurança de Fronteira  GEFRON.\r\n",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -252,18 +276,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "1",
-    "objeto": "Registro de preço para locação de veículos automotores, para atender as necessidades da Prefeitura Municipal de Barra Velha/SC e suas respectivas secretarias conforme detalhado na tabela a seguir, de acordo com as condições e exigências estipuladas neste documento.",
-    "orgao": "MUNICIPIO DE BARRA VELHA",
-    "dataInicio": "2026-01-08",
-    "dataFim": "2027-01-08",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "2",
     "objeto": "Registro de preço para locação de veículos automotores, para atender as necessidades da Prefeitura Municipal de Barra Velha/SC e suas respectivas secretarias conforme detalhado na tabela a seguir, de acordo com as condições e exigências estipuladas neste documento.",
     "orgao": "MUNICIPIO DE BARRA VELHA",
@@ -284,6 +296,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "PE016",
+    "objeto": "Registro de Preço para fornecimento de refeições tipo marmitex destinadas às diversas secretarias do Município de Porto Seguro – BA.",
+    "orgao": "MUNICIPIO DE PORTO SEGURO",
+    "dataInicio": "2026-01-08",
+    "dataFim": "2027-01-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13635016000112/2024/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
