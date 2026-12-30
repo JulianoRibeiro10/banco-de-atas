@@ -204,6 +204,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "03216",
+    "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR EM ATENDIMENTO A REDE SESA.",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-03-12",
+    "dataFim": "2027-03-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "002/SESP",
+    "objeto": "ID: 24.08.4.005\r\nAquisição equipamentos de videomonitoramento, sendo câmeras do tipo Bullet, Speed Dome, OCR/LPR, Switch, Nobreak e Armário Outdoor.",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-03-12",
+    "dataFim": "2027-03-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0006",
     "objeto": "Aquisição de Fita Métrica",
     "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
@@ -288,6 +312,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0011.00.2025.GOV.HAM.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR ( AQUISIÇÃO DE MATERIAL KIT DE CURATIVO P/ TERAPIA POR PRESSÃO NEGATIVA )",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-03-10",
+    "dataFim": "2027-03-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0010.02.2025.GOV.HAM.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de material médico hospitalar destinado ao serviço de anestesia, visando atender as necessidades do Hospital Agamenon Magalhães",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-03-10",
+    "dataFim": "2027-03-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0010.03.2025.GOV.HAM.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de material médico hospitalar destinado ao serviço de anestesia, visando atender as necessidades do Hospital Agamenon Magalhães",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-03-09",
+    "dataFim": "2027-03-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "099",
     "objeto": "REGISTRO DE PREÇOS para futuras aquisições de Móveis e Eletroeletrônicos, para atender as necessidades do Município.",
     "orgao": "FUNDO MUNICIPAL DE EDUCACAO",
@@ -296,18 +356,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/44956238000160/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "03234",
-    "objeto": "REGISTRO DE PREÇO - MATERIAL MEDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-03-06",
-    "dataFim": "2027-03-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -416,18 +464,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0002.00.2025.GOV.SEPDEC.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de CONES DE SINALIZAÇÃO e FITAS DE ISOLAMENTO, visando atender às demandas da Secretaria Executiva de Proteção e Defesa Civil (SEPDEC/SDS).",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-17",
-    "dataFim": "2027-02-17",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -620,18 +656,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0002.02.2025.GOV.HEMOPE.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Reagentes e Ponteiras para Testes Imuno-hematológicos, com Cessão em Comodato de Equipamentos e Fornecimento de Acessórios para Testes em Microtubos visando abastecimento do Hemocentro Recife e Hemorrede (Caruaru , Garanhuns e Petrolina), conforme as condições, especificações, quantidades e exigências contidas nos Estudos Técnicos Preliminares e no Termo de Referência.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-06",
-    "dataFim": "2027-02-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1220,18 +1244,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01105329000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "001/SESP",
-    "objeto": "ID:24.12.4.017; 24.12.4.001; 24.12.3.002; 24.12.3.011;\r\nRegistro de Preços para aquisição de infraestrutura e equipamentos para implantação de solução para interconexão e transporte de dados e imagens entre os postos avançados do GEFRON, Base Operacional do GEFRON, Pontos de fiscalização e Pontos de monitoramento eletrônico, para atender as demandas do Grupo Especial de Segurança de Fronteira  GEFRON.\r\n",
-    "orgao": "ESTADO DE MATO GROSSO",
-    "dataInicio": "2026-01-09",
-    "dataFim": "2027-01-08",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
