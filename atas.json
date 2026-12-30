@@ -204,6 +204,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0005.00.2025.GOV.FUNDARPE.PE",
+    "objeto": "Formação de Ata de Registro de Preços para a eventual prestação de serviços de CONFECÇÃO/LOCAÇÃO/MONTAGEM/MANUTENÇÃO/DESMONTAGEM DE ELEMENTOS DE DECORAÇÃO URBANA E ILUMINAÇÃO",
+    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
+    "dataInicio": "2026-03-01",
+    "dataFim": "2027-02-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "5",
     "objeto": "Persianas verticais",
     "orgao": "RIO GRANDE DO NORTE TRIBUNAL DE JUSTICA DO ESTADO",
@@ -212,18 +224,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08546459000105/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "03665",
-    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTO - ",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-02-26",
-    "dataFim": "2027-02-25",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -252,14 +252,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0039.00.2025.GOV.FES-PE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA FORNECIMENTO EVENTUAL DE MEDICAMENTOS ANTIMICROBIANOS INJETÁVEIS PARA UM PERÍODO DE 12(DOZE) MERSES PARA ATENDER AS NECESSIDADES DO HOSPITAL JABOATÃO PRAZERES",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "numero": "1",
+    "objeto": "AQUISIÇÃO DE 250 (DUZENTOS E CINQUENTA) CARTEIRAS DE IDENTIDADE FUNCIONAL E 150 (CENTO E CINQUENTA) PORTA-DOCUMENTOS EM COURO.",
+    "orgao": "CAMARA MUNICIPAL DE SUMARE",
     "dataInicio": "2026-02-25",
     "dataFim": "2027-02-25",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "link": "https://pncp.gov.br/app/atas/01739541000107/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01983",
+    "objeto": "REGISTRO DE PREÇO PARA FUTURAS E EVENTUAIS AQUISIÇÕES DE PEÇAS E MATERIAIS CONSUMÍVEIS E SOBRESSALENTES",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-02-20",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -324,14 +336,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.00.2025.GOV.FUNDARPE.PE",
-    "objeto": "Formação de Ata de Registro de Preços para a eventual prestação de serviços de agenciamento de reserva e hospedagem em hotéis e/ou pousadas em todo território brasileiro",
-    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
-    "dataInicio": "2026-02-19",
-    "dataFim": "2027-02-19",
+    "numero": "ARP.0002.00.2025.GOV.SEPDEC.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de CONES DE SINALIZAÇÃO e FITAS DE ISOLAMENTO, visando atender às demandas da Secretaria Executiva de Proteção e Defesa Civil (SEPDEC/SDS).",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-17",
+    "dataFim": "2027-02-17",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
