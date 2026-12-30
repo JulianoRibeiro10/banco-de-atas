@@ -216,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "0025159941",
+    "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-15",
+    "dataFim": "2027-04-15",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "139",
     "objeto": "Aquisição de Kit de Dispositivo Intrauterino (DIU) e DIU Estéril para atender as necessidades da Secretaria Municipal de Saúde – SEMUS",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -252,6 +264,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "08040",
+    "objeto": "REGISTRO DE PREÇO INSUMOS DE LABORATORIO",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "4",
+    "objeto": "Contratação de empresa para o fornecimento de fogos de artifícios para o município de Passa e Fica/RN, para atender as necessidades da Secretaria Municipal de Desenvolvimento Econômico e Meio Ambiente",
+    "orgao": "MUNICIPIO DE PASSA E FICA",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144982000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0003.00.2025.GOV.SEAP.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de EQUIPAMENTOS ODONTOLÓGICOS visando atender as necessidades da Secretaria de Administração Penitenciária e Ressocialização –SEAP",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "74",
     "objeto": "CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE RECOMPOSIÇÃO ASFÁLTICA (TAPA BURACOS), COM CBUQ (CONCRETO BETUMINOSO USINADO A QUENTE) EM DIVERSAS VIAS DO MUNICÍPIO",
     "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
@@ -260,6 +308,54 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "004/SESP",
+    "objeto": "ID: 24.08.4.005\r\nAquisição equipamentos de videomonitoramento, sendo câmeras do tipo Bullet, Speed Dome, OCR/LPR, Switch, Nobreak e Armário Outdoor.",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "63",
+    "objeto": "Aquisição de aviamentos para atender as demandas da Secretaria de Trabalho, Habitação e Assistência Social.",
+    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "008/SEDUC",
+    "objeto": "Aquisição de MOBILIÁRIO para a execução das políticas educacionais da Secretaria de Educação do Estado do Mato Grosso.",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/03507415000810/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "79",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL DE EXPEDIENTE PARA ATENDER AS DEMANDAS DAS UNIDADES ADMINISTRATIVAS DA PREFEITURA MUNICIPAL DE JEQUIÉ. ",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -336,18 +432,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "06378",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-04-08",
-    "dataFim": "2027-04-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0012.07.2025.GOV.HAM.PE",
     "objeto": "Registro de Preços para o fornecimento eventual de material de consumo (aquisição de materiais de almoxarifado) visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Otávio de Freitas, Hospital Regional do Agreste e da Secretaria de Saúde",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
@@ -368,18 +452,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "3",
-    "objeto": "A presente contratação tem por objeto o fornecimento contínuo de gás liquefeito de petróleo (GLP) embalado em botijões de 13 kg, destinado ao atendimento das necessidades operacionais dos diversos órgãos públicos vinculados à Prefeitura Municipal de Passa e Fica/RN.",
-    "orgao": "MUNICIPIO DE PASSA E FICA",
-    "dataInicio": "2026-04-03",
-    "dataFim": "2027-04-03",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08144982000105/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -516,18 +588,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "003/SESP",
-    "objeto": "ID 24.12.3.004 - GEFRON - Registro de Preços - EPI (Equipamentos Proteção individual), para atendimento da singular demanda operacional do  do Grupo Especial de Segurança de Fronteira (GEFRON) do Estado de Mato Grosso.",
-    "orgao": "ESTADO DE MATO GROSSO",
-    "dataInicio": "2026-04-01",
-    "dataFim": "2027-03-31",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "07/2025",
     "objeto": "Registro de preços para a aquisição de hidrômetros unijato Q3=1,0m³/h R80, conforme Portaria Inmetro nº. 155/2022, especificações, condições e exigências estabelecidas no Anexo I (Termo de Referência) do Edital.",
     "orgao": "SAECIL-SUPERINT.DE AGUA E ESGOTO DA CIDADE DE LEME",
@@ -548,18 +608,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46675997000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0059.02.2025.GOV.FES-PE.PE",
-    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS, DO TIPO BOLSAS PARA OSTOMIA, VISANDO ATENDER AS NECESSIDADES DOS HOSPITAIS E ESTABELECIMENTOS VINCULADOS À SECRETARIA ESTADUAL DE SAÚDE DE PERNAMBUCO.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-01",
-    "dataFim": "2027-04-01",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -620,6 +668,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000011",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0014.00.2025.GOV.HOF.PE",
+    "objeto": "Formação de Ata de Registro de Preços para o fornecimento eventual de OPME(s)do tipo PRÓTESE TOTAL DE JOELHO e FIXADOR, visando atender as necessidades do Hospital Otávio de Freitas, conforme as condições, especificações, quantidades e exigências contidas no Termo de Referência.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-03-27",
+    "dataFim": "2027-03-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -752,18 +812,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "44",
-    "objeto": "Contratação dos serviços de lavagem de veículos destinados a atender as demandas das Secretarias Municipais de Jardim do Seridó, nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
-    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
-    "dataInicio": "2026-03-21",
-    "dataFim": "2027-03-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1124,18 +1172,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/24417065000103/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0013.00.2025.GOV.HOF.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS DO TIPO INSUMOS PARA OXIGENOTERAPIA, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL OTÁVIO DE FREITAS.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-11",
-    "dataFim": "2027-03-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2024,18 +2060,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/09159666000161/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "004/SEDUC",
-    "objeto": "Aquisição de KITS DE MATERIAL ESCOLAR na modalidade Pregão Eletrônico com REGISTRO DE PREÇO, visando atender às necessidades da Secretaria de Estado de Educação de Mato Grosso, para o ano letivo de 2025.",
-    "orgao": "ESTADO DE MATO GROSSO",
-    "dataInicio": "2026-01-16",
-    "dataFim": "2027-01-15",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/03507415000810/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
