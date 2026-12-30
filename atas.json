@@ -216,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "029/SES",
+    "objeto": "AQUISIÇÃO DE EPI PARA ATENDER AO LABORATÓRIO CENTRAL DE SAÚDE PÚBLICA DO ESTADO DE MATO GROSSO, NOS TERMOS DA TABELA ABAIXO, NA QUAL TAMBÉM ESTÃO INDICADOS OS VALORES UNITÁRIOS E O VALOR GLOBAL, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO.",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-04-22",
+    "dataFim": "2027-04-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/03507415000225/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0025160140",
     "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -260,6 +272,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0049.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE ALVENARIA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-14",
+    "dataFim": "2027-04-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -468,6 +492,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0047.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL PARA PINTURA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-09",
+    "dataFim": "2027-04-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0024990900",
     "objeto": "Aquisição de soluções parenterais de grande volume (SPGV), para atendimento da demanda do Hospital Municipal São José e Secretaria da Saúde",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -564,30 +600,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0046.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-04-02",
-    "dataFim": "2027-04-01",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0046.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-04-02",
-    "dataFim": "2027-04-01",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP nº 009/2026",
     "objeto": "O objeto da presente licitação versa sobre a contratação de empresa especializada na prestação de serviços de injeção mecânica e eletrônica diesel, destinada à manutenção de veículos pertencentes à frota municipal, conforme condições, quantidades e exigências estabelecidas no Anexo I – Termo de Referência/Especificações do objeto do Edital e seus anexos.",
     "orgao": "MUNICIPIO DE OURO FINO",
@@ -668,6 +680,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "8",
+    "objeto": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1488,18 +1512,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "2",
-    "objeto": "AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ELÉTRICO E HIDRÁULICO.",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-02-20",
-    "dataFim": "2027-02-19",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "3",
     "objeto": "AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ELÉTRICO E HIDRÁULICO.",
     "orgao": "MUNICIPIO DE JANDAIRA",
@@ -2204,6 +2216,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13097050000180/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "068601/2024",
+    "objeto": "Registro de Preços para futura e eventual aquisição de Auto Transporte de Material (ATM) Pick-Up pequena 4x2, para o Corpo de Bombeiros Militar de Santa Catarina (CBMSC)",
+    "orgao": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
+    "dataInicio": "2026-01-06",
+    "dataFim": "2027-01-05",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/82951351000142/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
