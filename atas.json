@@ -168,6 +168,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "066601/2024",
+    "objeto": "Registro de Preços para futura e eventual aquisição de equipamentos de proteção respiratória, para o Corpo de Bombeiros Militar de Santa Catarina (CBMSC) e Unidades Participantes.",
+    "orgao": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
+    "dataInicio": "2026-06-01",
+    "dataFim": "2027-01-05",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/82951351000142/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "017",
     "objeto": "[Portal de Compras Públicas] - Registro de Preços para a aquisição de combustível automotivo (Óleo Diesel S10), no atacado, visando abastecer os veículos/equipamentos lotados na Assessoria de Assuntos Estratégicos, Secretaria Municipal de Educação, Secretaria Municipal de Saúde e Secretaria Municipal de Obras e Serviços Urbanos do Município de Curvelo – Minas Gerais.",
     "orgao": "MUNICIPIO DE CURVELO",
@@ -200,6 +212,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/17695024000105/2024/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "209",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE LANCHES E REFEIÇÕES PRONTAS E BEBIDAS",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "dataInicio": "2026-04-03",
+    "dataFim": "2027-04-03",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -276,6 +300,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "003/SESP",
+    "objeto": "ID 24.12.3.004 - GEFRON - Registro de Preços - EPI (Equipamentos Proteção individual), para atendimento da singular demanda operacional do  do Grupo Especial de Segurança de Fronteira (GEFRON) do Estado de Mato Grosso.",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-03-31",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "07/2025",
+    "objeto": "Registro de preços para a aquisição de hidrômetros unijato Q3=1,0m³/h R80, conforme Portaria Inmetro nº. 155/2022, especificações, condições e exigências estabelecidas no Anexo I (Termo de Referência) do Edital.",
+    "orgao": "SAECIL-SUPERINT.DE AGUA E ESGOTO DA CIDADE DE LEME",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-03-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46675997000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0024944701",
     "objeto": "Aquisição de Materiais Gerais de Uso Hospitalar.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -300,6 +348,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0043.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-28",
+    "dataFim": "2027-03-27",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "17",
     "objeto": "REFERENTE AO REGISTRO DE PRECOS PARA SERVICOS DE ARBITRAGEM PARA USO EM COMPETICOES PROMOVIDAS OU COM PARTICIPACAO DE EQUIPE DO MUNICIPIO.",
     "orgao": "MUNICIPIO DE AJURICABA",
@@ -308,6 +368,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/87613253000119/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0039.02.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (SISTEMA PARA IMPLANTE DE VÁLVULA CARDÍACA TRANSCATETER)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-27",
+    "dataFim": "2027-03-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0039.03.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (SISTEMA PARA IMPLANTE DE VÁLVULA CARDÍACA TRANSCATETER)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-27",
+    "dataFim": "2027-03-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -380,18 +464,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/88187935000170/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0042.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-24",
-    "dataFim": "2027-03-23",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -476,30 +548,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0042.02.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-20",
-    "dataFim": "2027-03-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0042.03.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-20",
-    "dataFim": "2027-03-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
