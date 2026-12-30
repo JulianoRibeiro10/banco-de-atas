@@ -204,6 +204,66 @@
     "itensTexto": ""
   },
   {
+    "numero": "5",
+    "objeto": "Persianas verticais",
+    "orgao": "RIO GRANDE DO NORTE TRIBUNAL DE JUSTICA DO ESTADO",
+    "dataInicio": "2026-02-27",
+    "dataFim": "2027-02-27",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08546459000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "03665",
+    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTO - ",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-02-26",
+    "dataFim": "2027-02-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "08/2025-COMERCIAL CAETANO LTDA",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE ELETRODOMÉSTICOS PARA ATENDER ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE ARACAJU.",
+    "orgao": "ARACAJU CAMARA MUNICIPAL",
+    "dataInicio": "2026-02-26",
+    "dataFim": "2027-02-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "8",
+    "objeto": "SISTEMA DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA COM PROFISSIONAL ESPECIALIZADO NA CONFECÇÃO DE PRÓTESES DENTÁRIAS TOTAIS E REMOVÍVEIS PARA SUPRIR AS NECESSIDADES EM ATENDIMENTO AOS CIDADÃOS QUE USUFRUEM DOS SERVIÇOS PRESTADOS PELO SERVIÇO DE SAÚDE BUCAL DO MUNICÍPIO DE SÃO JOSE DO RIO PARDO.",
+    "orgao": "MUNICIPIO DE SAO JOSE DO RIO PARDO",
+    "dataInicio": "2026-02-26",
+    "dataFim": "2027-02-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45741659000137/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0039.00.2025.GOV.FES-PE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA FORNECIMENTO EVENTUAL DE MEDICAMENTOS ANTIMICROBIANOS INJETÁVEIS PARA UM PERÍODO DE 12(DOZE) MERSES PARA ATENDER AS NECESSIDADES DO HOSPITAL JABOATÃO PRAZERES",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-25",
+    "dataFim": "2027-02-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "9",
     "objeto": "REGISTRO DE PREÇO PARA EVENTUAL E FUTURA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM AR-CONDICIONADO, PARA ATENDER AS NECESSIDADES DA CÂMARA MUNICIPAL DE BODÓ/RN.",
     "orgao": "CAMARA MUNICIPAL DE BODO",
@@ -264,18 +324,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARPC.0011.00.2025.GOV.SAD.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de material de expediente sustentável visando atender as necessidades dos órgãos da Administração Direta, dos fundos especiais, Autarquias e Fundações Públicas integrantes do Poder Executivo do Estado de Pernambuco",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-19",
-    "dataFim": "2027-02-18",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0004.00.2025.GOV.FUNDARPE.PE",
     "objeto": "Formação de Ata de Registro de Preços para a eventual prestação de serviços de agenciamento de reserva e hospedagem em hotéis e/ou pousadas em todo território brasileiro",
     "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
@@ -284,18 +332,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "01866",
-    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-02-18",
-    "dataFim": "2027-02-17",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -320,6 +356,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/27080605000196/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "Registro de Preços para futura e eventual contratação de empresa para prestação de serviços de sistema modular pré-fabricado (construção off site) em painéis de aço galvalume (liga de alumínio e zinco) revestido por espuma rígida de poliisocianurato (PIR), com fornecimento integrado de materiais permanente para atender a demanda do CODANORTE e dos municípios consorciados ao CODANORTE",
+    "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
+    "dataInicio": "2026-02-14",
+    "dataFim": "2027-02-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/19193527000108/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -392,6 +440,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08313923000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "42",
+    "objeto": "PE 90054/2024 -Registro de preço para fornecimento de água potável, inclusos transporte e distribuição com caminhão pipa, motorista e ajudante, em até 24.000 m³.",
+    "orgao": "MUNICIPIO DE JAGUARIUNA",
+    "dataInicio": "2026-02-11",
+    "dataFim": "2027-02-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46410866000171/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -528,6 +588,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "7",
+    "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO E ENTREGA PARCELADA DE GÊNEROS ALIMENTÍCIOS (BISCOITOS, PÃO INTEGRAL, FRIOS, ETC...), CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+    "orgao": "CAMARA MUNICIPAL DE BARUERI",
+    "dataInicio": "2026-02-04",
+    "dataFim": "2027-02-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "8",
+    "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO E ENTREGA PARCELADA DE GÊNEROS ALIMENTÍCIOS (BISCOITOS, PÃO INTEGRAL, FRIOS, ETC...), CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+    "orgao": "CAMARA MUNICIPAL DE BARUERI",
+    "dataInicio": "2026-02-04",
+    "dataFim": "2027-02-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "00002",
     "objeto": "Registro de preços para contratação(ões) futura(s) de Serviço de Agenciamento Sistematizado de Viagens Corporativas.  ",
     "orgao": "SAO PAULO SECRETARIA DA EDUCACAO",
@@ -560,30 +644,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0017.08.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-30",
-    "dataFim": "2027-01-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000008",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "03/2025-UNIGÁS DISTRIBUIDORA DE ÁGUA E GÁS LTDA -ME",
-    "objeto": "REGISTRO DE PREÇOS NA AQUISIÇÃO DE ÁGUA MINERAL E DE GARRAFÕES DE 20 LITROS VAZIOS, PARA ATENDER À NECESSIDADE DA CÂMARA MUNICIPAL DE ARACAJU.",
-    "orgao": "ARACAJU CAMARA MUNICIPAL",
-    "dataInicio": "2026-01-29",
-    "dataFim": "2027-01-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -648,6 +708,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0021.03.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR  (MATERIAL DE HEMODINÂMICA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-29",
+    "dataFim": "2027-01-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0105-B/2023",
     "objeto": "Registro de preços, objetivando futura e eventual aquisição de Câmaras frias para a Polícia Científica de Santa Catarina.",
     "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
@@ -672,18 +744,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "1",
-    "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE UTENSÍLIOS DE LIMPEZA, DESTINADOS LIMPEZA E CONSERVAÇÃO DAS DEPENDÊNCIAS DA CÂMARA MUNICIPAL DE BARUERI, ATRAVÉS DO SISTEMA DE ATA DE REGISTRO DE PREÇO, COM BASE NO DISPOSTO NO ART. 82, SEÇÃO V, DA LEI Nº 14.133, DE 1º DE ABRIL DE 2021, O QUAL DISPÕE SOBRE O SISTEMA DE REGISTRO DE PREÇOS.",
-    "orgao": "CAMARA MUNICIPAL DE BARUERI",
-    "dataInicio": "2026-01-24",
-    "dataFim": "2027-01-23",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0024.00.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEIO DE CONTRASTE)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -696,14 +756,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0017.06.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
+    "numero": "ARP.0023.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
     "dataInicio": "2026-01-24",
     "dataFim": "2027-01-23",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000010",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0013.07.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-23",
+    "dataFim": "2027-01-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000008",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -744,18 +816,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0007.02.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-22",
-    "dataFim": "2027-01-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0018.05.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HSOPITALAR (FIO CIRÚRGICO E CÊRA PARA OSSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -768,8 +828,8 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0017.09.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
+    "numero": "ARP.0013.06.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
     "dataInicio": "2026-01-22",
     "dataFim": "2027-01-21",
@@ -780,11 +840,35 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0017.07.2025.GOV.PROCAPE.PE",
+    "numero": "ARP.0017.11.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (FIOS DE SUTURA E FITA CARDÍACA)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
     "dataInicio": "2026-01-22",
     "dataFim": "2027-01-21",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000012",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0013.08.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-21",
+    "dataFim": "2027-01-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0013.09.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-21",
+    "dataFim": "2027-01-20",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000009",
@@ -924,6 +1008,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0016.03.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTULA FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-20",
+    "dataFim": "2027-01-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "5",
     "objeto": "Constituição de sistema de registro de preços para eventual aquisição futura de gêneros alimen-tícios estocáveis e congelados, a serem oferecidos na alimentação escolar, aos alunos da Rede Municipal de Ensino, pelo Departamento de Alimentação Escolar, e abastecimento do Centro dia do Idoso pelo período de 12 (doze) meses, conforme Edital e Anexos",
     "orgao": "MUNICIPIO DE AMPARO",
@@ -932,6 +1028,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0011.04.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-01-17",
+    "dataFim": "2027-01-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -984,18 +1092,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0005.05.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-15",
-    "dataFim": "2027-01-14",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "1",
     "objeto": "Aquisição de medicamentos.",
     "orgao": "MUNICIPIO DE CAMPO REDONDO",
@@ -1020,18 +1116,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0005.09.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-14",
-    "dataFim": "2027-01-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "4",
     "objeto": "Registro de preço para fornecimento de óleo diesel tipo (B S10), para abastecimento da frota da Secretaria Municipal de Obras e Serviços Públicos e Secretaria Municipal de Agricultura, Pecuária e Pesca. Conforme Termo de Referência.",
     "orgao": "MUNICIPIO DE BARRA VELHA",
@@ -1040,18 +1124,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83102830000157/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0005.07.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-14",
-    "dataFim": "2027-01-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1172,18 +1244,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/06554190000175/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "017/SEPLAG",
-    "objeto": "RP para contratação de empresa especializada no fornecimento de mão de obra na prestação de serviços de VIGILÂNCIA ARMADA E DESARMADA - Interior Estado de Mato Grosso.",
-    "orgao": "ESTADO DE MATO GROSSO",
-    "dataInicio": "2025-12-30",
-    "dataFim": "2026-12-29",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/03507415000497/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
