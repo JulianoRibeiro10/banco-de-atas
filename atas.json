@@ -36,6 +36,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "25/2025",
+    "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE VEÍCULOS DA LINHA LEVE, AFIM DE ATENDER AS NECESSIDADES DOS ENTES CONSORCIADOS AO CIMINAS",
+    "orgao": "CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS",
+    "dataInicio": "2026-09-14",
+    "dataFim": "2027-09-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/19493732000199/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "020-004",
     "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE KIT GESTANTE, CAMA BOX, COLCHÕES, MATERIAIS DE HIGIENE PESSOAL, CAMA E BANHO, ATENDENDO A NECESSIDADE DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E SECRETARIA DE ASSISTÊNCIA SOCIAL DO MUNICÍPIO DE CAPIM GROSSO –BAHIA",
     "orgao": "MUNICIPIO DE CAPIM GROSSO",
@@ -192,6 +204,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "3",
+    "objeto": "SOLICITAÇÃO PARA  AQUISIÇÃO DE MATERIAIS, PREGOS, PARAFUSOS E VIGAS LAMINADAS EM FORMATO \"I\" EM AÇO DE MINAS, DESTINADOS À MANUTENÇÃO E RECUPERAÇÃO DE PONTES DAS ESTRADAS VICINAIS DO MUNICÍPIO DE RUBIATABA.",
+    "orgao": "MUNICIPIO DE RUBIATABA",
+    "dataInicio": "2026-04-02",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02382836000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP nº 009/2026",
     "objeto": "O objeto da presente licitação versa sobre a contratação de empresa especializada na prestação de serviços de injeção mecânica e eletrônica diesel, destinada à manutenção de veículos pertencentes à frota municipal, conforme condições, quantidades e exigências estabelecidas no Anexo I – Termo de Referência/Especificações do objeto do Edital e seus anexos.",
     "orgao": "MUNICIPIO DE OURO FINO",
@@ -216,14 +240,62 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0039.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (SISTEMA PARA IMPLANTE DE VÁLVULA CARDÍACA TRANSCATETER)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-27",
-    "dataFim": "2027-03-26",
+    "numero": "0024991222",
+    "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-04-01",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0024991139",
+    "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0024991254",
+    "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0024944701",
+    "objeto": "Aquisição de Materiais Gerais de Uso Hospitalar.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-03-31",
+    "dataFim": "2027-03-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "05994",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR PARA ATENDIMENTO A REDE SESA.",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-03-28",
+    "dataFim": "2027-03-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -260,18 +332,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08109126000100/2025/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0039.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (SISTEMA PARA IMPLANTE DE VÁLVULA CARDÍACA TRANSCATETER)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-26",
-    "dataFim": "2027-03-25",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -324,6 +384,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0042.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-24",
+    "dataFim": "2027-03-23",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "002",
     "objeto": "REGISTRO DE PREÇOS PARA A FUTURA E EVENTUAL AQUISIÇÃO DE GÁS DE COZINHA TIPO GLP (SEM BOTIJÃO) E DE BOTIJÃO/VASILHAME (VAZIO) PARA GÁS DE COZINHA, objetivando atender as necessidades de diversas Secretarias Municipais do Município de Palmeira dos Índios, Alagoas/AL, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
     "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
@@ -360,6 +432,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0042.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-20",
+    "dataFim": "2027-03-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "90007",
     "objeto": "REGISTRO DE PREÇOS para aquisição parcelada de materiais elétricos (luminárias e acessórios), para atendimento ao Termo de Cooperação Técnica nº 062/2023, firmado no âmbito do PROCEL Reluz para implementação de ações de eficiência energética no sistema de iluminação pública do Município.",
     "orgao": "MUNICIPIO DE SAO LUIZ GONZAGA",
@@ -384,6 +468,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0042.04.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-20",
+    "dataFim": "2027-03-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0042.02.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-20",
+    "dataFim": "2027-03-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0042.03.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-03-20",
+    "dataFim": "2027-03-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "4",
     "objeto": "NECESSIDADE DE CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO EVENTUAL E FUTURA DE MATERIAL DE LIMPEZA E DESCARTÁVEIS PARA ATENDER AS DEMANDAS DA CÂMARA MUNICIPAL DE NOVA CRUZ/RN",
     "orgao": "NOVA CRUZ CAMARA MUNICIPAL",
@@ -396,8 +516,8 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0008.01.2025.GOV.HGV.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de MATERIAIS ESPECIAIS PARA ENDOSCOPIA",
+    "numero": "ARP.0009.00.2025.GOV.HGV.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento de OPME(s) do tipo GRAMPEADOR CIRURGICO, visando atender as necessidades dos HOSPITAL GETULIO VARGAS, conforme as condições, especificações, quantidades e exigências contidas no anexo I do Edital.",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
     "dataInicio": "2026-03-19",
     "dataFim": "2027-03-19",
@@ -432,14 +552,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "04085",
-    "objeto": "REGISTRO DE PREÇOS - MATERIAL DE CONSUMO - LIMPEZA E HIGIENE",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-03-18",
-    "dataFim": "2027-03-17",
+    "numero": "ARP.0009.03.2025.GOV.HGV.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento de OPME(s) do tipo GRAMPEADOR CIRURGICO, visando atender as necessidades dos HOSPITAL GETULIO VARGAS, conforme as condições, especificações, quantidades e exigências contidas no anexo I do Edital.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-03-19",
+    "dataFim": "2027-03-19",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -792,30 +912,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0021.04.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR  (MATERIAL DE HEMODINÂMICA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-07",
-    "dataFim": "2027-03-06",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0008.04.2025.GOV.HGV.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de MATERIAIS ESPECIAIS PARA ENDOSCOPIA",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-06",
-    "dataFim": "2027-03-06",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "1",
     "objeto": "Instalação e fornecimento de defensa metálica.",
     "orgao": "MUNICIPIO DE BIGUACU",
@@ -912,14 +1008,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0027.02.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE HEMODINÂMICA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "numero": "16",
+    "objeto": "Registro de Preços para futuras e eventuais aquisições de gêneros alimentícios e congêneres ao Ministério Público do Estado do Amapá, conforme quantitativos e especificações técnicas constantes do Termo de Referencia e demais anexos do Edital, referente ao processo nº 20.06.0000.0012487/2024-77- MPAP.",
+    "orgao": "MINISTERIO PUBLICO DO ESTADO DO AMAPA",
     "dataInicio": "2026-02-24",
-    "dataFim": "2027-02-23",
+    "dataFim": "2027-02-24",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "link": "https://pncp.gov.br/app/atas/34869354000199/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1568,18 +1664,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45780087000103/2026/000009",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0016.03.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTULA FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-20",
-    "dataFim": "2027-01-19",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
