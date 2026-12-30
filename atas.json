@@ -240,6 +240,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "09210",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-05-05",
+    "dataFim": "2027-05-04",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0015.00.2025.GOV.HAM.PE",
+    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO EVENTUAL E AQUISIÇÃO DE MATERIAL MÉDICO E HOSPITALAR, VISANDO ATENDER AS NECESSIDADES O SERVIÇO CIRURGIA CARDÍACA DO HOSPITAL AGAMENON MAGALHÃES.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-05-05",
+    "dataFim": "2027-05-05",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "165",
     "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -264,11 +288,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0069.02.2025.GOV.FES-PE.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Medicamentos Diversos Orais Tópicos vol. 1, visando atender as necessidades do Hospital Jaboatão Prazeres.",
+    "numero": "ARP.0014.02.2025.GOV.HAM.PE",
+    "objeto": "Registro de Preços para o fornecimento de OPME(s) do tipo Órtese, Prótese, Materiais Especiais - OPME (IMPLANTE COCLEAR , PROCESSADOR DE FALA, SISTEMA FM, PRÓTESE DE OUVIDO), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Hospital Agamenon Magalhães.",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
     "dataInicio": "2026-04-30",
-    "dataFim": "2027-04-28",
+    "dataFim": "2027-04-29",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
@@ -300,6 +324,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0014.00.2025.GOV.HAM.PE",
+    "objeto": "Registro de Preços para o fornecimento de OPME(s) do tipo Órtese, Prótese, Materiais Especiais - OPME (IMPLANTE COCLEAR , PROCESSADOR DE FALA, SISTEMA FM, PRÓTESE DE OUVIDO), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Hospital Agamenon Magalhães.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-04-30",
+    "dataFim": "2027-04-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0014.01.2025.GOV.HAM.PE",
+    "objeto": "Registro de Preços para o fornecimento de OPME(s) do tipo Órtese, Prótese, Materiais Especiais - OPME (IMPLANTE COCLEAR , PROCESSADOR DE FALA, SISTEMA FM, PRÓTESE DE OUVIDO), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Hospital Agamenon Magalhães.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-04-30",
+    "dataFim": "2027-04-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "02/2025",
+    "objeto": "Registro de preços para futura e eventual aquisição de kit lanche, coffee break, marmitex e serviços de buffet, conforme as especificações mínimas exigidas no Termo de Referência, pelo período de 12 (doze) meses, com possibilidade de prorrogação.",
+    "orgao": "MUNICIPIO DE FERRAZ DE VASCONCELOS",
+    "dataInicio": "2026-04-30",
+    "dataFim": "2027-04-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46523197000144/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "166",
     "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -320,18 +380,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000006",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "08621",
-    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-04-29",
-    "dataFim": "2027-04-28",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -504,6 +552,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "12",
+    "objeto": "Aquisição de material de informática, impressoras, scanners, telefones, celulares, tablets e drones",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-04-29",
+    "dataFim": "2027-04-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "167",
     "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -536,18 +596,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45741659000137/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0068.01.2025.GOV.FES-PE.PE",
-    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS, DO TIPO INSUMOS PARA OSTOMIA, VISANDO ATENDER AS NECESSIDADES DOS HOSPITAIS E ESTABELECIMENTOS VINCULADOS À SECRETARIA ESTADUAL DE SAÚDE DE PERNAMBUCO",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-28",
-    "dataFim": "2027-04-28",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -672,6 +720,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "PMH-200325-PERP01-SAF",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DOS SERVIÇOS POR HORA TRABALHADA DE LANTERNAGEM E PINTURA, DESTINADOS À MANUTENÇÃO CORRETIVA DA FROTA DE VEÍCULOS DAS UNIDADES ADMINISTRATIVAS DO MUNICÍPIO DE HIDROLÂNDIA/CE.",
+    "orgao": "MUNICIPIO DE HIDROLANDIA",
+    "dataInicio": "2026-04-24",
+    "dataFim": "2027-04-24",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07707680000127/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "032/SES",
     "objeto": "ATA DE REGISTRO PARA EVENTUAL FUTURA AQUISIÇÃO DE INSUMOS PARA ATENDER O SETOR “CENTRO DE PROCESSAMENTO DE MATERIAIS E ESTERILIZAÇÃO – CPME",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -704,18 +764,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000014",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0006.00.2025.GOV.DAG-SDS.PE",
-    "objeto": "Formação de  Ata de Registro de Preços para o fornecimento eventual de material de consumo para os procedimentos de Cadeia de Custódia, visando atender as necessidades da Gerência Geral de Polícia Científica do Estado de Pernambuco,",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-22",
-    "dataFim": "2027-04-22",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -836,6 +884,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01091",
+    "objeto": "REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MATERIAL DE LIMPEZA DE INTERESSE DO MUNICIPIO DE AQUIRAZ/Ce.",
+    "orgao": "MUNICIPIO DE AQUIRAZ",
+    "dataInicio": "2026-04-12",
+    "dataFim": "2027-04-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07911696000157/2024/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1428,18 +1488,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "PMH-200325-ARP-SDS-01",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE PESSOA FÍSICA OU JURÍDICA PARA CONFECÇÃO DE PRÓTESES DENTÁRIAS, COM TODO O MATERIAL INCLUSO, PARA ATENDER AS NECESSIDADES DA SECRETARIA DE SAÚDE DO MUNICÍPIO DE HIDROLÂNDIA-CE",
-    "orgao": "MUNICIPIO DE HIDROLANDIA",
-    "dataInicio": "2026-03-20",
-    "dataFim": "2027-03-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07707680000127/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "4",
     "objeto": "NECESSIDADE DE CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO EVENTUAL E FUTURA DE MATERIAL DE LIMPEZA E DESCARTÁVEIS PARA ATENDER AS DEMANDAS DA CÂMARA MUNICIPAL DE NOVA CRUZ/RN",
     "orgao": "NOVA CRUZ CAMARA MUNICIPAL",
@@ -1728,18 +1776,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0013.04.2025.GOV.HOF.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS DO TIPO INSUMOS PARA OXIGENOTERAPIA, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL OTÁVIO DE FREITAS.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-11",
-    "dataFim": "2027-03-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "8",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA AQUISIÇÃO DE MANTAS TÉRMICAS AQUECEDORAS COM O FORNECIMENTO DE UNIDADES AQUECEDORAS EM REGIME DE COMODATO, VISANDO SUPRIR AS NECESSIDADES DAS UNIDADES HOSPITALARES PERTENCENTES AO FUNDO MUNICIPAL DE SAÚDE DE RIO VERDE - GO",
     "orgao": "MUNICIPIO DE RIO VERDE",
@@ -1940,18 +1976,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/02301773000133/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "3",
-    "objeto": "AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ELÉTRICO E HIDRÁULICO.",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-02-20",
-    "dataFim": "2027-02-19",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
