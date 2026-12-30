@@ -216,6 +216,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "0025160140",
+    "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-16",
+    "dataFim": "2027-04-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0025160010",
+    "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-16",
+    "dataFim": "2027-04-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000013",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0025159941",
     "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -224,6 +248,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "04615",
+    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-04-15",
+    "dataFim": "2027-04-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -264,18 +300,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "08040",
-    "objeto": "REGISTRO DE PREÇO INSUMOS DE LABORATORIO",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-04-11",
-    "dataFim": "2027-04-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "4",
     "objeto": "Contratação de empresa para o fornecimento de fogos de artifícios para o município de Passa e Fica/RN, para atender as necessidades da Secretaria Municipal de Desenvolvimento Econômico e Meio Ambiente",
     "orgao": "MUNICIPIO DE PASSA E FICA",
@@ -288,13 +312,13 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0003.00.2025.GOV.SEAP.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de EQUIPAMENTOS ODONTOLÓGICOS visando atender as necessidades da Secretaria de Administração Penitenciária e Ressocialização –SEAP",
+    "numero": "ARP.0015.00.2025.GOV.HR.PE",
+    "objeto": "Pregão Eletrônico para Registro de Preços para o fornecimento eventual de ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS – OPME’S (PRÓTESES VASCULARES), visando atender as necessidades do Hospital da Restauração -HRSES/PE.",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-11",
-    "dataFim": "2027-04-10",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
     "indeterminada": false,
-    "adesao": "Nao informado",
+    "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
@@ -356,6 +380,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "037",
+    "objeto": "Registro de Preço para futura e eventual contratação de empresa para fornecimento de utensílios de cozinha, para atendimento da da Prefeitura de São Bernardo",
+    "orgao": "MUNICIPIO DE SAO BERNARDO",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06125389000188/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "159",
+    "objeto": "REGISTRO DE PREÇOS",
+    "orgao": "MUNICIPIO DE FLORES DA CUNHA",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/87843819000107/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2252,6 +2300,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/90738196000109/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "RP 20013",
+    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇO para aquisição de pneus e acessórios novos de primeira linha de fabricação, incluindo os serviços de instalação, alinhamento e balanceamento, com fornecimento parcelado, destinados a manutenção dos veículos pertencentes a Prefeitura Municipal",
+    "orgao": "MUNICIPIO DE BERNARDINO BATISTA",
+    "dataInicio": "2025-03-24",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01621539000120/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
