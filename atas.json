@@ -216,6 +216,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "106",
+    "objeto": "Registro de preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de equipamentos hospitalares para atender as necessidades das Unidades de Saúde vinculadas à Secretaria Municipal de Saúde – SEMUS",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-04-09",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0024990900",
+    "objeto": "Aquisição de soluções parenterais de grande volume (SPGV), para atendimento da demanda do Hospital Municipal São José e Secretaria da Saúde",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-04-08",
+    "dataFim": "2027-04-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "90",
     "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de equipamentos odontológicos para atender as necessidades da Secretaria Municipal de Saúde de São Luís – SEMUS/MA.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -312,18 +336,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "0024991222",
-    "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-04-01",
-    "dataFim": "2027-04-01",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "0024991139",
     "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -384,6 +396,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0059.02.2025.GOV.FES-PE.PE",
+    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS, DO TIPO BOLSAS PARA OSTOMIA, VISANDO ATENDER AS NECESSIDADES DOS HOSPITAIS E ESTABELECIMENTOS VINCULADOS À SECRETARIA ESTADUAL DE SAÚDE DE PERNAMBUCO.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0024944701",
     "objeto": "Aquisição de Materiais Gerais de Uso Hospitalar.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -392,6 +416,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "31",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAIS E FUTURAS CONTRATAÇÕES DE EMPRESA PARA FORNECIMENTO DE MATERIAL DE EXPEDIENTE AOS FUNDOS MUNICIPAIS E PREFEITURA MUNICIPAL DE PALMEIRAS DO TOCANTINS-TO",
+    "orgao": "MUNICIPIO DE PALMEIRAS DO TOCANTINS",
+    "dataInicio": "2026-03-31",
+    "dataFim": "2027-03-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/25064056000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -564,6 +600,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "6",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE PEIXE CONGELADO PARA DISTRIBUIÇÃO AS FAMÍLIAS COM VULNERABILIDADE SÓCIO ECONÔMICA DO MUNICÍPIO DE ESPÍRITO SANTO/RN.",
+    "orgao": "MUNICIPIO DE ESPIRITO SANTO",
+    "dataInicio": "2026-03-21",
+    "dataFim": "2027-03-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08362287000101/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0042.01.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -728,18 +776,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07744303000168/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0013.03.2025.GOV.HOF.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS DO TIPO INSUMOS PARA OXIGENOTERAPIA, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL OTÁVIO DE FREITAS.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-14",
-    "dataFim": "2027-03-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
