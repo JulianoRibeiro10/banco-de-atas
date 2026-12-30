@@ -216,6 +216,54 @@
     "itensTexto": ""
   },
   {
+    "numero": "139",
+    "objeto": "Aquisição de Kit de Dispositivo Intrauterino (DIU) e DIU Estéril para atender as necessidades da Secretaria Municipal de Saúde – SEMUS",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "137",
+    "objeto": "Aquisição de Kit de Dispositivo Intrauterino (DIU) e DIU Estéril para atender as necessidades da Secretaria Municipal de Saúde – SEMUS",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01",
+    "objeto": "Serviços de Engenharia e Arquitetura contemplando estudos, ensaios, laudos, sondagens, levantamentos e projetos indispensáveis à execução das demandas por obras públicas a cargo da Secretaria de Estado da Infraestrutura.",
+    "orgao": "ESTADO DE GOIAS",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/01409580000138/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "74",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE RECOMPOSIÇÃO ASFÁLTICA (TAPA BURACOS), COM CBUQ (CONCRETO BETUMINOSO USINADO A QUENTE) EM DIVERSAS VIAS DO MUNICÍPIO",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "106",
     "objeto": "Registro de preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de equipamentos hospitalares para atender as necessidades das Unidades de Saúde vinculadas à Secretaria Municipal de Saúde – SEMUS",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -224,6 +272,54 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "6",
+    "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA USO DAS SECRETARIAS E ESCOLAS MUNICIPAIS.",
+    "orgao": "MUNICIPIO DE TRES CACHOEIRAS",
+    "dataInicio": "2026-04-09",
+    "dataFim": "2027-04-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/91103127000191/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "35",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS PARA A COZINHA PILOTO E ESCOLAR MUNICIPAIS.",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-04-09",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "37",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS PARA A COZINHA PILOTO E ESCOLAR MUNICIPAIS.",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-04-09",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "39",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS PARA A COZINHA PILOTO E ESCOLAR MUNICIPAIS.",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-04-09",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -240,14 +336,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "90",
-    "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de equipamentos odontológicos para atender as necessidades da Secretaria Municipal de Saúde de São Luís – SEMUS/MA.",
-    "orgao": "MUNICIPIO DE SAO LUIS",
-    "dataInicio": "2026-04-04",
-    "dataFim": "2027-04-04",
+    "numero": "06378",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-04-08",
+    "dataFim": "2027-04-07",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000004",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0012.07.2025.GOV.HAM.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de material de consumo (aquisição de materiais de almoxarifado) visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Otávio de Freitas, Hospital Regional do Agreste e da Secretaria de Saúde",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-04-07",
+    "dataFim": "2027-04-06",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000008",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -300,6 +408,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0045.03.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-03",
+    "dataFim": "2027-04-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "4",
+    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA PRESTAÇÃO DE SERVIÇO DE ELABORAÇÃO DE PROJETO BÁSICO DE ENGENHARIA PARA A AMPLIAÇÃO E REFORMA DO SISTEMA DE ABASTECIMENTO DE ÁGUA DO CONISA.",
+    "orgao": "CONSORCIO INTERMUNICIPAL DE SANEAMENTO DA SERRA DE SANTANA",
+    "dataInicio": "2026-04-03",
+    "dataFim": "2027-04-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08313923000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "3",
     "objeto": "SOLICITAÇÃO PARA  AQUISIÇÃO DE MATERIAIS, PREGOS, PARAFUSOS E VIGAS LAMINADAS EM FORMATO \"I\" EM AÇO DE MINAS, DESTINADOS À MANUTENÇÃO E RECUPERAÇÃO DE PONTES DAS ESTRADAS VICINAIS DO MUNICÍPIO DE RUBIATABA.",
     "orgao": "MUNICIPIO DE RUBIATABA",
@@ -308,6 +440,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/02382836000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0046.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-02",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0046.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-02",
+    "dataFim": "2027-04-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -408,6 +564,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0046.02.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-01",
+    "dataFim": "2027-03-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0024944701",
     "objeto": "Aquisição de Materiais Gerais de Uso Hospitalar.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -432,26 +600,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "05994",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR PARA ATENDIMENTO A REDE SESA.",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-03-28",
-    "dataFim": "2027-03-27",
+    "numero": "96",
+    "objeto": "PE 90064/2024 - Registro de Preços de areia, cascalho e pedra britada. (Com Itens Cota Principal e Itens Cota Reservada)",
+    "orgao": "MUNICIPIO DE JAGUARIUNA",
+    "dataInicio": "2026-03-31",
+    "dataFim": "2027-03-31",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46410866000171/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0043.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-28",
-    "dataFim": "2027-03-27",
+    "numero": "028/SAD/2025-2",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS VIII \r\n",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-03-31",
+    "dataFim": "2027-03-30",
     "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000011",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -464,30 +632,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/87613253000119/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0039.02.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (SISTEMA PARA IMPLANTE DE VÁLVULA CARDÍACA TRANSCATETER)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-27",
-    "dataFim": "2027-03-26",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0039.03.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (SISTEMA PARA IMPLANTE DE VÁLVULA CARDÍACA TRANSCATETER)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-27",
-    "dataFim": "2027-03-26",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -528,6 +672,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "028/SAD/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS VIII \r\n",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-03-26",
+    "dataFim": "2027-03-25",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "20250103",
     "objeto": "Registro de preços visando a aquisição de água adicionada de sais, água mineral e gás liquefeito de petróleo (GLP), para atender as necessidades das diversas secretarias do município de Beberibe/CE",
     "orgao": "MUNICIPIO DE BEBERIBE",
@@ -560,6 +716,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/88187935000170/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "028/SAD/2025-1",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS VIII \r\n",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-03-25",
+    "dataFim": "2027-03-24",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000010",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -612,18 +780,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0042.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE MARCENARIA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-03-20",
-    "dataFim": "2027-03-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "90007",
     "objeto": "REGISTRO DE PREÇOS para aquisição parcelada de materiais elétricos (luminárias e acessórios), para atendimento ao Termo de Cooperação Técnica nº 062/2023, firmado no âmbito do PROCEL Reluz para implementação de ações de eficiência energética no sistema de iluminação pública do Município.",
     "orgao": "MUNICIPIO DE SAO LUIZ GONZAGA",
@@ -672,6 +828,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "2025/000003",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURO E EVENTUAL FORNECIMENTO E INSTALAÇÃO DE PISOS ARTICULADOS PARA AS QUADRAS, GINÁSIOS E DEMAIS ESPAÇOS  PERTENCENTES AS UNIDADES ESCOLARES E ESPORTIVAS DOS MUNICÍPIOS CONSORCIADOS.",
+    "orgao": "CONSORCIO DE MUNICIPIOS DA REGIAO CENTRAL - CONCEN",
+    "dataInicio": "2026-03-19",
+    "dataFim": "2027-03-18",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/45080766000161/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PE004/01-FMS ",
     "objeto": "Registro de Preços para contratação de empresa especializada em prestação de serviços de locação de estruturas móveis e fornecimento de refeição (almoço e lanche) para atender às necessidades das ações descentralizadas de saúde da Secretaria Municipal de Saúde de Porto Seguro. ",
     "orgao": "FUNDO MUNICIPAL DE SAUDE",
@@ -716,6 +884,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08358723000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "8",
+    "objeto": "PRESTAÇÃO DE SERVIÇOS DE BUFFET EM ATENDIMENTO AS SECRETARIAS E FUNDOS MUNICIPAIS DE CAMPO ALEGRE DE GOIÁS",
+    "orgao": "MUNICIPIO DE CAMPO ALEGRE DE GOIAS",
+    "dataInicio": "2026-03-17",
+    "dataFim": "2027-03-16",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/01763614000198/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -800,6 +980,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13635016000112/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "14",
+    "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE TONERS",
+    "orgao": "CAMARA MUNICIPAL DE BARUERI",
+    "dataInicio": "2026-03-14",
+    "dataFim": "2027-03-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "15",
+    "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE TONERS",
+    "orgao": "CAMARA MUNICIPAL DE BARUERI",
+    "dataInicio": "2026-03-14",
+    "dataFim": "2027-03-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -996,18 +1200,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0013.01.2025.GOV.HOF.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS DO TIPO INSUMOS PARA OXIGENOTERAPIA, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL OTÁVIO DE FREITAS.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-11",
-    "dataFim": "2027-03-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000008",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "10/2025-LUCIANO SERGIO GUIMARAES DE SA BARRETO",
     "objeto": "SISTEMA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MOBILIÁRIO PARA ATENDER ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE ARACAJU.",
     "orgao": "ARACAJU CAMARA MUNICIPAL",
@@ -1112,18 +1304,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "141",
-    "objeto": "Contratação de empresa especializada no fornecimento de fardamento escolar para atender as demandas dos alunos da Rede Municipal de Ensino da Secretaria Municipal de São Luís. ",
-    "orgao": "MUNICIPIO DE SAO LUIS",
-    "dataInicio": "2026-03-05",
-    "dataFim": "2027-03-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1344,30 +1524,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "1",
-    "objeto": "Registro de Preços para futura e eventual fornecimento, reserva, emissão, marcação, remarcação e cancelamento de bilhetes de passagens aéreas e bagagens, em âmbito nacional, emissão de seguro -viagem, bem como intermediação de serviços de translado, para atender as necessidades do CONISA.",
-    "orgao": "CONSORCIO INTERMUNICIPAL DE SANEAMENTO DA SERRA DE SANTANA",
-    "dataInicio": "2026-02-11",
-    "dataFim": "2027-02-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08313923000105/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "42",
-    "objeto": "PE 90054/2024 -Registro de preço para fornecimento de água potável, inclusos transporte e distribuição com caminhão pipa, motorista e ajudante, em até 24.000 m³.",
-    "orgao": "MUNICIPIO DE JAGUARIUNA",
-    "dataInicio": "2026-02-11",
-    "dataFim": "2027-02-11",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46410866000171/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "61",
     "objeto": "Aquisição parcelada de medicamentos injetáveis para suprir as necessidades das UBS e Unidade Mista de Saúde Santa Terezinha.",
     "orgao": "MUNICIPIO DE TIBAU",
@@ -1460,30 +1616,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/00394494000136/2025/000020",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "7",
-    "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO E ENTREGA PARCELADA DE GÊNEROS ALIMENTÍCIOS (BISCOITOS, PÃO INTEGRAL, FRIOS, ETC...), CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
-    "orgao": "CAMARA MUNICIPAL DE BARUERI",
-    "dataInicio": "2026-02-04",
-    "dataFim": "2027-02-03",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "8",
-    "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO E ENTREGA PARCELADA DE GÊNEROS ALIMENTÍCIOS (BISCOITOS, PÃO INTEGRAL, FRIOS, ETC...), CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
-    "orgao": "CAMARA MUNICIPAL DE BARUERI",
-    "dataInicio": "2026-02-04",
-    "dataFim": "2027-02-03",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06289000000130/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
