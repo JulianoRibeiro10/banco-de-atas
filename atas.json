@@ -216,6 +216,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "9",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE CORTE DE TERRA COM A MÁQUINA AGRÍCOLA TIPO TRATOR, PARA ATENDER AOS AGRICULTORES DO MUNICÍPIO DE LAGOA SALGADA/RN",
+    "orgao": "MUNICIPIO DE LAGOA SALGADA",
+    "dataInicio": "2026-04-25",
+    "dataFim": "2027-04-24",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08162869000144/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "032/SES",
+    "objeto": "ATA DE REGISTRO PARA EVENTUAL FUTURA AQUISIÇÃO DE INSUMOS PARA ATENDER O SETOR “CENTRO DE PROCESSAMENTO DE MATERIAIS E ESTERILIZAÇÃO – CPME",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-04-23",
+    "dataFim": "2027-04-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/03507415000225/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "029/SES",
     "objeto": "AQUISIÇÃO DE EPI PARA ATENDER AO LABORATÓRIO CENTRAL DE SAÚDE PÚBLICA DO ESTADO DE MATO GROSSO, NOS TERMOS DA TABELA ABAIXO, NA QUAL TAMBÉM ESTÃO INDICADOS OS VALORES UNITÁRIOS E O VALOR GLOBAL, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO.",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -276,13 +300,25 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0049.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL DE ALVENARIA)",
+    "numero": "ARP.0051.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-04-14",
-    "dataFim": "2027-04-13",
+    "dataInicio": "2026-04-15",
+    "dataFim": "2027-04-14",
     "indeterminada": false,
     "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0050.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE REAGENTES PARA REALIZAÇÃO DE DOSAGEM EM HEMATOLOGIA E URINÁLISE COM EQUIPAMENTOS EM COMODATO",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-13",
+    "dataFim": "2027-04-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
@@ -332,6 +368,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08144982000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0051.02.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-04-11",
+    "dataFim": "2027-04-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -488,18 +536,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0047.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO (MATERIAL PARA PINTURA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-04-09",
-    "dataFim": "2027-04-08",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -672,18 +708,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0046.02.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL PENSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-04-01",
-    "dataFim": "2027-03-31",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "8",
     "objeto": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE",
     "orgao": "MUNICIPIO DE JANDAIRA",
@@ -812,6 +836,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "005/2025",
+    "objeto": "Registro de Preços para eventual e Futura Aquisição parcelada de FRALDAS DESCARTÁVEIS\r\n(Infantil e Adulto), para atender às necessidades do Fundo Municipal de Saúde de Palmares-PE",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-03-26",
+    "dataFim": "2027-03-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00562279000105/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "006/2025",
+    "objeto": "Registro de Preços para eventual e Futura Aquisição parcelada de FRALDAS DESCARTÁVEIS\r\n(Infantil e Adulto), para atender às necessidades do Fundo Municipal de Saúde de Palmares-PE",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-03-26",
+    "dataFim": "2027-03-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00562279000105/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1284,18 +1332,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "024/SES",
-    "objeto": "ATA DE REGISTRO PARA EVENTUAL FUTURA AQUISIÇÃO DE INSUMOS LABORATORIAIS PARA ATENDER AO CENTRAL DE PREPARO DE MEIOS E SOLUÇÕES, NOS TERMOS DA TABELA ABAIXO, NA QUAL TAMBÉM ESTÃO INDICADOS OS VALORES UNITÁRIOS E O VALOR GLOBAL, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO.",
-    "orgao": "ESTADO DE MATO GROSSO",
-    "dataInicio": "2026-03-11",
-    "dataFim": "2027-03-08",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/03507415000225/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "8",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA AQUISIÇÃO DE MANTAS TÉRMICAS AQUECEDORAS COM O FORNECIMENTO DE UNIDADES AQUECEDORAS EM REGIME DE COMODATO, VISANDO SUPRIR AS NECESSIDADES DAS UNIDADES HOSPITALARES PERTENCENTES AO FUNDO MUNICIPAL DE SAÚDE DE RIO VERDE - GO",
     "orgao": "MUNICIPIO DE RIO VERDE",
@@ -1488,14 +1524,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "16",
-    "objeto": "Registro de Preços para futuras e eventuais aquisições de gêneros alimentícios e congêneres ao Ministério Público do Estado do Amapá, conforme quantitativos e especificações técnicas constantes do Termo de Referencia e demais anexos do Edital, referente ao processo nº 20.06.0000.0012487/2024-77- MPAP.",
+    "numero": "18",
+    "objeto": "Registro de preços para aquisição futura e eventual de gás liquefeito de petróleo acondicionado em botijão de 13 kg, para atender as necessidades do Ministério Público do Estado do Amapá (MP-AP), conforme quantitativos e especificações técnicas constantes do Termo de Referencia e demais anexos do Edital, referente ao processo nº 20.06.0000.0001904/2025-53-MPAP.  ",
     "orgao": "MINISTERIO PUBLICO DO ESTADO DO AMAPA",
-    "dataInicio": "2026-02-24",
-    "dataFim": "2027-02-24",
+    "dataInicio": "2026-02-25",
+    "dataFim": "2027-02-25",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/34869354000199/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "24",
+    "objeto": "[Portal de Compras Públicas] - MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIA DE EDUCAÇÃO",
+    "orgao": "MUNICIPIO DE ELDORADO DO SUL",
+    "dataInicio": "2026-02-23",
+    "dataFim": "2027-02-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/92324706000127/2025/000006",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1520,6 +1568,54 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "21",
+    "objeto": "[Portal de Compras Públicas] - MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIA DE EDUCAÇÃO",
+    "orgao": "MUNICIPIO DE ELDORADO DO SUL",
+    "dataInicio": "2026-02-19",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/92324706000127/2025/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "22",
+    "objeto": "[Portal de Compras Públicas] - MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIA DE EDUCAÇÃO",
+    "orgao": "MUNICIPIO DE ELDORADO DO SUL",
+    "dataInicio": "2026-02-19",
+    "dataFim": "2027-02-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/92324706000127/2025/000017",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "30",
+    "objeto": "[Portal de Compras Públicas] - MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIA DE EDUCAÇÃO",
+    "orgao": "MUNICIPIO DE ELDORADO DO SUL",
+    "dataInicio": "2026-02-18",
+    "dataFim": "2027-02-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/92324706000127/2025/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "38",
+    "objeto": "[Portal de Compras Públicas] - MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIA DE EDUCAÇÃO",
+    "orgao": "MUNICIPIO DE ELDORADO DO SUL",
+    "dataInicio": "2026-02-18",
+    "dataFim": "2027-02-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/92324706000127/2025/000012",
     "prorrogada": false,
     "itensTexto": ""
   },
