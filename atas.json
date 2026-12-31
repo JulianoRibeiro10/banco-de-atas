@@ -216,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "009/SEPLAG",
+    "objeto": "Registro de Preços para futura e eventual aquisição de gêneros alimentícios (açúcar, café em pó e chá mate) para atendimento as demandas dos Órgãos/Entidades do Poder Executivo Estadual.",
+    "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
+    "dataInicio": "2026-06-17",
+    "dataFim": "2027-06-16",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "25758408",
     "objeto": "Aquisição de mantas térmicas utilizadas no atendimento dos pacientes no Hospital São José de Joinville",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -228,6 +240,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "217",
+    "objeto": "Registro de Preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de Curativos que são imprescindíveis eis em nível de atendimento da Atenção Primária em Saúde.",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-06-13",
+    "dataFim": "2027-06-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0036/2025",
     "objeto": "Aquisição  de  Cabines  de  Segurança  Biológica,  para  os  setores  técnicos  das  Divisões  de  Toxicologia e Bioquímica  Forense  da  Diretoria  de  Análises  Laboratoriais  Forenses da Polícia Científica de Santa Catarina.",
     "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
@@ -236,6 +260,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "47",
+    "objeto": "Constituição de sistema de registro de preços para eventual aquisição futura de uniformes esco-lares destinados aos alunos da Rede Municipal de Ensino pelo período de 12 (doze) meses, con-forme Edital e Anexos",
+    "orgao": "MUNICIPIO DE AMPARO",
+    "dataInicio": "2026-06-12",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0004.00.2025.GOV.SEE.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual dos gêneros alimentícios: Sardinha enlatada ao Molho de Tomate e Sardinha Enlatada ao Óleo, conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Programa Nacional de Alimentação Escolar das Escolas da Rede Estadual de Ensino de Pernambuco, da Secretaria de Educação e Esportes do Estado de Pernambuco.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-06-12",
+    "dataFim": "2027-06-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -332,18 +380,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "006/SEPLAG",
-    "objeto": "Registro de Preços para futura e eventual contratação de serviço de gerenciamento de abastecimento da frota com fornecimento de combustível.",
-    "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
-    "dataInicio": "2026-06-10",
-    "dataFim": "2027-06-09",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1068,18 +1104,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "44",
-    "objeto": "Constituição de sistema de registro de preços para eventual contratação futura de empresa para prestação de serviços de transporte rodoviário pelo período de 12 (doze) meses, conforme Edital e Anexos",
-    "orgao": "MUNICIPIO DE AMPARO",
-    "dataInicio": "2026-05-21",
-    "dataFim": "2027-05-20",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "2025.05.21.01/SEINFRA/2025",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, AMPLIAÇÃO, MODERNIZAÇÃO E EFICIENTIZAÇÃO, NO PARQUE DE ILUMINAÇÃO PÚBLICA (IP), DO MUNICÍPIO DE MAURITI/CE.",
     "orgao": "MUNICIPIO DE MAURITI",
@@ -1208,18 +1232,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/19322223000101/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0021.00.2025.GOV.HR.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de PRODUTOS MÉDICOS HOSPITALARES (TUBOS A VACUO PARA COLETA DE SANGUE, COLETOR UNIVERSAL, PONTEIRAS PARA MICROPIPETAS, FRASCO COLETOR DE LAVADO BRONCO-ALVEOLAR, E TUBOS FALCON), visando atender as necessidades do Hospital da Restauração, conforme as condições, especificações, quantidades e exigências contidas neste Termo de Referência",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-05-19",
-    "dataFim": "2027-05-18",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1640,18 +1652,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06070075000125/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "166",
-    "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
-    "orgao": "MUNICIPIO DE SAO LUIS",
-    "dataInicio": "2026-04-29",
-    "dataFim": "2027-04-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
