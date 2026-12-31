@@ -216,6 +216,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "PE002-01-FMS",
+    "objeto": "Registro de preços para aquisição de MATERIAIS DE CONSUMO E FORNECIMENTO DE EQUIPAMENTOS AUTOMATIZADOS EM REGIME DE COMODATO para atender às demandas da Secretaria Municipal de Saúde de Porto Seguro – BA",
+    "orgao": "MUNICIPIO DE PORTO SEGURO",
+    "dataInicio": "2026-06-25",
+    "dataFim": "2027-06-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13635016000112/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "14909",
+    "objeto": "EGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-06-24",
+    "dataFim": "2027-06-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "100",
     "objeto": "Contratação de empresa para o fornecimento de refeições prontas com o objetivo de atender às necessidades de eventos e demais atividades promovidas pelas Secretarias e Prefeitura Municipal de Jardim do Seridó/RN.",
     "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
@@ -228,14 +252,38 @@
     "itensTexto": ""
   },
   {
-    "numero": "14505",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR PARA ATENDIMENTO A REDE SESA.",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-06-18",
-    "dataFim": "2027-06-17",
+    "numero": "127",
+    "objeto": "REGISTRO DE PRECO PARA CONTRATACAO DE EMPRESA ESPECIALIZADA EM SERVICO DE TORNO E SOLDA, PARA ATENDER AS NECESSIDADES DO DEPARTAMENTO DE AGUA E ESGOTO DE PATROCINIO.",
+    "orgao": "DEPARTAMENTO DE AGUA E ESGOTOS DE PATROCINIO",
+    "dataInicio": "2026-06-19",
+    "dataFim": "2027-06-21",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/20266755000140/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "27",
+    "objeto": "Registro de preços para eventual e futura Contratação de empresa especializada para o serviço de coleta, transporte, tratamento por destruição térmica (incineração) e disposição final dos resíduos do serviço de saúde-RSS dos grupos “A”, “B” e “E” gerados no município de Touros/ RN. ",
+    "orgao": "MUNICIPIO DE TOUROS",
+    "dataInicio": "2026-06-19",
+    "dataFim": "2027-06-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08234155000102/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "PE002-04-FMS",
+    "objeto": "Registro de preços para aquisição de MATERIAIS DE CONSUMO E FORNECIMENTO DE EQUIPAMENTOS AUTOMATIZADOS EM REGIME DE COMODATO para atender às demandas da Secretaria Municipal de Saúde de Porto Seguro – BA",
+    "orgao": "MUNICIPIO DE PORTO SEGURO",
+    "dataInicio": "2026-06-19",
+    "dataFim": "2027-06-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13635016000112/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -284,18 +332,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01740497000147/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "126",
-    "objeto": "REGISTRO DE PRECO PARA CONTRATACAO DE EMPRESA ESPECIALIZADA EM MANUTENCAO DE MAQUINAS PESADAS, PARA ATENDER AS NECESSIDADES DO DEPARTAMENTO DE AGUA E ESGOTO DE PATROCINIO.",
-    "orgao": "DEPARTAMENTO DE AGUA E ESGOTOS DE PATROCINIO",
-    "dataInicio": "2026-06-18",
-    "dataFim": "2027-06-18",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/20266755000140/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -360,6 +396,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0067.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE HEMODINÂMICA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-06-16",
+    "dataFim": "2027-06-15",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0067.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE HEMODINÂMICA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-06-16",
+    "dataFim": "2027-06-15",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "056/SAD/2025",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MATERIAL HIDRÁULICO",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -404,6 +464,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "145",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE KITS PARA CITOLOGIA EM BASE LIQUIDA BD SUPERATH.",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-06-13",
+    "dataFim": "2027-06-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -780,18 +852,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0066.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE ELETROFISIOLOGIA",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-06-03",
-    "dataFim": "2027-06-02",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ATA027A034.2025-SECCOMPRAS",
     "objeto": "AQUISIÇÃO DE CENTRAIS DE AR.",
     "orgao": "ESTADO DO AMAPA",
@@ -1032,18 +1092,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0064.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (ELETRODO, INTRODUTOR E MARCAPASSO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-05-28",
-    "dataFim": "2027-05-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "2500040801PERP/2025",
     "objeto": "REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS AQUISIÇÕES DE MATERIAL PARA MANUTENÇÃO DE BENS IMÓVEIS OBJETIVANDO A MANUTENÇÃO E CONSERVAÇÃO DE PRÉDIOS PÚBLICOS DE INTERESSE DAS DIVERSAS SECRETARIAS MUNICIPAIS DA PREFEITURA DE QUIXERAMOBIM/CE",
     "orgao": "MUNICIPIO DE QUIXERAMOBIM",
@@ -1064,18 +1112,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000008",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "124",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE KITS REFEIÇÃO (MARMITEX) PARA SEREM DISTRIBUÍDOS PARA A POPULAÇÃO EM SITUAÇÃO DE RUA NO PERÍODO DE OUTONO/INVERNO NO ABRIGO PROVISÓRIO REALIZADO PELO CENTRO DE REFERÊNCIA ESPECIALIZADA DE ASSISTÊNCIA SOCIAL - CREAS \"RAIO DE SOL\".",
-    "orgao": "MUNICIPIO DE ORLANDIA",
-    "dataInicio": "2026-05-28",
-    "dataFim": "2027-05-28",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2204,6 +2240,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/14994916000119/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "25",
+    "objeto": "[Portal de Compras Públicas] - Registro de Preço para futura e parcelada aquisição de material instrumental e consumo odontológico para atender as necessidades das Unidades Básicas de Saúde e do Centro de Especialidade Odontológico  CEO do Município de São Paulo do Potengi  RN",
+    "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
+    "dataInicio": "2026-04-24",
+    "dataFim": "2027-04-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08079774000161/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
