@@ -24,6 +24,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "121",
+    "objeto": "[LICITANET] - REGISTRO DE PREÇOS DE INSUMOS DE CONSTRUÇÃO CIVIL PELA TABELA SINAPI.",
+    "orgao": "MUNICIPIO DE CACOAL",
+    "dataInicio": "2026-10-27",
+    "dataFim": "2027-01-27",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/04092714000128/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "022-004",
     "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE MATERIAL ODONTOLÓGICO E INSTRUMENTAL, PARA ATENDER A SECRETARIA DE SAÚDE DO MUNICÍPIO DE CAPIM GROSSO – BAHIA.",
     "orgao": "MUNICIPIO DE CAPIM GROSSO",
@@ -204,6 +216,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "97",
+    "objeto": "AQUISIÇÃO DE TINTAS E AFINS",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "11",
+    "objeto": "Registro de Preços para futura e eventual aquisição de gêneros alimentícios para atender às demandas da Secretaria Municipal de Assistência Social (SEMAS) e da Secretaria Municipal de Saúde (SESAP).",
+    "orgao": "MUNICIPIO DE BARBACENA",
+    "dataInicio": "2026-05-28",
+    "dataFim": "2027-05-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/17095043000109/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PMH-140425-PERP01-SAF",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA CONFECÇÃO DE MATERIAIS GRÁFICOS PARA ATENDER AS NECESSIDADES DAS SECRETARIAS MUNICIPAIS DE HIDROLÂNDIA/CE.",
     "orgao": "MUNICIPIO DE HIDROLANDIA",
@@ -224,6 +260,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02382836000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "08103",
+    "objeto": "REGISTRO DE PREÇOS - ALIMENTAÇÃO FRIA (LANCHE)",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-05-26",
+    "dataFim": "2027-05-25",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -252,14 +300,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "11663",
-    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
+    "numero": "00375",
+    "objeto": "REGISTRO DE PREÇOS - CONSUMÍVEIS DO CROMATÓGRAFO",
     "orgao": "ESTADO DO CEARA",
     "dataInicio": "2026-05-23",
     "dataFim": "2027-05-22",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS MECÂNICOS, DE SOLDA, TORNEARIA MECÂNICA E CORTE COM MAÇARICO NOS VEÍCULOS E MÁQUINAS PERTENCENTES À FROTA MUNICIPAL",
+    "orgao": "MUNICIPIO DE CAMPO REDONDO",
+    "dataInicio": "2026-05-23",
+    "dataFim": "2027-05-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08358723000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -284,6 +344,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "044/SAD/2025-1",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS IX",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-05-22",
+    "dataFim": "2027-05-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000007",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -404,6 +476,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "044/SAD/2025-2",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS IX",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-05-19",
+    "dataFim": "2027-05-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000008",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -600,18 +684,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "80",
-    "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (INCLUINDO ALIMENTAÇÃO ESCOLAR)",
-    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
-    "dataInicio": "2026-05-13",
-    "dataFim": "2027-05-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "003/SEPLAG",
     "objeto": "Registro de Preço para contratação  de empresa  especializada  em fornecimento de Sistemas de armazenamento em aço, para  acondicionamento  de documentos em caixas box",
     "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
@@ -704,18 +776,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "34081",
-    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-05-08",
-    "dataFim": "2027-05-07",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2024/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1464,18 +1524,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "036/SAD/2025-6",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS XIII",
-    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
-    "dataInicio": "2026-04-22",
-    "dataFim": "2027-04-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "95",
     "objeto": "SERVIÇO DE RECAUCHUTAGEM DE PNEUS",
     "orgao": "MUNICIPIO DE PARELHAS",
@@ -2220,18 +2268,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "14",
-    "objeto": "LOCAÇÃO DE ESTRUTURA PARA EVENTOS",
-    "orgao": "MUNICIPIO DE CAMPO REDONDO",
-    "dataInicio": "2026-03-17",
-    "dataFim": "2027-03-16",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08358723000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "8",
     "objeto": "PRESTAÇÃO DE SERVIÇOS DE BUFFET EM ATENDIMENTO AS SECRETARIAS E FUNDOS MUNICIPAIS DE CAMPO ALEGRE DE GOIÁS",
     "orgao": "MUNICIPIO DE CAMPO ALEGRE DE GOIAS",
@@ -2456,6 +2492,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/24417065000103/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1092025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-03-12",
+    "dataFim": "2027-03-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
