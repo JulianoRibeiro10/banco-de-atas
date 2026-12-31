@@ -180,6 +180,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "04/2025",
+    "objeto": "Registro de preço para eventual e futura contratação de empresa fornecedora de gás de cozinha GLP destinados as Secretarias da Prefeitura Municipal de Lajeado Novo - MA.",
+    "orgao": "MUNICIPIO DE LAJEADO NOVO",
+    "dataInicio": "2026-07-07",
+    "dataFim": "2027-07-07",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/01598548000148/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "066601/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de equipamentos de proteção respiratória, para o Corpo de Bombeiros Militar de Santa Catarina (CBMSC) e Unidades Participantes.",
     "orgao": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
@@ -228,6 +240,102 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0004.00.2025.GOV.UPEGARANHUNS.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DOS SERVIÇOS DE DESINSETIZAÇÃO, DESCUPINIZAÇÃO E DESRATIZAÇÃO NAS ÁREAS INTERNAS E EXTERNAS DA UNIVERSIDADE DE PERNAMBUCO",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-05-13",
+    "dataFim": "2027-05-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "80",
+    "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (INCLUINDO ALIMENTAÇÃO ESCOLAR)",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-05-13",
+    "dataFim": "2027-05-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "003/SEPLAG",
+    "objeto": "Registro de Preço para contratação  de empresa  especializada  em fornecimento de Sistemas de armazenamento em aço, para  acondicionamento  de documentos em caixas box",
+    "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
+    "dataInicio": "2026-05-13",
+    "dataFim": "2027-05-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "020",
+    "objeto": "REGISTRO DE PREÇOS PELO PERÍODO DE 12 (DOZE) MESES PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE TESTES LABORATORIAIS COM CESSÃO DE EQUIPAMENTOS EM COMODATO, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE CAMOCIM/CE.",
+    "orgao": "MUNICIPIO DE CAMOCIM",
+    "dataInicio": "2026-05-13",
+    "dataFim": "2027-05-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "08283",
+    "objeto": "REGISTRO DE PREÇOS - CESTAS DE ALIMENTOS",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-05-12",
+    "dataFim": "2027-05-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "6",
+    "objeto": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM APARELHOS DE AR CONDICIONADOS, COM REPOSIÇÃO DE PEÇAS.",
+    "orgao": "MUNICIPIO DE ESPIRITO SANTO",
+    "dataInicio": "2026-05-12",
+    "dataFim": "2027-05-12",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08362287000101/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "004",
+    "objeto": "Registro de preços para futura e eventual contratação de empresa para fornecimento de material de consumo (expediente e limpeza), para atender as necessidades das secretarias do município de Guimarães/MA",
+    "orgao": "MUNICIPIO DE GUIMARAES",
+    "dataInicio": "2026-05-12",
+    "dataFim": "2027-05-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05505334000130/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0070.03.2025.GOV.FES-PE.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de medicamentos (INJETÁVEIS GRUPO 10) visando atender as necessidades dos hospitais e estabelecimentos vinculados à Secretaria Estadual de Saúde de Pernambuco",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-05-11",
+    "dataFim": "2027-05-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PMH-290425-ARP-SAF-01",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PNEUS, CÂMARAS DE AR E PROTETORES, PARA ATENDER A FROTA DE VEÍCULOS E MÁQUINAS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE HIDROLÂNDIA/CE",
     "orgao": "MUNICIPIO DE HIDROLANDIA",
@@ -252,18 +360,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "08612",
-    "objeto": "REGISTRO DE PREÇO - NUTRIÇÃO",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-05-08",
-    "dataFim": "2027-05-07",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "34081",
     "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
     "orgao": "ESTADO DO CEARA",
@@ -272,6 +368,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "15",
+    "objeto": "Aquisição de Fogos de Artifícios para Realização de Shows Pirotécnicos em Eventos Comemorativos realizados pelo Município de Jandaíra/RN. PCRA: 582/2025.",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-05-08",
+    "dataFim": "2027-05-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -336,6 +444,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "19180PE0622025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-05-06",
+    "dataFim": "2027-05-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "009/SEDUC",
     "objeto": "Contratação de pessoa jurídica especializada na prestação de serviços de transporte escolar especial, a fim de atender as necessidades da Secretaria de Estado de Educação de Mato Grosso.",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -396,6 +516,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "2",
+    "objeto": "Registro de Preços, para futura aquisição de combustíveis, destinados ao abastecimento da frota deste Município de São Bento do Trairi/RN",
+    "orgao": "MUNICIPIO DE SAO BENTO DO TRAIRI",
+    "dataInicio": "2026-05-05",
+    "dataFim": "2027-05-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08160467000100/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "041/SAD/2025",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES - FRALDAS DESCARTÁVEIS",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -404,6 +536,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "11004PE0252024_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "SECRETARIA DA EDUCACAO-SEC",
+    "dataInicio": "2026-05-03",
+    "dataFim": "2027-05-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13937065000100/2024/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -480,18 +624,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0014.01.2025.GOV.HAM.PE",
-    "objeto": "Registro de Preços para o fornecimento de OPME(s) do tipo Órtese, Prótese, Materiais Especiais - OPME (IMPLANTE COCLEAR , PROCESSADOR DE FALA, SISTEMA FM, PRÓTESE DE OUVIDO), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Hospital Agamenon Magalhães.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-30",
-    "dataFim": "2027-04-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "02/2025",
     "objeto": "Registro de preços para futura e eventual aquisição de kit lanche, coffee break, marmitex e serviços de buffet, conforme as especificações mínimas exigidas no Termo de Referência, pelo período de 12 (doze) meses, com possibilidade de prorrogação.",
     "orgao": "MUNICIPIO DE FERRAZ DE VASCONCELOS",
@@ -500,6 +632,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46523197000144/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "106",
+    "objeto": "Registro de Preços para aquisição de ponto de acesso WIFI.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-04-30",
+    "dataFim": "2027-04-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -768,6 +912,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "33",
+    "objeto": "Constituição de sistema de registro de preços para eventual aquisição futura de material didáti-co complementar SAEB que atenda as novas matrizes do SAEB destinados aos alunos do Ensi-no Fundamental – anos iniciais, contendo plataforma digital, assessoria pedagógica e recursos  pelo período de 12 (doze) meses, conforme Edital e Anexos",
+    "orgao": "MUNICIPIO DE AMPARO",
+    "dataInicio": "2026-04-27",
+    "dataFim": "2027-04-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "48/2025",
     "objeto": "[LICITANET] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE TUBOS CORRUGADOS EM AÇO, PARA A SECRETARIA MUNICIPAL DE OBRAS - SEMOSP do Município de Monte Negro/RO.",
     "orgao": "MUNICIPIO DE MONTE NEGRO",
@@ -776,6 +932,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/63761985000198/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE0052025_1",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-04-26",
+    "dataFim": "2027-04-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -980,18 +1148,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03507415000225/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "11",
-    "objeto": "AQUISIÇÃO DE PNEUS, CÂMARAS DE AR E PROTETORES. PCRA: 2488/2024.",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-04-22",
-    "dataFim": "2027-04-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1320,6 +1476,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "19004PE4172024_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-04-08",
+    "dataFim": "2027-04-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2024/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0012.07.2025.GOV.HAM.PE",
     "objeto": "Registro de Preços para o fornecimento eventual de material de consumo (aquisição de materiais de almoxarifado) visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Otávio de Freitas, Hospital Regional do Agreste e da Secretaria de Saúde",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
@@ -1500,18 +1668,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "32",
-    "objeto": "Constituição de sistema de registro de preços para eventual aquisição futura de hortifrutigranjeiros a serem oferecidos na alimentação escolar aos alunos da Rede Municipal de Ensino, entidades atendi-das pelo Departamento de Alimentação Escolar e Corpo de Bombeiros do Município de Amparo/SP pelo período de 12 (doze) meses, conforme Edital e Anexos",
-    "orgao": "MUNICIPIO DE AMPARO",
-    "dataInicio": "2026-03-31",
-    "dataFim": "2027-03-30",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "17",
     "objeto": "REFERENTE AO REGISTRO DE PRECOS PARA SERVICOS DE ARBITRAGEM PARA USO EM COMPETICOES PROMOVIDAS OU COM PARTICIPACAO DE EQUIPE DO MUNICIPIO.",
     "orgao": "MUNICIPIO DE AJURICABA",
@@ -1688,6 +1844,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08362287000101/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE4442024_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-03-21",
+    "dataFim": "2027-03-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE4442024_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-03-21",
+    "dataFim": "2027-03-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2024/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2196,6 +2376,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE1042024_1",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-02-19",
+    "dataFim": "2027-02-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "30",
     "objeto": "[Portal de Compras Públicas] - MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIA DE EDUCAÇÃO",
     "orgao": "MUNICIPIO DE ELDORADO DO SUL",
@@ -2480,18 +2672,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/24851511000185/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0002.00.2025.GOV.UPEGARANHUNS.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE ÁGUA MINERAL E GARRAFÕES DE 20 LITROS VAZIOS PARA ATENDER AS NECESSIDADE DA UNIVERSIDADE DE PERNAMBUCO",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-01-30",
-    "dataFim": "2027-01-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
