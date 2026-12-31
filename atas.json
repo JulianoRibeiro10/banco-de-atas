@@ -204,6 +204,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "8",
+    "objeto": "AQUISIÇÃO DE MATERIAL DE CONSUMO: CAFÉ EM PÓ",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "dataInicio": "2026-05-23",
+    "dataFim": "2027-05-23",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "2",
+    "objeto": "Abertura de processo licitatório para locação de Maquinas pesadas e Caminhões",
+    "orgao": "MUNICIPIO DE VILA BOA",
+    "dataInicio": "2026-05-21",
+    "dataFim": "2027-05-21",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/37388378000114/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "5",
+    "objeto": "AQUISIÇÃO DE LEITE EM PÓ E FÓRMULAS ESPECIAIS, PARA ATENDER ÀS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DE PORANGATU (FMS).",
+    "orgao": "MUNICIPIO DE PORANGATU",
+    "dataInicio": "2026-05-20",
+    "dataFim": "2027-05-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01801612000146/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "19",
     "objeto": "Registro de preços para eventual e futura contratação de serviços de locação de caçambas estacionárias para remoção de resíduos sólidos (tira entulho), incluindo transporte e destinação final adequada.",
     "orgao": "RIO G DO NORTE ASSEMBLEIA LEGISLATIVA DO RIO G DO NORTE",
@@ -212,6 +248,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08493371000164/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "10522",
+    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-05-19",
+    "dataFim": "2027-05-18",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "1",
+    "objeto": "OBTENÇÃO DE REGISTRO DE PREÇOS, PARA AQUISIÇÃO PARCELADA DE MATERIAL PERMANENTE – MOBILIÁRIO ESCOLAR -, COM FIM DE ATENDER ÀS NECESSIDADES DAS UNIDADES DE ENSINO DOS MUNÍCIPIOS CONSORCIADOS NO CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO POTIGUAR (CIM POTIGUAR)",
+    "orgao": "CONSORCIO INTERMUNICIPAL PARA GESTAO INTEGRADA DOS RESIDUOS SOLIDOS",
+    "dataInicio": "2026-05-19",
+    "dataFim": "2027-05-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/19322223000101/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -264,6 +324,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "47",
+    "objeto": "Contratação de empresa especializada em serviços de locação de maquinas pesadas, para atender as necessidades da secretaria municipal de agricultura e abastecimento.",
+    "orgao": "MUNICIPIO DE GOIANINHA",
+    "dataInicio": "2026-05-16",
+    "dataFim": "2027-05-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08162687000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "017",
     "objeto": "[Portal de Compras Públicas] - Registro de Preços para a aquisição de combustível automotivo (Óleo Diesel S10), no atacado, visando abastecer os veículos/equipamentos lotados na Assessoria de Assuntos Estratégicos, Secretaria Municipal de Educação, Secretaria Municipal de Saúde e Secretaria Municipal de Obras e Serviços Urbanos do Município de Curvelo – Minas Gerais.",
     "orgao": "MUNICIPIO DE CURVELO",
@@ -312,14 +384,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "10578",
-    "objeto": "REGISTRO DE PREÇO - ALIMENTAÇÃO PARA CÃES E EQÜINOS ",
-    "orgao": "ESTADO DO CEARA",
+    "numero": "003",
+    "objeto": "REGISTRO DE PREÇOS para a aquisição estimada de uniformes, tênis, mochilas e meias para alunos e professores , dentro do período dos Anos Letivos de 2025 e 2026, da rede municipal de ensino fundamental, educação infantil e creches conveniadas da rede municipal, para atendimento das demandas dos municípios consorciados ao Consórcio Intermunicipal de Desenvolvimento Rural Sustentável – CIDRUS.",
+    "orgao": "CONSORCIO INTERMUNICIPAL DE DESENVOLVIMENTO RURAL SUSTENTAVEL - CIDRUS",
     "dataInicio": "2026-05-15",
-    "dataFim": "2027-05-14",
+    "dataFim": "2027-05-15",
     "indeterminada": false,
     "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/20321585000159/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -408,18 +480,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "46",
-    "objeto": "Contratação de serviços especializado para realização de exames de ultrassonografia para atendimento aos pacientes reconhecidamente carentes do Município de Goianinha.",
-    "orgao": "MUNICIPIO DE GOIANINHA",
-    "dataInicio": "2026-05-13",
-    "dataFim": "2027-05-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08162687000173/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "6",
     "objeto": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM APARELHOS DE AR CONDICIONADOS, COM REPOSIÇÃO DE PEÇAS.",
     "orgao": "MUNICIPIO DE ESPIRITO SANTO",
@@ -468,6 +528,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "042/SAD/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE DIVISÓRIAS NAVAIS, DE GESSO ACARTONADO E PORTAS, COM INSTALAÇÃO",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-05-11",
+    "dataFim": "2027-05-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PMH-290425-ARP-SAF-01",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PNEUS, CÂMARAS DE AR E PROTETORES, PARA ATENDER A FROTA DE VEÍCULOS E MÁQUINAS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE HIDROLÂNDIA/CE",
     "orgao": "MUNICIPIO DE HIDROLANDIA",
@@ -512,18 +584,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "168",
-    "objeto": "AQUISIÇÕES DE AVENTAIS CIRÚRGICOS E AVENTAIS PLÁSTICOS",
-    "orgao": "MUNICIPIO DE FORTALEZA",
-    "dataInicio": "2026-05-07",
-    "dataFim": "2027-05-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -764,6 +824,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "015",
+    "objeto": "Registro de preços para a futura e eventual contratação de empresa para fornecimento de gêneros alimentícios para atender as necessidades da Secretaria de Saúde do Município de Santa Luzia – Ma",
+    "orgao": "MUNICIPIO DE SANTA LUZIA",
+    "dataInicio": "2026-04-30",
+    "dataFim": "2027-04-30",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06191001000147/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1148,18 +1220,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "036/SAD/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS XIII",
-    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
-    "dataInicio": "2026-04-24",
-    "dataFim": "2027-04-23",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2724,6 +2784,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "8",
+    "objeto": "AQ. DE EQUIPAMENTO DE PROTEÇÃO INDIVIDUAL E PROTEÇÃO COLETIVA, PARA USO DOS FUNCIONARIOS DA PREFEITURA   MEM. 54739 / 24",
+    "orgao": "MUNICIPIO DE LEME",
+    "dataInicio": "2026-02-03",
+    "dataFim": "2027-02-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "00002",
     "objeto": "Registro de preços para contratação(ões) futura(s) de Serviço de Agenciamento Sistematizado de Viagens Corporativas.  ",
     "orgao": "SAO PAULO SECRETARIA DA EDUCACAO",
@@ -3020,6 +3092,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/09159666000161/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "02-2025-1",
+    "objeto": "Registro de preços para futura e eventual para aquisição de material de construção, para atender as demandas do Município de Igaci-AL",
+    "orgao": "MUNICIPIO DE IGACI",
+    "dataInicio": "2026-01-16",
+    "dataFim": "2027-01-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12228375000192/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
