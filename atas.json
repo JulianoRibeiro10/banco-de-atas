@@ -216,6 +216,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "99",
+    "objeto": "AQUISIÇÃO DE TESTES RÁPIDOS PARA DETECÇÃO DO ANTÍGENO NS1 DA DENGUE, EM CASSETE, PARA ANÁLISE DE SANGUE TOTAL, SORO OU PLASMA, COM SENSIBILIDADE E ESPECIFICIDADE IGUAIS OU SUPERIORES A 95%.",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-05-30",
+    "dataFim": "2027-05-30",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE1052024_1",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-05-30",
+    "dataFim": "2027-05-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "97",
     "objeto": "AQUISIÇÃO DE TINTAS E AFINS",
     "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
@@ -228,6 +252,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "96",
+    "objeto": "AQUISIÇÃO DE TINTAS E AFINS",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "95",
+    "objeto": "AQUISIÇÃO DE TINTAS E AFINS",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "98",
+    "objeto": "AQUISIÇÃO DE TINTAS E AFINS",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "11",
     "objeto": "Registro de Preços para futura e eventual aquisição de gêneros alimentícios para atender às demandas da Secretaria Municipal de Assistência Social (SEMAS) e da Secretaria Municipal de Saúde (SESAP).",
     "orgao": "MUNICIPIO DE BARBACENA",
@@ -236,6 +296,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/17095043000109/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0063.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (ENOXAPARINA SÓDICA)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-05-28",
+    "dataFim": "2027-05-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -284,6 +356,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/12356879000198/2025/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "18",
+    "objeto": "Aquisição de Cesta Básica - PCRA-172/2025",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-05-25",
+    "dataFim": "2027-05-24",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -396,6 +480,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "44",
+    "objeto": "Constituição de sistema de registro de preços para eventual contratação futura de empresa para prestação de serviços de transporte rodoviário pelo período de 12 (doze) meses, conforme Edital e Anexos",
+    "orgao": "MUNICIPIO DE AMPARO",
+    "dataInicio": "2026-05-21",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "5",
     "objeto": "AQUISIÇÃO DE LEITE EM PÓ E FÓRMULAS ESPECIAIS, PARA ATENDER ÀS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DE PORANGATU (FMS).",
     "orgao": "MUNICIPIO DE PORANGATU",
@@ -428,6 +524,66 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/29138310000159/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "25",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-05-20",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "26",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-05-20",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "27",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-05-20",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "30",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-05-20",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "31",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-05-20",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000008",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -468,11 +624,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0003.00.2025.GOV.PMPE.PE",
-    "objeto": "Formação de Ata de Registro de Preços para o fornecimento eventual de gorros confeccionados em tecido tactel - pala laranja, visando atender as necessidades da Polícia Militar de Pernambuco - PMPE",
+    "numero": "ARP.0021.00.2025.GOV.HR.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de PRODUTOS MÉDICOS HOSPITALARES (TUBOS A VACUO PARA COLETA DE SANGUE, COLETOR UNIVERSAL, PONTEIRAS PARA MICROPIPETAS, FRASCO COLETOR DE LAVADO BRONCO-ALVEOLAR, E TUBOS FALCON), visando atender as necessidades do Hospital da Restauração, conforme as condições, especificações, quantidades e exigências contidas neste Termo de Referência",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
     "dataInicio": "2026-05-19",
-    "dataFim": "2027-05-19",
+    "dataFim": "2027-05-18",
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
@@ -744,18 +900,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0060.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE HEMODINÂMICA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-05-12",
-    "dataFim": "2027-05-11",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "042/SAD/2025",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE DIVISÓRIAS NAVAIS, DE GESSO ACARTONADO E PORTAS, COM INSTALAÇÃO",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -776,18 +920,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "15",
-    "objeto": "Aquisição de Fogos de Artifícios para Realização de Shows Pirotécnicos em Eventos Comemorativos realizados pelo Município de Jandaíra/RN. PCRA: 582/2025.",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-05-08",
-    "dataFim": "2027-05-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1248,6 +1380,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "9",
+    "objeto": "Registro de preços visando futuras aquisições de materiais descartáveis em conformidade com o estabelecido no \"Anexo 01 - Termo de Referencia\" deste Edital.",
+    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
+    "dataInicio": "2026-04-29",
+    "dataFim": "2027-04-29",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "169",
     "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -1644,18 +1788,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "74",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE RECOMPOSIÇÃO ASFÁLTICA (TAPA BURACOS), COM CBUQ (CONCRETO BETUMINOSO USINADO A QUENTE) EM DIVERSAS VIAS DO MUNICÍPIO",
-    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
-    "dataInicio": "2026-04-10",
-    "dataFim": "2027-04-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "004/SESP",
     "objeto": "ID: 24.08.4.005\r\nAquisição equipamentos de videomonitoramento, sendo câmeras do tipo Bullet, Speed Dome, OCR/LPR, Switch, Nobreak e Armário Outdoor.",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -1700,18 +1832,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/87843819000107/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "26",
-    "objeto": "Constituição de sistema de registro de preços para eventual contratação futura de empresa para execução de serviços de implantação de faixas elevadas e de ondulações transversais – lombadas Tipo I e II, incluindo fornecimento de materiais, máquinas, veículos, apetrechos, equipamentos, mão de obra e tudo o mais que se fizer necessário para execução dos serviços, pelo período de 12 (doze) meses, conforme Edital e Anexos",
-    "orgao": "MUNICIPIO DE AMPARO",
-    "dataInicio": "2026-04-09",
-    "dataFim": "2027-04-08",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3464,6 +3584,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/06554190000175/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19",
+    "objeto": "REGISTRO DE PREÇOS OBJETIVANDO A AQUISIÇÃO FUTURA DE MATERIAIS PARA INSTALAÇÃO E MANUTENÇÃO DE AR CONDICIONADO, CONFORME TERMO DE REFERÊNCIA. PARA ATENDER AS GERÊNCIAS DO MUNICÍPIO DE NAVIRAÍ/MS. PEDIDO DE COMPRAS Nº 04/2025",
+    "orgao": "MUNICIPIO DE NAVIRAI",
+    "dataInicio": "2025-05-29",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/03155934000190/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
