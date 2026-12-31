@@ -120,6 +120,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "20004PE0022025_1",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "13",
     "objeto": "OBTENÇÃO DE REGISTRO DE PREÇO PARA AQUISIÇÃO DE FORMA PARCELADA DE MEDICAMENTOS (BÁSICOS, INJETÁVEIS E PSICOTRÓPICOS) OBJETIVANDO ATENDER AS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SANTA MARIA/RN.",
     "orgao": "MUNICIPIO DE SANTA MARIA",
@@ -204,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "25758408",
+    "objeto": "Aquisição de mantas térmicas utilizadas no atendimento dos pacientes no Hospital São José de Joinville",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-06-13",
+    "dataFim": "2027-06-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0036/2025",
     "objeto": "Aquisição  de  Cabines  de  Segurança  Biológica,  para  os  setores  técnicos  das  Divisões  de  Toxicologia e Bioquímica  Forense  da  Diretoria  de  Análises  Laboratoriais  Forenses da Polícia Científica de Santa Catarina.",
     "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
@@ -240,6 +264,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "13187",
+    "objeto": "REGISTRO DE PREÇOS  - MEDICAMENTOS ",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-06-11",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "9",
+    "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA DE COMPUTADORES COM REPOSIÇÃO DE PEÇAS.",
+    "orgao": "MUNICIPIO DE ESPIRITO SANTO",
+    "dataInicio": "2026-06-11",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08362287000101/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "37",
+    "objeto": "contratação de empresa para aquisição de gêneros alimentícios (carnes, embutidos, pães e guloseimas) para atender as necessidades das Secretarias de Saúde, Educação e Assistência Social da Prefeitura Municipal de Santo Antônio/RN",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-06-11",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "9",
     "objeto": "AQUISIÇÃO DE ÁGUA MINERAL SEM GÁS",
     "orgao": "MUNICIPIO DE FORTALEZA",
@@ -264,18 +324,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "25668033",
-    "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-06-10",
-    "dataFim": "2027-06-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "25667996",
     "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -288,18 +336,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "13362",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-06-10",
-    "dataFim": "2027-06-09",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "006/SEPLAG",
     "objeto": "Registro de Preços para futura e eventual contratação de serviço de gerenciamento de abastecimento da frota com fornecimento de combustível.",
     "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
@@ -308,6 +344,54 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "21",
+    "objeto": "A contratação de serviço de arbitragem é essencial para garantir a imparcialidade e a regulamentação adequada dos campeonatos municipais de futsal e futebol de campo. Profissionais qualificados asseguram que as competições sejam realizadas dentro das normas estabelecidas. PCRA: 424/2025.",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0006.00.2025.GOV.UPEGARANHUNS.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO SERVIÇO DE LIMPEZA DE CAIXA D'ÁGUA, COM ANÁLISE BACTERIOLÓGICA, PARA UNIVERSIDADE DE PERNAMBUCO.",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "FMS 012-2025",
+    "objeto": "Registro de preço para eventual e futuro aquisição de pneus para atender as necessidades do Fundo Municipal de Saúde do Município de Vereda ",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12508926000171/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "022-2025",
+    "objeto": "Registro de preço para eventual e futuro aquisição de pneus, câmaras de ar, protetores e recapagem de pneus, para atender as necessidades do Município de Vereda para atender as necessidades das diversas secretarias de responsabilidade da prefeitura municipal de Vereda",
+    "orgao": "MUNICIPIO DE VEREDA",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/16412017000196/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -444,6 +528,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "26",
+    "objeto": "ABERTURA DE PROCESSO LICITATÓRIO POR MEIO DE PREGÃO ELETRÔNICO COM A FINALIDADE DE REGISTRAR PREÇOS PARA COMPRAS FUTURAS E QUANDO NECESSÁRIO, DE MATERIAS HIDRAÚLICOS, TUBO, CONEXÕES E AFINS PARA MANUTEÇÃO, REFORMAS E MELHORIAS DAS EDIFICAÇÕES PÚBLICAS. PD 8517/2025.",
+    "orgao": "MUNICIPIO DE ITUPORANGA",
+    "dataInicio": "2026-06-04",
+    "dataFim": "2027-06-04",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83102640000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0066.01.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE ELETROFISIOLOGIA",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -504,6 +600,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "048/SAD/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES I",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-06-02",
+    "dataFim": "2027-06-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "048/SAD/2025-4",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES I",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-06-02",
+    "dataFim": "2027-06-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "066601/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de equipamentos de proteção respiratória, para o Corpo de Bombeiros Militar de Santa Catarina (CBMSC) e Unidades Participantes.",
     "orgao": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
@@ -524,6 +644,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/01613745000199/1015/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "048/SAD/2025-1",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES I",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-06-01",
+    "dataFim": "2027-05-30",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -672,6 +804,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "048/SAD/2025-6",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES I",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "11",
     "objeto": "Registro de Preços para futura e eventual aquisição de gêneros alimentícios para atender às demandas da Secretaria Municipal de Assistência Social (SEMAS) e da Secretaria Municipal de Saúde (SESAP).",
     "orgao": "MUNICIPIO DE BARBACENA",
@@ -704,6 +848,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07744303000168/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "048/SAD/2025-7",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES I",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-05-28",
+    "dataFim": "2027-05-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "124",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE KITS REFEIÇÃO (MARMITEX) PARA SEREM DISTRIBUÍDOS PARA A POPULAÇÃO EM SITUAÇÃO DE RUA NO PERÍODO DE OUTONO/INVERNO NO ABRIGO PROVISÓRIO REALIZADO PELO CENTRO DE REFERÊNCIA ESPECIALIZADA DE ASSISTÊNCIA SOCIAL - CREAS \"RAIO DE SOL\".",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-05-28",
+    "dataFim": "2027-05-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -828,18 +996,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "18",
-    "objeto": "Aquisição de Cesta Básica - PCRA-172/2025",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-05-25",
-    "dataFim": "2027-05-24",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "00375",
     "objeto": "REGISTRO DE PREÇOS - CONSUMÍVEIS DO CROMATÓGRAFO",
     "orgao": "ESTADO DO CEARA",
@@ -884,18 +1040,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "044/SAD/2025-1",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS IX",
-    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
-    "dataInicio": "2026-05-22",
-    "dataFim": "2027-05-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000007",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1080,18 +1224,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "044/SAD/2025-2",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS IX",
-    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
-    "dataInicio": "2026-05-19",
-    "dataFim": "2027-05-18",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000008",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "41/01",
     "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAL GRÁFICO PERSONALIZADO.",
     "orgao": "MUNICIPIO DE ITABORAI",
@@ -1188,6 +1320,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "PE nº 08/2025",
+    "objeto": "Registro de preços para a locação de máquinas e equipamentos destinadas as obras e serviços de engenharia da Secretaria de Infraestrutura da Prefeitura Municipal de Marco-CE.",
+    "orgao": "MUNICIPIO DE MARCO",
+    "dataInicio": "2026-05-15",
+    "dataFim": "2027-05-14",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07566516000147/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "126",
     "objeto": "Registro de preços – MENOR PREÇO POR ITEM para eventual aquisição de material de limpeza, visando atender às necessidades dos órgãos e entidades da Administração Direta e Indireta do Município de Parnamirim-RN.",
     "orgao": "MUNICIPIO DE PARNAMIRIM",
@@ -1224,18 +1368,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.00.2025.GOV.UPEGARANHUNS.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DOS SERVIÇOS DE DESINSETIZAÇÃO, DESCUPINIZAÇÃO E DESRATIZAÇÃO NAS ÁREAS INTERNAS E EXTERNAS DA UNIVERSIDADE DE PERNAMBUCO",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-05-13",
-    "dataFim": "2027-05-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "005",
     "objeto": "Registro de preços para contratação de serviços de limpeza pública, compreendendo a coleta e transporte de resíduos sólidos urbanos do Município de Riacho de Santana-BA, sob o regime de menor preço global. ",
     "orgao": "MUNICIPIO DE RIACHO DE SANTANA",
@@ -1248,18 +1380,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "6",
-    "objeto": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM APARELHOS DE AR CONDICIONADOS, COM REPOSIÇÃO DE PEÇAS.",
-    "orgao": "MUNICIPIO DE ESPIRITO SANTO",
-    "dataInicio": "2026-05-12",
-    "dataFim": "2027-05-12",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08362287000101/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "004",
     "objeto": "Registro de preços para futura e eventual contratação de empresa para fornecimento de material de consumo (expediente e limpeza), para atender as necessidades das secretarias do município de Guimarães/MA",
     "orgao": "MUNICIPIO DE GUIMARAES",
@@ -1268,18 +1388,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05505334000130/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "042/SAD/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE DIVISÓRIAS NAVAIS, DE GESSO ACARTONADO E PORTAS, COM INSTALAÇÃO",
-    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
-    "dataInicio": "2026-05-11",
-    "dataFim": "2027-05-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1412,18 +1520,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01304286000161/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "041/SAD/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES - FRALDAS DESCARTÁVEIS",
-    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
-    "dataInicio": "2026-05-04",
-    "dataFim": "2027-05-03",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1884,18 +1980,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "18",
-    "objeto": "Aquisição de gêneros alimentícios para atender as necessidades das diversas secretarias da Prefeitura Municipal de Santo Antônio/RN.",
-    "orgao": "MUNICIPIO DE SANTO ANTONIO",
-    "dataInicio": "2026-04-25",
-    "dataFim": "2027-04-24",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "036/SAD/2025-9",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS XIII",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -2216,18 +2300,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/91103127000191/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "35",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS PARA A COZINHA PILOTO E ESCOLAR MUNICIPAIS.",
-    "orgao": "MUNICIPIO DE ORLANDIA",
-    "dataInicio": "2026-04-09",
-    "dataFim": "2027-04-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3332,18 +3404,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/19193527000108/2024/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "20028PE0012025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
-    "dataInicio": "2026-02-10",
-    "dataFim": "2027-02-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
