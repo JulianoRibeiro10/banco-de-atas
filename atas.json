@@ -204,6 +204,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "0036/2025",
+    "objeto": "Aquisição  de  Cabines  de  Segurança  Biológica,  para  os  setores  técnicos  das  Divisões  de  Toxicologia e Bioquímica  Forense  da  Diretoria  de  Análises  Laboratoriais  Forenses da Polícia Científica de Santa Catarina.",
+    "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
+    "dataInicio": "2026-06-12",
+    "dataFim": "2027-06-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "304",
+    "objeto": "AQUISIÇÃO DE APARELHOS DE AR CONDICIONADO",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "dataInicio": "2026-06-11",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "25668006",
+    "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-06-11",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "9",
     "objeto": "AQUISIÇÃO DE ÁGUA MINERAL SEM GÁS",
     "orgao": "MUNICIPIO DE FORTALEZA",
@@ -252,6 +288,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "13362",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "006/SEPLAG",
+    "objeto": "Registro de Preços para futura e eventual contratação de serviço de gerenciamento de abastecimento da frota com fornecimento de combustível.",
+    "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "010/SEDUC",
     "objeto": "Aquisição de MOBILIÁRIO ESCOLAR",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -264,6 +324,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "032-2025",
+    "objeto": "Registro de preços para a eventual contratação de Contratação de empresa para Aquisição de ecobags personalizadas para atender às demandas da Secretaria Municipal de Turismo e Desenvolvimento Econômico da Prefeitura de Camocim/CE.",
+    "orgao": "MUNICIPIO DE CAMOCIM",
+    "dataInicio": "2026-06-09",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "94",
+    "objeto": "Constitui objeto do Termo de Referência a aquisição de medicamentos para manutenção da Farmácia Básica do município de Jardim do Seridó/RN.",
+    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
+    "dataInicio": "2026-06-09",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "42",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA E REPOSIÇÃO DE PEÇAS EM EQUIPAMENTOS ODONTOLÓGICOS POR UM PERIODO DE 12 MESES.",
+    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
+    "dataInicio": "2026-06-09",
+    "dataFim": "2027-06-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "100",
     "objeto": "CONTRATAÇÃO DA EMPRESA PRESTADORA DE SERVIÇOS DE CONFECÇÕES DE CARIMBO",
     "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
@@ -272,18 +368,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09656",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR (OUTROS)",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-06-06",
-    "dataFim": "2027-06-05",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -348,6 +432,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "001.1/2025 SME",
+    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS, PARA EVENTUAL E FUTURA AQUISIÇÃO E INSTALAÇÃO DE AR CONDICIONADO E CLIMATIZADORES A FIM DE ATENDER A NECESSIDADE DAS ESCOLAS DE ENSINO INFANTIL E FUNDAMENTAL E DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DESTE MUNICÍPIO.",
+    "orgao": "SECRETARIA MUNICIPAL DE COMPRAS E LICITAÇÕES",
+    "dataInicio": "2026-06-04",
+    "dataFim": "2027-06-04",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/45316509000186/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0066.01.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE ELETROFISIOLOGIA",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -396,6 +492,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "10",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE REFEIÇÕES PREPARADAS, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+    "orgao": "MUNICIPIO DE JARDIM DE ANGICOS",
+    "dataInicio": "2026-06-02",
+    "dataFim": "2027-06-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08111338000122/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "066601/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de equipamentos de proteção respiratória, para o Corpo de Bombeiros Militar de Santa Catarina (CBMSC) e Unidades Participantes.",
     "orgao": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
@@ -404,6 +512,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/82951351000142/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "002",
+    "objeto": "Registro de preço para futura e eventual contratação de empresa especializada para prestação de serviços de manutenção preventiva e corretiva SEM O FORNECIMENTO de peças para veículos automotores da Prefeitura de Presidente Sarney/MA.",
+    "orgao": "MUNICIPIO DE PRESIDENTE SARNEY",
+    "dataInicio": "2026-06-01",
+    "dataFim": "2027-06-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/01613745000199/1015/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -816,6 +936,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "2025.05.21.01/SEINFRA/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, AMPLIAÇÃO, MODERNIZAÇÃO E EFICIENTIZAÇÃO, NO PARQUE DE ILUMINAÇÃO PÚBLICA (IP), DO MUNICÍPIO DE MAURITI/CE.",
+    "orgao": "MUNICIPIO DE MAURITI",
+    "dataInicio": "2026-05-21",
+    "dataFim": "2027-05-21",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07655269000155/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "5",
     "objeto": "AQUISIÇÃO DE LEITE EM PÓ E FÓRMULAS ESPECIAIS, PARA ATENDER ÀS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DE PORANGATU (FMS).",
     "orgao": "MUNICIPIO DE PORANGATU",
@@ -1100,30 +1232,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/11022597000191/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "003/SEPLAG",
-    "objeto": "Registro de Preço para contratação  de empresa  especializada  em fornecimento de Sistemas de armazenamento em aço, para  acondicionamento  de documentos em caixas box",
-    "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO DE MATO GROSSO",
-    "dataInicio": "2026-05-13",
-    "dataFim": "2027-05-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "020",
-    "objeto": "REGISTRO DE PREÇOS PELO PERÍODO DE 12 (DOZE) MESES PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE TESTES LABORATORIAIS COM CESSÃO DE EQUIPAMENTOS EM COMODATO, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE CAMOCIM/CE.",
-    "orgao": "MUNICIPIO DE CAMOCIM",
-    "dataInicio": "2026-05-13",
-    "dataFim": "2027-05-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2076,6 +2184,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "21",
+    "objeto": "AQUISIÇÃO DE VASOS PARA PLANTAS, MUDAS DE PLANTAS E INSUMOS PARA MANUTENÇÃO DE JARDINS, PRAÇAS, RUAS E AVENIDAS DO MUNICÍPIO DE CAMPO ALEGRE DE GOIÁS - GO",
+    "orgao": "MUNICIPIO DE CAMPO ALEGRE DE GOIAS",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01763614000198/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0002.00.2025.GOV.CEHAB.PE",
+    "objeto": "Registro de Preços para contratação dos serviços de conservação e manutenção de vias urbanas, incluindo serviços de recomposição de pavimentação, recuperação e limpeza de dispositivos de drenagem e controle de vegetação nos municípios situados no Estado de Pernambuco.",
+    "orgao": "COMPANHIA ESTADUAL DE HABITAÇÃO E OBRAS",
+    "dataInicio": "2026-04-10",
+    "dataFim": "2027-04-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03206056000195/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "6",
     "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA USO DAS SECRETARIAS E ESCOLAS MUNICIPAIS.",
     "orgao": "MUNICIPIO DE TRES CACHOEIRAS",
@@ -2532,18 +2664,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "8",
-    "objeto": "AQUISIÇÕES DE MEDICAMENTOS ANTIMICROBIANOS ORAIS E TÓPICOS",
-    "orgao": "MUNICIPIO DE FORTALEZA",
-    "dataInicio": "2026-03-21",
-    "dataFim": "2027-03-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "6",
     "objeto": "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE PEIXE CONGELADO PARA DISTRIBUIÇÃO AS FAMÍLIAS COM VULNERABILIDADE SÓCIO ECONÔMICA DO MUNICÍPIO DE ESPÍRITO SANTO/RN.",
     "orgao": "MUNICIPIO DE ESPIRITO SANTO",
@@ -2640,18 +2760,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "8",
-    "objeto": "PRESTAÇÃO DE SERVIÇOS DE BUFFET EM ATENDIMENTO AS SECRETARIAS E FUNDOS MUNICIPAIS DE CAMPO ALEGRE DE GOIÁS",
-    "orgao": "MUNICIPIO DE CAMPO ALEGRE DE GOIAS",
-    "dataInicio": "2026-03-17",
-    "dataFim": "2027-03-16",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/01763614000198/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "002/2025 INFR-PORTO",
     "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS, PARA EVENTUAL E FUTURA CONTRATAÇÃO DE EMPRESA (S) ESPECIALIZADA (S) NO FORNECIMENTO DE LUBRIFICANTES, AFIM DE ATENDER AS NECESSIDADES DAS SECRETARIAS E FUNDOS MUNICIPAL PARTICIPANTES DO CERTAME, TENDO A SECRETARIA MUNICIPAL DE INFRAESTRUTURA E DESENVOLVIMENTO URBANO COMO ÓRGÃO GERENCIADOR.",
     "orgao": "SECRETARIA MUNICIPAL DE COMPRAS E LICITAÇÕES",
@@ -2672,18 +2780,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45316509000186/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "Ata nº 002/2025 LILL",
-    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS, PARA EVENTUAL E FUTURA CONTRATAÇÃO DE EMPRESA (S) ESPECIALIZADA (S) NO FORNECIMENTO DE LUBRIFICANTES, AFIM DE ATENDER AS NECESSIDADES DAS SECRETARIAS E FUNDOS MUNICIPAL PARTICIPANTES DO CERTAME, TENDO A SECRETARIA MUNICIPAL DE INFRAESTRUTURA E DESENVOLVIMENTO URBANO COMO ÓRGÃO GERENCIADOR.",
-    "orgao": "SECRETARIA MUNICIPAL DE COMPRAS E LICITAÇÕES",
-    "dataInicio": "2026-03-17",
-    "dataFim": "2027-03-17",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/45316509000186/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3428,18 +3524,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08162687000173/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0105-B/2023",
-    "objeto": "Registro de preços, objetivando futura e eventual aquisição de Câmaras frias para a Polícia Científica de Santa Catarina.",
-    "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
-    "dataInicio": "2026-01-27",
-    "dataFim": "2027-01-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
