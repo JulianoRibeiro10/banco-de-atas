@@ -204,6 +204,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "PMH-140425-PERP01-SAF",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA CONFECÇÃO DE MATERIAIS GRÁFICOS PARA ATENDER AS NECESSIDADES DAS SECRETARIAS MUNICIPAIS DE HIDROLÂNDIA/CE.",
+    "orgao": "MUNICIPIO DE HIDROLANDIA",
+    "dataInicio": "2026-05-27",
+    "dataFim": "2027-05-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07707680000127/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "6",
     "objeto": "SOLICITAÇÃO PARA FUTURA E EVENTUAL AQUISIÇÃO DE GENEROS ALIMENTÍCIOS ( PÃES, ROSCAS, QUITANDAS, BOLOS E OUTROS) PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE RUBIATABA  COM FORNECIMENTO PARCELADO POR PERÍODO DE 12 MESES. FUNDO MUNICIPAL DE SAÚDE, FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL, FUNDO MUNICIPAL DE MEIO AMBIENTE, FUNDO MUNICIPAL DE EDUCAÇÃO, SECRETARIA MUNICIPAL DE TRANSPORTE, SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E SEGURANÇA PUBLICA E SECRETARIA MUNICIPAL DE JUVENTUDE, DESPORTO E LAZER E SE",
     "orgao": "MUNICIPIO DE RUBIATABA",
@@ -212,6 +224,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02382836000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "023",
+    "objeto": "REGISTRO DE PREÇOS PARA A FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS E EQUIPAMENTOS DE INFORMÁTICA, para atender as necessidades das Secretarias Municipais do Município de Palmeira dos Índios/AL, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
+    "dataInicio": "2026-05-25",
+    "dataFim": "2027-05-24",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12356879000198/2025/000009",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -228,14 +252,14 @@
     "itensTexto": ""
   },
   {
-    "numero": " PMH-190525-ARP-SAF-01",
-    "objeto": "O objeto da presente licitação é o Registro de Preços para Futura e Eventual Contratação de Prestação de Serviços de Instalação e de Manutenção de Computadores e Periféricos para Atender as Necessidades das Secretarias do Município de Hidrolândia-CE.",
-    "orgao": "MUNICIPIO DE HIDROLANDIA",
+    "numero": "11663",
+    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
+    "orgao": "ESTADO DO CEARA",
     "dataInicio": "2026-05-23",
     "dataFim": "2027-05-22",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07707680000127/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -288,6 +312,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "20004PE0102025_1",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
+    "dataInicio": "2026-05-21",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "5",
     "objeto": "AQUISIÇÃO DE LEITE EM PÓ E FÓRMULAS ESPECIAIS, PARA ATENDER ÀS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DE PORANGATU (FMS).",
     "orgao": "MUNICIPIO DE PORANGATU",
@@ -336,18 +372,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "10522",
-    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-05-19",
-    "dataFim": "2027-05-18",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "1",
     "objeto": "OBTENÇÃO DE REGISTRO DE PREÇOS, PARA AQUISIÇÃO PARCELADA DE MATERIAL PERMANENTE – MOBILIÁRIO ESCOLAR -, COM FIM DE ATENDER ÀS NECESSIDADES DAS UNIDADES DE ENSINO DOS MUNÍCIPIOS CONSORCIADOS NO CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO POTIGUAR (CIM POTIGUAR)",
     "orgao": "CONSORCIO INTERMUNICIPAL PARA GESTAO INTEGRADA DOS RESIDUOS SOLIDOS",
@@ -372,8 +396,8 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.00.2025.GOV.LACEN.PE",
-    "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO EVENTUAL DE KITS REAGENTES PARA PAINEL MENINGITE/ENCEFALITE, DETECÇÃO POR BIOLOGIA MOLECULAR (PCR), COM CESSÃO DE USO GRATUITO DE EQUIPAMENTO(S) E ACESSÓRIOS EM REGIME DE COMODATO, VISANDO ATENDER AS NECESSIDADES DO LABORATÓRIO CENTRAL DE SAÚDE PÚBLICA DR. MILTON BEZERRA SOBRAL - LACEN PE.",
+    "numero": "ARP.0003.00.2025.GOV.PMPE.PE",
+    "objeto": "Formação de Ata de Registro de Preços para o fornecimento eventual de gorros confeccionados em tecido tactel - pala laranja, visando atender as necessidades da Polícia Militar de Pernambuco - PMPE",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
     "dataInicio": "2026-05-19",
     "dataFim": "2027-05-19",
@@ -608,6 +632,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "005",
+    "objeto": "Registro de preços para contratação de serviços de limpeza pública, compreendendo a coleta e transporte de resíduos sólidos urbanos do Município de Riacho de Santana-BA, sob o regime de menor preço global. ",
+    "orgao": "MUNICIPIO DE RIACHO DE SANTANA",
+    "dataInicio": "2026-05-13",
+    "dataFim": "2027-05-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/14105191000160/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -932,18 +968,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46523197000144/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "106",
-    "objeto": "Registro de Preços para aquisição de ponto de acesso WIFI.",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-04-30",
-    "dataFim": "2027-04-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1452,6 +1476,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "95",
+    "objeto": "SERVIÇO DE RECAUCHUTAGEM DE PNEUS",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-04-22",
+    "dataFim": "2027-04-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "0025160140",
     "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -1484,6 +1520,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "98",
+    "objeto": "Registro de Preços para fornecimento de reservatórios verticais estacionários em PRFV, com capacidade de 30.000 litros, instalados.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-04-14",
+    "dataFim": "2027-04-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2024,6 +2072,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/88187935000170/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "002",
+    "objeto": "[Portal de Compras Públicas] - O objeto da presente licitação é o registro de preços para AQUISIÇÃO DE CAMINHÃO COM COLETOR DE LIXO PARA COMPOR A FROTA MUNICIPAL, a fim de atender a demanda do Município.",
+    "orgao": "MUNICIPIO DE PARIQUERA-ACU",
+    "dataInicio": "2026-03-25",
+    "dataFim": "2027-03-24",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45685120000108/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2864,6 +2924,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01",
+    "objeto": "Registro de preços para eventual e futura aquisição de circuitos mistos inclusivos, conforme detalhamento constante do edital e dos documentos que o integram, a fim de suprir as necessidades da área da educação junto aos municípios da região de abrangência do CISPAR.",
+    "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE DESENVOLVIMENTO SUSTENTAVEL DO ALTO PARANAIBA - CISPAR",
+    "dataInicio": "2026-02-01",
+    "dataFim": "2027-01-31",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/20782813000198/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
