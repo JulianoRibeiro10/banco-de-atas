@@ -228,6 +228,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "25668033",
+    "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "25667996",
+    "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "010/SEDUC",
+    "objeto": "Aquisição de MOBILIÁRIO ESCOLAR",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-06-09",
+    "dataFim": "2027-06-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415000810/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "100",
     "objeto": "CONTRATAÇÃO DA EMPRESA PRESTADORA DE SERVIÇOS DE CONFECÇÕES DE CARIMBO",
     "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
@@ -236,6 +272,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09656",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR (OUTROS)",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-06-06",
+    "dataFim": "2027-06-05",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "91",
+    "objeto": "Constitui objeto do Termo de Referência a aquisição de medicamentos para manutenção da Farmácia Básica do município de Jardim do Seridó/RN.",
+    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
+    "dataInicio": "2026-06-06",
+    "dataFim": "2027-06-06",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000006",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -276,14 +336,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "12247",
-    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
-    "orgao": "ESTADO DO CEARA",
+    "numero": "85",
+    "objeto": "Aquisição de cestas básicas para atender à demanda da Secretaria Municipal de Trabalho, Habitação e Assistência Social (SEMTHAS)",
+    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
     "dataInicio": "2026-06-04",
-    "dataFim": "2027-06-03",
+    "dataFim": "2027-06-04",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -320,18 +380,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13635016000112/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "84",
-    "objeto": "Contratação de empresa especializada em fornecimento, montagem e reparos de gesso para atender às demandas de manutenção e melhorias estruturais em prédios públicos do Município de Jardim do Seridó/RN.",
-    "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
-    "dataInicio": "2026-06-02",
-    "dataFim": "2027-06-02",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -584,6 +632,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "017",
+    "objeto": "[LICITANET] - SISTEMA DE REGISTRO DE PREÇO VIASANDO A FULTURA E EVENTUAL AQUISIÇÃO DE COMBUSTÍVEL, para atender as necessidades da Prefeitura Municipal de Alto Paraíso - RO.",
+    "orgao": "MUNICIPIO DE ALTO PARAISO",
+    "dataInicio": "2026-05-27",
+    "dataFim": "2027-06-04",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/63762025000142/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -960,18 +1020,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "25350475",
-    "objeto": "Contratação de serviço de análises clínicas (laboratório de apoio), para realização de exames não constantes da Tabela SUS-SIGTAP, para atender a demanda do Hospital Municipal São José.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-05-15",
-    "dataFim": "2027-05-15",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "148",
     "objeto": "Registro de preço para aquisição de materiais médicos hospitalares para circuitos respiratórios e acessórios",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -1016,18 +1064,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08170862000174/2024/000010",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "25391399",
-    "objeto": "Aquisição de Medicamentos em Geral para uso hospitalar, para atendimento da demanda do Hospital Municipal São José.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-05-14",
-    "dataFim": "2027-05-14",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1140,6 +1176,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "033/2025",
+    "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇO DE HOSPEDAGEM (PENSÃO) PARA PACIENTES DO MUNICÍPIO DE PICOS EM TRATAMENTO MÉDICO NA CIDADE DE TERESINA-PI, INCLUINDO ACOMODAÇÃO, ALIMENTAÇÃO E MANUTENÇÃO DAS CONDIÇÕES DE HIGIENE E CONFORTO, CONFORME NORMAS SANITÁRIAS VIGENTES, EM ATENDIMENTO ÀS NECESSIDADES DO MUNICÍPIO DE PICOS E SUAS SECRETARIAS",
+    "orgao": "MUNICIPIO DE PICOS",
+    "dataInicio": "2026-05-11",
+    "dataFim": "2027-05-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "16/2025-ESPACO MARKETING E EVENTOS LTDA",
     "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DOS SERVIÇOS DE ORGANIZAÇÃO, PLANEJAMENTO, PROMOÇÃO E EXECUÇÃO DE EVENTOS, ELABORAÇÃO E FORNECIMENTO DE BUFFET, INFRAESTRUTURA NO QUE SE REFERE A MONTAGEM, DESMONTAGEM DE TOLDOS, MESAS E CADEIRAS, DECORAÇÃO, FLORES, SONORIZAÇÃO, CLIMATIZADORES, ENTRE OUTROS SERVIÇOS CORRELATOS, PARA ATENDER ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE ARACAJU",
     "orgao": "ARACAJU CAMARA MUNICIPAL",
@@ -1208,18 +1256,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45080766000161/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "009/SEDUC",
-    "objeto": "Contratação de pessoa jurídica especializada na prestação de serviços de transporte escolar especial, a fim de atender as necessidades da Secretaria de Estado de Educação de Mato Grosso.",
-    "orgao": "ESTADO DE MATO GROSSO",
-    "dataInicio": "2026-05-05",
-    "dataFim": "2027-05-04",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/03507415000810/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
