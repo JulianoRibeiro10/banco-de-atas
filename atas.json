@@ -192,6 +192,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE0392025_1",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-07-29",
+    "dataFim": "2027-07-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "291",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA E PARCELADA AQUISIÇÃO DE MATERIAL PERMANENTE – ELÉTRICO, ELETRÔNICO, ELETRODOMÉSTICO E MOBILIÁRIO, PARA ATENDER AS DEMANDAS DAS SECRETARIAS MUNICIPAIS DE FLORES DE GOIÁS-GO.",
     "orgao": "MUNICIPIO DE FLORES DE GOIAS",
@@ -228,14 +240,74 @@
     "itensTexto": ""
   },
   {
-    "numero": "14934",
-    "objeto": "REGISTRO DE PREÇO PARA FUTURAS E EVENTUAIS AQUISIÇÕES DE MATERIAL MÉDICO HOSPITALAR PARA ATENDIMENTO DAS UNIDADES DE SAÚDE - REDE SESA ",
+    "numero": "15349",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
     "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-06-27",
-    "dataFim": "2027-06-26",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-06-30",
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "111",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE VEÍCULOS AUTOMOTORES, COM MANUTENÇÃO, SEGURO TOTAL E ENVELOPAMENTO.",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "37",
+    "objeto": "Registro de preços para contratação de empresa para aquisição de água mineral (volumes diversos), destinados ao atendimento das necessidades das diversas secretarias, órgãos e setores produtivos da administração municipal de Santa Cruz/RN.",
+    "orgao": "MUNICIPIO DE SANTA CRUZ",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08358889000195/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "019",
+    "objeto": "REGISTRO DE PREÇOS, PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS RELATIVOS À CONFECÇÃO DE MATERIAIS GRÁFICOS E IMPRESSOS (COMUNICAÇÃO VISUAL) COM FORNECIMENTO DE MATERIAIS E INSTALAÇÃO PARA ATENDER AS DEMANDAS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE ESPLANADA – BAHIA.",
+    "orgao": "MUNICIPIO DE ESPLANADA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13885231000171/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0047",
+    "objeto": "RP - Eventual Aquisição de Material Químico - Cirúrgico",
+    "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-06-30",
+    "dataFim": "2027-06-29",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/04461836000144/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0014",
+    "objeto": "RP - Aquisição de Material Elétrico e Eletrônico",
+    "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
+    "dataInicio": "2026-06-28",
+    "dataFim": "2027-06-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -248,6 +320,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "169",
+    "objeto": "Registro de Preços para fornecimento de medalhas e troféus.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-06-26",
+    "dataFim": "2027-06-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -308,6 +392,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0069.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-06-20",
+    "dataFim": "2027-06-19",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0069.00.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-06-20",
+    "dataFim": "2027-06-19",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -456,26 +564,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0067.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE HEMODINÂMICA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "numero": "PRIMEIRO TERMO DE PRORROGAÇÃO DA ATA 002PE0112025",
+    "objeto": "Registro de Preços para futura e eventual aquisição de mobiliários em geral, para atendimento das creches e unidades escolares da rede municipal de ensino, do município de Paramirim, estado da Bahia",
+    "orgao": "MUNICIPIO DE PARAMIRIM",
     "dataInicio": "2026-06-16",
-    "dataFim": "2027-06-15",
+    "dataFim": "2027-06-16",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0067.00.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE HEMODINÂMICA)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-06-16",
-    "dataFim": "2027-06-15",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13675491000112/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -840,18 +936,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "100",
-    "objeto": "CONTRATAÇÃO DA EMPRESA PRESTADORA DE SERVIÇOS DE CONFECÇÕES DE CARIMBO",
-    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
-    "dataInicio": "2026-06-06",
-    "dataFim": "2027-06-06",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "91",
     "objeto": "Constitui objeto do Termo de Referência a aquisição de medicamentos para manutenção da Farmácia Básica do município de Jardim do Seridó/RN.",
     "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
@@ -1112,18 +1196,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "127",
-    "objeto": " Registro  de  Preços  para  Fornecimento  parcelado  de  suprimentos  para  impressora (cilindros, ribbons e toners)",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-05-29",
-    "dataFim": "2027-05-28",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2136,6 +2208,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE0022025_2",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-04-29",
+    "dataFim": "2027-04-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "169",
     "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -2252,18 +2336,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08162687000173/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0031",
-    "objeto": "Aquisição de Material (Peneira)",
-    "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
-    "dataInicio": "2026-04-25",
-    "dataFim": "2027-04-24",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/04461836000144/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2432,18 +2504,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000013",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0007",
-    "objeto": "RP - Aquisição de Pernamanca, Prego, Ripão e Tábua de Madeira",
-    "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO, PLANEJAMENTO E GESTAO",
-    "dataInicio": "2026-04-16",
-    "dataFim": "2027-04-15",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
