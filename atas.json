@@ -204,6 +204,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "9",
+    "objeto": "AQUISIÇÃO DE ÁGUA MINERAL SEM GÁS",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "10",
+    "objeto": "AQUISIÇÃO DE ÁGUA MINERAL SEM GÁS",
+    "orgao": "MUNICIPIO DE FORTALEZA",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "100",
+    "objeto": "CONTRATAÇÃO DA EMPRESA PRESTADORA DE SERVIÇOS DE CONFECÇÕES DE CARIMBO",
+    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
+    "dataInicio": "2026-06-06",
+    "dataFim": "2027-06-06",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "038/2025",
     "objeto": "AQUISIÇÃO DE CONCRETO FCK 20 PARA  USO DE LAJE NAS CONFECÇÃO DE CARNEIRAS DO CEMITÉRIO MUNICIPAL E PARA USO DA MANUTENÇÃO DA SECRETARIA DE SERVIÇOS MUNICIPAIS.",
     "orgao": "MUNICIPIO DE LEME",
@@ -240,6 +276,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "12247",
+    "objeto": "REGISTRO DE PREÇOS - MEDICAMENTOS",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-06-04",
+    "dataFim": "2027-06-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0066.01.2025.GOV.PROCAPE.PE",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE ELETROFISIOLOGIA",
+    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+    "dataInicio": "2026-06-03",
+    "dataFim": "2027-06-02",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ATA027A034.2025-SECCOMPRAS",
+    "objeto": "AQUISIÇÃO DE CENTRAIS DE AR.",
+    "orgao": "ESTADO DO AMAPA",
+    "dataInicio": "2026-06-03",
+    "dataFim": "2027-06-02",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/00394577000125/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PE010",
     "objeto": "Registro de preços para contratação de empresa especializada na prestação de serviço de alimentação escolar, responsável pelo preparo de refeições diárias destinadas à merenda escolar a ser distribuída aos alunos da rede Municipal de Ensino de Porto Seguro - BA do ano letivo de 2025.",
     "orgao": "MUNICIPIO DE PORTO SEGURO",
@@ -248,18 +320,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13635016000112/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "12323",
-    "objeto": "REGISTRO DE PREÇOS  - MEDICAMENTOS ",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-06-02",
-    "dataFim": "2027-06-01",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -296,18 +356,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/82951351000142/2024/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "99",
-    "objeto": "AQUISIÇÃO DE TESTES RÁPIDOS PARA DETECÇÃO DO ANTÍGENO NS1 DA DENGUE, EM CASSETE, PARA ANÁLISE DE SANGUE TOTAL, SORO OU PLASMA, COM SENSIBILIDADE E ESPECIFICIDADE IGUAIS OU SUPERIORES A 95%.",
-    "orgao": "MUNICIPIO DE MIGUEL PEREIRA",
-    "dataInicio": "2026-05-30",
-    "dataFim": "2027-05-30",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/32415283000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -420,18 +468,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0062.01.2025.GOV.PROCAPE.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO PELO REGIME DE CONSIGNAÇÃO DE MATERIAL DE CONSUMO HOSPITALAR (MATERIAL DE BLOCO CIRÚRGICO)",
-    "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
-    "dataInicio": "2026-05-29",
-    "dataFim": "2027-05-28",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11022597001597/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "127",
     "objeto": " Registro  de  Preços  para  Fornecimento  parcelado  de  suprimentos  para  impressora (cilindros, ribbons e toners)",
     "orgao": "MUNICIPIO DE PIRACICABA",
@@ -452,6 +488,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "130",
+    "objeto": " Registro  de  Preços  para  Fornecimento  parcelado  de  suprimentos  para  impressora (cilindros, ribbons e toners)",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -480,11 +528,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "2514040701PERP",
-    "objeto": "REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS PRESTAÇÕES DE SERVIÇOS DE GUINCHO OU REMOÇÃO, MANUTENÇÃO PREVENTIVA, MANUTENÇÃO CORRETIVA, BORRACHARIA E LAVAGEM, PARA VEÍCULOS LEVES E PESADOS, PERTENCENTES A FROTA DA SECRETARIA DE EDUCAÇÃO CIÊNCIA TECNOLOGIA E INOVAÇÃO DO MUNICÍPIO DE QUIXERAMOBIM-CE.",
+    "numero": "2500040801PERP/2025",
+    "objeto": "REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS AQUISIÇÕES DE MATERIAL PARA MANUTENÇÃO DE BENS IMÓVEIS OBJETIVANDO A MANUTENÇÃO E CONSERVAÇÃO DE PRÉDIOS PÚBLICOS DE INTERESSE DAS DIVERSAS SECRETARIAS MUNICIPAIS DA PREFEITURA DE QUIXERAMOBIM/CE",
     "orgao": "MUNICIPIO DE QUIXERAMOBIM",
     "dataInicio": "2026-05-28",
-    "dataFim": "2027-05-27",
+    "dataFim": "2027-05-28",
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07744303000168/2025/000001",
@@ -608,18 +656,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "8",
-    "objeto": "AQUISIÇÃO DE MATERIAL DE CONSUMO: CAFÉ EM PÓ",
-    "orgao": "MUNICIPIO DE FORTALEZA",
-    "dataInicio": "2026-05-23",
-    "dataFim": "2027-05-23",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1116,6 +1152,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "00092025",
+    "objeto": "Registro de preço para eventual e futura contratação de empresa especializada em fornecimento de materiais para instalações elétricas, hidráulicas, construção civil, marcenaria e ferragens, a serem utilizados em serviços de manutenção predial para atendimento aos municípios que integram o Consorcio Intermunicipal de Gestão e Desenvolvimento Ambiental Sustentável das Vertentes.",
+    "orgao": "CONSORCIO INTERMUNICIPAL DE GESTAO E DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DAS VERTENTES",
+    "dataInicio": "2026-05-08",
+    "dataFim": "2027-05-07",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/18773785000109/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "14/2025-MD TOSCAN EVENTOS LTDA",
     "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DOS SERVIÇOS DE ORGANIZAÇÃO, PLANEJAMENTO, PROMOÇÃO E EXECUÇÃO DE EVENTOS, ELABORAÇÃO E FORNECIMENTO DE BUFFET, INFRAESTRUTURA NO QUE SE REFERE A MONTAGEM, DESMONTAGEM DE TOLDOS, MESAS E CADEIRAS, DECORAÇÃO, FLORES, SONORIZAÇÃO, CLIMATIZADORES, ENTRE OUTROS SERVIÇOS CORRELATOS, PARA ATENDER ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE ARACAJU",
     "orgao": "ARACAJU CAMARA MUNICIPAL",
@@ -1124,18 +1172,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "166",
-    "objeto": "AQUISIÇÕES DE AVENTAIS CIRÚRGICOS E AVENTAIS PLÁSTICOS",
-    "orgao": "MUNICIPIO DE FORTALEZA",
-    "dataInicio": "2026-05-07",
-    "dataFim": "2027-05-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1184,18 +1220,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03507415000810/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "109",
-    "objeto": "Registro de Preços para fornecimento de grampeadores e grampos",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-05-05",
-    "dataFim": "2027-05-04",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1748,18 +1772,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000013",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ATA021A22.2025-SECCOMPRAS",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE IMPLANTAÇÃO DE ESTRUTURAS EM CONCRETO, METÁLICA, MADEIRA E SERVIÇOS DE URBANIZAÇÃO DE LOGRADOUROS PÚBLICOS.",
-    "orgao": "ESTADO DO AMAPA",
-    "dataInicio": "2026-04-24",
-    "dataFim": "2027-04-23",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/00394577000125/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
