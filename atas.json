@@ -216,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "2",
+    "objeto": "Contratação de empresa para prestação dos serviços de manutenção preventiva e corretiva dos equipamentos de informática do JARDIMPREV, por meio do sistema de registro de preços, para atendimento das necessidades da Autarquia Previdenciária Municipal.",
+    "orgao": "INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE JARDIM DO SERIDO",
+    "dataInicio": "2026-06-26",
+    "dataFim": "2027-06-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PE002-01-FMS",
     "objeto": "Registro de preços para aquisição de MATERIAIS DE CONSUMO E FORNECIMENTO DE EQUIPAMENTOS AUTOMATIZADOS EM REGIME DE COMODATO para atender às demandas da Secretaria Municipal de Saúde de Porto Seguro – BA",
     "orgao": "MUNICIPIO DE PORTO SEGURO",
@@ -228,14 +240,38 @@
     "itensTexto": ""
   },
   {
-    "numero": "14909",
-    "objeto": "EGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
+    "numero": "14464",
+    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
     "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-06-24",
-    "dataFim": "2027-06-23",
+    "dataInicio": "2026-06-25",
+    "dataFim": "2027-06-24",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "147",
+    "objeto": "REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EVENTUAL PRESTAÇÃO DE SERVIÇOS DE PODAS E SUPRESSÕES DE ÁRVORES DE ESPÉCIES VARIADAS, LOCALIZADAS EM LOGRADOUROS, AVENIDAS, PRAÇAS E JARDINS, PARQUES, IMÓVEIS LOCADOS E IMÓVEIS PERTENCENTES AO MUNICÍPIO DE ORLÂNDIA/SP. ",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-06-25",
+    "dataFim": "2027-06-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "019",
+    "objeto": "Registro de Preço para eventual e futura aquisição de gás liquefeito de petróleo (GLP), destinados a atender as necessidades das Secretarias e Fundos Municipais vinculados a Prefeitura Municipal de Jacobina/Bahia conforme especificações, quantidades e rotinas detalhadas neste edital e seus anexos.",
+    "orgao": "MUNICIPIO DE JACOBINA",
+    "dataInicio": "2026-06-25",
+    "dataFim": "2027-06-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -432,6 +468,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "003",
+    "objeto": "Registro de preço para futura contratação empresa para fornecimento de peças automotivas novas originais ou similares e prestação de serviços de manutenção preventiva ou corretiva nos veículos oficiais do Município de Pau D’arco do Piauí-PI e suas secretarias.",
+    "orgao": "MUNICIPIO DE PAU D'ARCO DO PIAUI",
+    "dataInicio": "2026-06-15",
+    "dataFim": "2027-07-15",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/04218211000156/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "25758408",
     "objeto": "Aquisição de mantas térmicas utilizadas no atendimento dos pacientes no Hospital São José de Joinville",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -468,18 +516,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "145",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE KITS PARA CITOLOGIA EM BASE LIQUIDA BD SUPERATH.",
-    "orgao": "MUNICIPIO DE ORLANDIA",
-    "dataInicio": "2026-06-13",
-    "dataFim": "2027-06-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "0036/2025",
     "objeto": "Aquisição  de  Cabines  de  Segurança  Biológica,  para  os  setores  técnicos  das  Divisões  de  Toxicologia e Bioquímica  Forense  da  Diretoria  de  Análises  Laboratoriais  Forenses da Polícia Científica de Santa Catarina.",
     "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
@@ -488,18 +524,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "47",
-    "objeto": "Constituição de sistema de registro de preços para eventual aquisição futura de uniformes esco-lares destinados aos alunos da Rede Municipal de Ensino pelo período de 12 (doze) meses, con-forme Edital e Anexos",
-    "orgao": "MUNICIPIO DE AMPARO",
-    "dataInicio": "2026-06-12",
-    "dataFim": "2027-06-11",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -516,11 +540,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "146",
-    "objeto": "Registro de Preços para Fornecimento Parcelado de Material escolar – Giz de cera, pastel e escolar",
+    "numero": "142",
+    "objeto": "Registro de Preços para Fornecimento Parcelado de Materiais Escolares e de Expediente",
     "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-06-12",
-    "dataFim": "2027-06-11",
+    "dataInicio": "2026-06-11",
+    "dataFim": "2027-06-10",
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000002",
@@ -692,6 +716,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "02/2025-AKSA SERVIÇOS DE LOCAÇÃO DE MÃO DE OBRA T",
+    "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTÍNUOS, SOB DEMANDA, COM CESSÃO DE MÃO DE OBRA, DESTINADA AO SUPRIMENTO DAS NECESSIDADES DA EDUCAÇÃO INCLUSIVA NAS ATIVIDADES ESCOLARES DA REDE DE ENSINO DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE ARACAJU/SE, DE ACORDO COM AS ESPECIFICAÇÕES CONTIDAS NO EDITAL E SEUS ANEXOS.",
+    "orgao": "MUNICIPIO DE ARACAJU",
+    "dataInicio": "2026-06-10",
+    "dataFim": "2027-06-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13128780004431/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "46",
+    "objeto": "Constituição de sistema de Registro de Preços eventual para eventual contratação futura de empresa especializada para prestação de serviços de implantação de sinalização vertical, hori-zontal e semafórica em vias públicas do Município de Amparo/SP, incluindo fornecimento de materiais, máquinas, veículos, apetrechos, mão de obra e tudo o mais que se fizer necessário, pelo período de 12 (doze) meses, conforme Edital e Anexos",
+    "orgao": "MUNICIPIO DE AMPARO",
+    "dataInicio": "2026-06-09",
+    "dataFim": "2027-06-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/43465459000173/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1080,6 +1128,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "143",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE ITENS DE HIGIENE PESSOAL PARA SEREM UTILIZADOS NO ABRIGO PROVISÓRIO REALIZADO PELO CENTRO DE REFERÊNCIA ESPECIALIZADO DE ASSISTÊNCIA SOCIAL – CREAS “RAIO DE SOL” PARA POPULAÇÃO EM SITUAÇÃO DE RUA NAS NOITES DE QUEDAS ABRUPTA DE TEMPERATURA NO OUTONO/INVERNO NO MUNICÍPIO DE ORLÂNDIA – SP.",
+    "orgao": "MUNICIPIO DE ORLANDIA",
+    "dataInicio": "2026-05-29",
+    "dataFim": "2027-05-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45351749000111/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "11",
     "objeto": "Registro de Preços para futura e eventual aquisição de gêneros alimentícios para atender às demandas da Secretaria Municipal de Assistência Social (SEMAS) e da Secretaria Municipal de Saúde (SESAP).",
     "orgao": "MUNICIPIO DE BARBACENA",
@@ -1268,18 +1328,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "1",
-    "objeto": "Contratação de Diarista Independente – CNAE n° 9700-5/00, por meio do sistema de registro de preços, para prestação dos serviços de limpeza na sede do Instituto de Previdência do Município de Jardim do Seridó – JARDIMPREV.",
-    "orgao": "INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE JARDIM DO SERIDO",
-    "dataInicio": "2026-05-22",
-    "dataFim": "2027-05-22",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1748,6 +1796,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13937065000100/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE0012025_3",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-05-01",
+    "dataFim": "2027-04-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3468,18 +3528,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "005",
-    "objeto": "Registro de Preços para futura e eventual contratação de pessoas jurídicas objetivando o fornecimento de medicamentos, para atender as necessidades da Secretaria Municipal de Saúde, deste Município de Jacobina, Estado da Bahia",
-    "orgao": "MUNICIPIO DE JACOBINA",
-    "dataInicio": "2026-02-18",
-    "dataFim": "2027-02-18",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "21",
     "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA AQUISIÇÃO E ENTREGA PARCELADA DE MATERIAIS E PEÇAS PARA CONDICIONADORES DE AR PARA CÂMARA MUNICIPAL DE BARUERI.",
     "orgao": "CAMARA MUNICIPAL DE BARUERI",
@@ -3704,18 +3752,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46384111000140/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "01/2025-NOSSA SENHORA DA VITÓRIA TRANSPORTE LTDA",
-    "objeto": "CONTRATAÇÃO DE SERVIÇO DE TRANSPORTE ESCOLAR, DESTINADO AOS ALUNOS DA REDE PÚBLICA MUNICIPAL DE ENSINO DE ARACAJU, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, SOB A FORMA DE REGISTRO DE PREÇO.",
-    "orgao": "MUNICIPIO DE ARACAJU",
-    "dataInicio": "2026-01-31",
-    "dataFim": "2027-01-31",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13128780004431/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
