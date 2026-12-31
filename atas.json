@@ -252,6 +252,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "08612",
+    "objeto": "REGISTRO DE PREÇO - NUTRIÇÃO",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-05-08",
+    "dataFim": "2027-05-07",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "34081",
+    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-05-08",
+    "dataFim": "2027-05-07",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "168",
     "objeto": "AQUISIÇÕES DE AVENTAIS CIRÚRGICOS E AVENTAIS PLÁSTICOS",
     "orgao": "MUNICIPIO DE FORTALEZA",
@@ -300,6 +324,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "117",
+    "objeto": " Registro de Preços para Fornecimento Parcelado de Materiais Escolares.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-05-06",
+    "dataFim": "2027-05-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "009/SEDUC",
     "objeto": "Contratação de pessoa jurídica especializada na prestação de serviços de transporte escolar especial, a fim de atender as necessidades da Secretaria de Estado de Educação de Mato Grosso.",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -308,18 +344,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03507415000810/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09210",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-05-05",
-    "dataFim": "2027-05-04",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -336,18 +360,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "112",
-    "objeto": "Registro de Preços para fornecimento de grampeadores e grampos",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-05-05",
-    "dataFim": "2027-05-04",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "109",
     "objeto": "Registro de Preços para fornecimento de grampeadores e grampos",
     "orgao": "MUNICIPIO DE PIRACICABA",
@@ -356,6 +368,42 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "004",
+    "objeto": "REGISTRO DE PREÇOS para aquisição de equipamentos de comunicação e radiodifusão (Áudio console, microfones, Monitor de áudio, entre outros); que atenderão as necessidades de funcionamento das unidades de Rádio do Sistema Público de Comunicação do Estado do Acre e a Fundação Aldeia de Comunicação - FUNDAC, localizados nos municípios de Brasiléia, Xapuri, Sena Madureira, Feijó, Tarauacá, Cruzeiro do Sul e na capital Rio Branco.",
+    "orgao": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
+    "dataInicio": "2026-05-05",
+    "dataFim": "2027-05-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "005",
+    "objeto": "REGISTRO DE PREÇOS para aquisição de equipamentos de comunicação e radiodifusão (Áudio console, microfones, Monitor de áudio, entre outros); que atenderão as necessidades de funcionamento das unidades de Rádio do Sistema Público de Comunicação do Estado do Acre e a Fundação Aldeia de Comunicação - FUNDAC, localizados nos municípios de Brasiléia, Xapuri, Sena Madureira, Feijó, Tarauacá, Cruzeiro do Sul e na capital Rio Branco.",
+    "orgao": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
+    "dataInicio": "2026-05-05",
+    "dataFim": "2027-05-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "041/SAD/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES - FRALDAS DESCARTÁVEIS",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-05-04",
+    "dataFim": "2027-05-03",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -660,6 +708,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "041/SAD/2025-1",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES - FRALDAS DESCARTÁVEIS",
+    "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+    "dataInicio": "2026-04-29",
+    "dataFim": "2027-04-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "167",
     "objeto": "Contratação de empresa especializada para fornecimento de soluções saneantes e correlatos para atender as necessidades da Secretaria Municipal de Saúde de São Luís/SEMUS– Regional São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -780,6 +840,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "18",
+    "objeto": "Aquisição de gêneros alimentícios para atender as necessidades das diversas secretarias da Prefeitura Municipal de Santo Antônio/RN.",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-04-25",
+    "dataFim": "2027-04-24",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "036/SAD/2025",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS XIII",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -824,6 +896,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/00394577000125/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19",
+    "objeto": "Aquisição de gêneros alimentícios para atender as necessidades das diversas secretarias da Prefeitura Municipal de Santo Antônio/RN.",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-04-24",
+    "dataFim": "2027-04-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "20",
+    "objeto": "Aquisição de gêneros alimentícios para atender as necessidades das diversas secretarias da Prefeitura Municipal de Santo Antônio/RN.",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-04-24",
+    "dataFim": "2027-04-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2220,6 +2316,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "90168",
+    "objeto": "Contratação de serviços técnicos especializados de baixa complexidade.",
+    "orgao": "COMANDO DO EXERCITO",
+    "dataInicio": "2026-02-12",
+    "dataFim": "2027-02-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00394452000103/2025/000017",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "085/2024",
     "objeto": "Registro de Preços para futura e eventual aquisição de veículos, inclusive adaptados, zero km, primeiro emplacamento, para atender as necessidades dos municípios consorciados ao CODANORTE",
     "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
@@ -2816,42 +2924,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/06554190000175/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "003/2025 A",
-    "objeto": "Registro de Preço para futura aquisição parcelado de lubrificantes e serviços de troca de óleo e filtro de ar, objetivando atender as necessidades do município de Luzilândia e suas Secretarias",
-    "orgao": "MUNICIPIO DE LUZILANDIA",
-    "dataInicio": "2025-12-30",
-    "dataFim": "2026-12-31",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/06554190000175/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "326",
-    "objeto": "Registro de precos para o servico de transporte  perfuracao de solo e instalacao de postes de concreto padrao DEMEI",
-    "orgao": "MUNICIPIO DE IJUI",
-    "dataInicio": "2025-12-30",
-    "dataFim": "2027-12-30",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/90738196000109/2024/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "327",
-    "objeto": "Registro de precos para a aquisicao de agua mineral",
-    "orgao": "MUNICIPIO DE IJUI",
-    "dataInicio": "2025-12-30",
-    "dataFim": "2026-12-30",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/90738196000109/2024/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
