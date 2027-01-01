@@ -25,18 +25,6 @@
   },
   {
     "numero": "121",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE BOMBEIRO CIVIL",
-    "orgao": "MUNICIPIO DE PARELHAS",
-    "dataInicio": "2026-11-06",
-    "dataFim": "2027-07-11",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "121",
     "objeto": "[LICITANET] - REGISTRO DE PREÇOS DE INSUMOS DE CONSTRUÇÃO CIVIL PELA TABELA SINAPI.",
     "orgao": "MUNICIPIO DE CACOAL",
     "dataInicio": "2026-10-27",
@@ -204,18 +192,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "67",
-    "objeto": "Contratação de Empresa Especializada para a Prestação de Serviço Transporte Escolar.",
-    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
-    "dataInicio": "2026-07-22",
-    "dataFim": "2027-07-01",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "291",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA E PARCELADA AQUISIÇÃO DE MATERIAL PERMANENTE – ELÉTRICO, ELETRÔNICO, ELETRODOMÉSTICO E MOBILIÁRIO, PARA ATENDER AS DEMANDAS DAS SECRETARIAS MUNICIPAIS DE FLORES DE GOIÁS-GO.",
     "orgao": "MUNICIPIO DE FLORES DE GOIAS",
@@ -240,6 +216,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "328",
+    "objeto": "Registro de preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de Equipamentos de Proteção Individual –  EPI para atender as necessidades do Serviço de Atendimento Móvel de Urgência vinculado à Secretaria Municipal de Saúde de São Luís/SEMUS.",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-07-17",
+    "dataFim": "2027-07-17",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "26068819",
+    "objeto": "Aquisição de Materiais Hospitalares (Insumos para Suporte Ventilatório, Acessórios para equipamentos e Materiais para Radioterapia)",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-17",
+    "dataFim": "2027-07-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "329",
+    "objeto": "Registro de preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de equipamentos hospitalares para atender as necessidades das Unidades de Saúde vinculadas à Secretaria Municipal de Saúde – SEMUS",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-07-17",
+    "dataFim": "2027-07-17",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000018",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "26068488",
     "objeto": "Aquisição de Materiais Hospitalares (Insumos para Suporte Ventilatório, Acessórios para equipamentos e Materiais para Radioterapia)",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -248,6 +260,42 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00784",
+    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-07-16",
+    "dataFim": "2027-07-15",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "Contratação de empresa especializada para fornecimento de Internet (Fibra Óptica) ao JARDIMPREV, por meio do sistema de registro de preços, para atendimento das necessidades da Autarquia Previdenciária Municipal.",
+    "orgao": "INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE JARDIM DO SERIDO",
+    "dataInicio": "2026-07-16",
+    "dataFim": "2027-07-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "10",
+    "objeto": "Contratação de pessoa jurídica para prestação de serviços de apoio logístico para locação de sonorização, iluminação, projeção, gerador, palco, arquibancada, grides, tendas e demais equipamentos e estruturas para realização de eventos promovidos pela Secretaria de Estado de Agricultura - SEAGRI na regional do Baixo Acre, Alto Acre e Juruá.",
+    "orgao": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
+    "dataInicio": "2026-07-16",
+    "dataFim": "2027-07-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -276,6 +324,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "74",
+    "objeto": "Contratação de empresa especializada para o fornecimento futuro e eventual de água mineral sem gás, adequada para consumo humano, com o intuito de atender às necessidades das diversas Secretarias Municipais do Município de Tenente Laurentino Cruz/RN",
+    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
+    "dataInicio": "2026-07-14",
+    "dataFim": "2027-07-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "26068763",
     "objeto": "Aquisição de Materiais Hospitalares (Insumos para Suporte Ventilatório, Acessórios para equipamentos e Materiais para Radioterapia)",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -296,18 +356,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "16953",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR\n(ULTRASSOM PORTÁTIL).",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-07-14",
-    "dataFim": "2027-07-13",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -504,6 +552,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "122",
+    "objeto": "AQUISIÇÃO DE MEDICAMENTOS ÉTICOS, GENÉRICOS E SIMILARES, DE A A Z, ATRAVÉS DE MAIOR DESCONTO PERCENTUAL SOBRE A TABELA OFICIAL DA CÂMARA DE REGULAÇÃO DO MERCADO DE MEDICAMENTOS DA ABC FARMA, MEDIANTE SOLICITAÇÃO PERIÓDICA, DEVENDO A ENTREGA OCORRER DIARIAMENTE NOS QUANTITATIVOS SOLICITADOS PELA SECRETARIA MUNICIPAL DE PARELHAS/RN",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "20028PE0072025_1",
     "objeto": "Aquisição de bens comuns",
     "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
@@ -572,6 +632,42 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "68",
+    "objeto": "Aquisição de matérias para doação incluindo cadeiras de rodas, nebulizadores, colchões e fraldas destinadas a pessoas em situação de vulnerabilidade subordinados á Secretaria Municipal\r\nde saúde de Macaíba, nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
+    "orgao": "MUNICIPIO DE MACAIBA",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "70",
+    "objeto": "Aquisição de matérias para doação incluindo cadeiras de rodas, nebulizadores, colchões e fraldas destinadas a pessoas em situação de vulnerabilidade subordinados á Secretaria Municipal\r\nde saúde de Macaíba, nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
+    "orgao": "MUNICIPIO DE MACAIBA",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "123",
+    "objeto": "AQUISIÇÃO DE MEDICAMENTOS ÉTICOS, GENÉRICOS E SIMILARES, DE A A Z, ATRAVÉS DE MAIOR DESCONTO PERCENTUAL SOBRE A TABELA OFICIAL DA CÂMARA DE REGULAÇÃO DO MERCADO DE MEDICAMENTOS DA ABC FARMA, MEDIANTE SOLICITAÇÃO PERIÓDICA, DEVENDO A ENTREGA OCORRER DIARIAMENTE NOS QUANTITATIVOS SOLICITADOS PELA SECRETARIA MUNICIPAL DE PARELHAS/RN",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -648,18 +744,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "54",
-    "objeto": "Aquisição de materiais esportivos, uniformes, medalhas e troféus para atender as necessidades da secretaria municipal de esporte e lazer de Macaiíba/RN.",
-    "orgao": "MUNICIPIO DE MACAIBA",
-    "dataInicio": "2026-07-08",
-    "dataFim": "2027-07-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "04/2025",
     "objeto": "Registro de preço para eventual e futura contratação de empresa fornecedora de gás de cozinha GLP destinados as Secretarias da Prefeitura Municipal de Lajeado Novo - MA.",
     "orgao": "MUNICIPIO DE LAJEADO NOVO",
@@ -720,18 +804,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "20",
-    "objeto": "Registro de preços para locação de caminhões e máquinas pesadas",
-    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
-    "dataInicio": "2026-07-03",
-    "dataFim": "2027-07-03",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "29",
     "objeto": "Contratação do uso e direito de licença do Software GED - WEB (Gerenciador Eletrônico de Documentos), incluindo o tratamento, triagem, armazenamento, digitalização, indexação e organização de documentos",
     "orgao": "MUNICIPIO DE JANDAIRA",
@@ -752,6 +824,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08122657000133/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "15",
+    "objeto": "Registro de Preços visando a aquisição de medicamentos para atender as necessidades da farmácia municipal.",
+    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -780,6 +864,54 @@
     "itensTexto": ""
   },
   {
+    "numero": "16",
+    "objeto": "Registro de Preços visando a aquisição de medicamentos para atender as necessidades da farmácia municipal.",
+    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "17",
+    "objeto": "Registro de Preços visando a aquisição de medicamentos para atender as necessidades da farmácia municipal.",
+    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "18",
+    "objeto": "Registro de Preços visando a aquisição de medicamentos para atender as necessidades da farmácia municipal.",
+    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19",
+    "objeto": "Registro de Preços visando a aquisição de medicamentos para atender as necessidades da farmácia municipal.",
+    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
+    "dataInicio": "2026-07-01",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0004.00.2025.GOV.PMPE.PE",
     "objeto": "Formação de Registro de Preços para o eventual fornecimento de cintos de guarnição e coturnos, visando atender as necessidades do CENTRO DE SUPRIMENTO E MANUTENÇÃO DE INTENDÊNCIA - (CSM/INT) - PMPE conforme as condições, especificações, quantidades e exigências contidas no Termo de Referência(Anexo I do Edital).",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
@@ -800,18 +932,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/04312641000132/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "2",
-    "objeto": "Contratação de empresa para prestação dos serviços de manutenção preventiva e corretiva dos equipamentos de informática do JARDIMPREV, por meio do sistema de registro de preços, para atendimento das necessidades da Autarquia Previdenciária Municipal.",
-    "orgao": "INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE JARDIM DO SERIDO",
-    "dataInicio": "2026-06-26",
-    "dataFim": "2027-06-26",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/35001011000170/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1044,18 +1164,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "221",
-    "objeto": "Registro de Preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de Curativos que são imprescindíveis eis em nível de atendimento da Atenção Primária em Saúde.",
-    "orgao": "MUNICIPIO DE SAO LUIS",
-    "dataInicio": "2026-06-16",
-    "dataFim": "2027-06-16",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "PRIMEIRO TERMO DE PRORROGAÇÃO DA ATA 002PE0112025",
     "objeto": "Registro de Preços para futura e eventual aquisição de mobiliários em geral, para atendimento das creches e unidades escolares da rede municipal de ensino, do município de Paramirim, estado da Bahia",
     "orgao": "MUNICIPIO DE PARAMIRIM",
@@ -1160,18 +1268,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "25668006",
-    "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-06-11",
-    "dataFim": "2027-06-11",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000009",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1844,18 +1940,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/50387580000190/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "14",
-    "objeto": "Registro de preços para futura e eventual aquisição de concreto betuminoso usinado a quente - CBQUQ (massa asfáltica) e emulsão asfáltica catiônica RR-2C",
-    "orgao": "MUNICIPIO DE VARGEM GRANDE PAULISTA",
-    "dataInicio": "2026-05-26",
-    "dataFim": "2027-05-25",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/51455087000122/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2904,18 +2988,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "009",
-    "objeto": "Contratação de pessoa jurídica de empresa especializada para o fornecimento de baterias automotivas, para atender as necessidades dos veículos oficiais pertencente à frota da Secretaria de Estado de Educação e Cultura (SEE/AC).",
-    "orgao": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
-    "dataInicio": "2026-04-14",
-    "dataFim": "2027-04-14",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "01091",
     "objeto": "REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MATERIAL DE LIMPEZA DE INTERESSE DO MUNICIPIO DE AQUIRAZ/Ce.",
     "orgao": "MUNICIPIO DE AQUIRAZ",
@@ -3912,18 +3984,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "4",
-    "objeto": "Contratação de uma empresa especializada para fornecer materiais de consumo e equipamentos permanentes de tecnologia da informação, destinados à reposição e ao atendimento das demandas das escolas da Rede Pública Municipal de Ensino e da Secretaria Municipal de Educação de Macaíba/RN.",
-    "orgao": "MUNICIPIO DE MACAIBA",
-    "dataInicio": "2026-02-12",
-    "dataFim": "2027-02-11",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "90168",
     "objeto": "Contratação de serviços técnicos especializados de baixa complexidade.",
     "orgao": "COMANDO DO EXERCITO",
@@ -4508,6 +4568,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "319",
+    "objeto": "REGISTRO DE PREÇOS para aquisições de gêneros alimentícios perecíveis para atender as diversas Secretarias e unidades do Município de Votuporanga/SP",
+    "orgao": "MUNICIPIO DE VOTUPORANGA",
+    "dataInicio": "2025-07-16",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46599809000182/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
