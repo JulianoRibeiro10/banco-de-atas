@@ -192,6 +192,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "13",
+    "objeto": "SOLICITAÇAO PARA CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE DISPOSITIVOS DE IMPRESSÃO E CÓPIA (EQUIPAMENTOS NOVOS DE PRIMEIRO USO), MONOCROMÁTICAS E COLORIDAS, COM FORNECIMENTO DE TODOS OS SUPRIMENTOS NECESSÁRIOS (EXCETO PAPEL), MANUTENÇÃO PREVENTIVA E CORRETIVA, INSTALAÇÃO, SUPORTE TÉCNICO E CONTABILIZAÇÃO DE IMPRESSÕES, PARA ATENDER AS NECESSIDADES DAS SECRETARIAS MUNICIPAIS.",
+    "orgao": "MUNICIPIO DE RUBIATABA",
+    "dataInicio": "2026-08-13",
+    "dataFim": "2027-08-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02382836000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "13/2025-EDUWISE SOLUCOES LTDA",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MOBILIARIO ESCOLAR VISANDO ATENDER NECESSIDADE DE REPOSIÇÃO DOS MOBILIÁRIOS DAS NOVAS ESCOLAS COMO TAMBÉM A REPOSIÇÃO DOS MOBILIÁRIOS DAS UNIDADES ESCOLARES JÁ EXISTENTES DA REDE ESTADUAL DE ENSINO DURANTE O PERÍODO DE VIGÊNCIA DA ATA, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA DE ESTADO DA EDUCAÇÃO DE SERGIPE.",
+    "orgao": "ESTADO DE SERGIPE",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13128798001094/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "13/2025-PRORROGAÇÃO-INDUSTRIA E COMERCIO MOVEIS K",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MOBILIARIO ESCOLAR VISANDO ATENDER NECESSIDADE DE REPOSIÇÃO DOS MOBILIÁRIOS DAS NOVAS ESCOLAS COMO TAMBÉM A REPOSIÇÃO DOS MOBILIÁRIOS DAS UNIDADES ESCOLARES JÁ EXISTENTES DA REDE ESTADUAL DE ENSINO DURANTE O PERÍODO DE VIGÊNCIA DA ATA, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA DE ESTADO DA EDUCAÇÃO DE SERGIPE.",
+    "orgao": "ESTADO DE SERGIPE",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13128798001094/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "136",
     "objeto": "Abertura de processo licitatório com Registro de Preço para futura e eventual aquisição de Gêneros Alimentícios Refrigerados.",
     "orgao": "MUNICIPIO DE CURRAIS NOVOS",
@@ -200,6 +236,42 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08109126000100/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "367",
+    "objeto": "Registro de preços para aquisição de equipamentos de ventilação pulmonar mecânica e aspirador portátil, para atender as unidades vinculadas à Rede de Saúde Municipal de São Luís.",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-08-11",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0012.00.2025.GOV.FUNDARPE.PE",
+    "objeto": "Formação de Registro de Preços para eventual contratação de prestação de serviços Locação, Montagem, Manutenção e Desmontagem de Elementos de Infraestrutura do tipo Barracas, visando atender as demandas dos Festivais, Ciclo e Ações Culturais promovidos e/ou apoiados pelo Estado de Pernambuco.",
+    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
+    "dataInicio": "2026-08-10",
+    "dataFim": "2027-08-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0006.02.2025.OPD.TCE-PE.PE",
+    "objeto": "PC.37.2024.Pregão.03.2025 - Registro de Preços para aquisição eventual e futura de eletrodomésticos diversos, tais como bebedouros elétricos de coluna, frigobares, fogões, refrigeradores de 400 litros, fornos micro-ondas, sanduicheiras, além de fragmentadoras e balanças comerciais para o atendimento das necessidades do Tribunal de Contas do Estado de Pernambuco e da Escola de Contas Públicas Professor Barreto Guimarães. (SC. 09)",
+    "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE PERNAMBUCO",
+    "dataInicio": "2026-08-10",
+    "dataFim": "2027-08-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11435633000149/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -248,6 +320,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "10",
+    "objeto": "Contratação de empresa para o registro de preço especializada na locação de software para desmaterialização de documentos físicos; sistema integrado para processo legislativo eletrônico e digital em plataforma web, serviços de manutenção corretiva, evolutiva e adaptativa para atender as necessidades de controle das funções da Casa Legislativa, votação eletrônica; implantação do sistema; suporte técnico especializado; treinamento. Treinamento inicial e cadastro e inserção de todos os dados no sis",
+    "orgao": "CAMARA MUNICIPAL DE RIBEIRA DO POMBAL",
+    "dataInicio": "2026-08-07",
+    "dataFim": "2027-08-06",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/16299372000109/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -584,18 +668,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0010.00.2025.GOV.FUNDARPE.PE",
-    "objeto": "Formação de Registro de Preços para eventual contratação de prestação de serviços de LOCAÇÃO, MONTAGEM, MANUTENÇÃO E DESMONTAGEM DE EQUIPAMENTOS DE SONORIZAÇÃO E ILUMINAÇÃO, visando atender as demandas dos Festivais, Ciclos, Eventos e Ações Culturais promovidos e/ou apoiados pelo Estado de Pernambuco",
-    "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
-    "dataInicio": "2026-07-30",
-    "dataFim": "2027-07-29",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/08032567000151/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1056,18 +1128,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "328",
-    "objeto": "Registro de preços a serem consignados em ata para eventual e futura contratação de empresa para o fornecimento de Equipamentos de Proteção Individual –  EPI para atender as necessidades do Serviço de Atendimento Móvel de Urgência vinculado à Secretaria Municipal de Saúde de São Luís/SEMUS.",
-    "orgao": "MUNICIPIO DE SAO LUIS",
-    "dataInicio": "2026-07-17",
-    "dataFim": "2027-07-17",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "26068819",
     "objeto": "Aquisição de Materiais Hospitalares (Insumos para Suporte Ventilatório, Acessórios para equipamentos e Materiais para Radioterapia)",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -1128,6 +1188,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "003/SEAF",
+    "objeto": "Registro de preços para futura e eventual aquisição de 1.000 (mil) ordenhadeiras mecânicas Balde ao Pé para bovinos.\r\n\r\n\r\n\r\n\r\n",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-07-17",
+    "dataFim": "2027-07-16",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415001205/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "3",
     "objeto": "Contratação de empresa especializada para fornecimento de Internet (Fibra Óptica) ao JARDIMPREV, por meio do sistema de registro de preços, para atendimento das necessidades da Autarquia Previdenciária Municipal.",
     "orgao": "INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE JARDIM DO SERIDO",
@@ -1172,18 +1244,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08358723000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "009/2025-PRORROGAÇÃO-APG COMERCIAL LTDA",
-    "objeto": "AQUISIÇÃO DE REPELENTES POR SRP",
-    "orgao": "ESTADO DE SERGIPE",
-    "dataInicio": "2026-07-15",
-    "dataFim": "2027-07-15",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13128798001094/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1256,18 +1316,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/01740463000152/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "006/2025-PRORROGADA-HC COMERCIO LTDA",
-    "objeto": "[LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAL DE LIMPEZA E HIGIENE PESSOAL",
-    "orgao": "ESTADO DE SERGIPE",
-    "dataInicio": "2026-07-10",
-    "dataFim": "2027-07-09",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13128798001094/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2796,18 +2844,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "6",
-    "objeto": "SOLICITAÇÃO PARA FUTURA E EVENTUAL AQUISIÇÃO DE GENEROS ALIMENTÍCIOS ( PÃES, ROSCAS, QUITANDAS, BOLOS E OUTROS) PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE RUBIATABA  COM FORNECIMENTO PARCELADO POR PERÍODO DE 12 MESES. FUNDO MUNICIPAL DE SAÚDE, FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL, FUNDO MUNICIPAL DE MEIO AMBIENTE, FUNDO MUNICIPAL DE EDUCAÇÃO, SECRETARIA MUNICIPAL DE TRANSPORTE, SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E SEGURANÇA PUBLICA E SECRETARIA MUNICIPAL DE JUVENTUDE, DESPORTO E LAZER E SE",
-    "orgao": "MUNICIPIO DE RUBIATABA",
-    "dataInicio": "2026-05-26",
-    "dataFim": "2027-05-26",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/02382836000123/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "196",
     "objeto": "Aquisição de brinquedos educativos, recreativos e pedagógicos, por meio do sistema de registro de preços",
     "orgao": "MUNICIPIO DE MURIAE",
@@ -3768,6 +3804,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "012/SEAGRO",
+    "objeto": "Pregão Eletrônico para Registro de Preços para futura e eventual contratação de empresa(s) especializada(s) na realização SERVIÇOS DE SEGURANÇA PATRIMONIAL.",
+    "orgao": "SECRETARIA DA AGRICULTURA, PECUARIA E AQUICULTURA",
+    "dataInicio": "2026-04-14",
+    "dataFim": "2027-04-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/25089137000195/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "01091",
     "objeto": "REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MATERIAL DE LIMPEZA DE INTERESSE DO MUNICIPIO DE AQUIRAZ/Ce.",
     "orgao": "MUNICIPIO DE AQUIRAZ",
@@ -4080,6 +4128,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "14",
+    "objeto": "Serviços de terceirização de mão de obra, com fornecimento de ferramentas/equipamentos e uniformes e execução indireta, mediante o regime de empreitada por preço global, os quais deverão ser prestados nas dependências dos Órgãos que compõem a Prefeitura de Parnamirim",
+    "orgao": "MUNICIPIO DE PARNAMIRIM",
+    "dataInicio": "2026-03-28",
+    "dataFim": "2027-03-27",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08170862000174/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "17",
     "objeto": "REFERENTE AO REGISTRO DE PRECOS PARA SERVICOS DE ARBITRAGEM PARA USO EM COMPETICOES PROMOVIDAS OU COM PARTICIPACAO DE EQUIPE DO MUNICIPIO.",
     "orgao": "MUNICIPIO DE AJURICABA",
@@ -4088,6 +4148,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/87613253000119/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "008/SEGOV",
+    "objeto": "Registro de Preços regido pelo julgamento de menor preço por Taxa de Transação (Transaction Fee) visando futuras e eventuais contratações de serviços de agenciamento de viagens, passagens aéreas, seguro, transporte rodoviário, fluvial, afretamento aeronaves, hospedagem e correlatos.",
+    "orgao": "SECRETARIA EXECUTIVA DA GOVERNADORIA",
+    "dataInicio": "2026-03-27",
+    "dataFim": "2027-03-26",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/02193721000190/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4800,6 +4872,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "2",
+    "objeto": "Serviços de terceirização de mão de obra, com fornecimento de ferramentas/equipamentos e uniformes e execução indireta, mediante o regime de empreitada por preço global, os quais deverão ser prestados nas dependências dos Órgãos que compõem a Prefeitura de Parnamirim",
+    "orgao": "MUNICIPIO DE PARNAMIRIM",
+    "dataInicio": "2026-02-07",
+    "dataFim": "2027-02-06",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08170862000174/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "19180PE0862025_3",
     "objeto": "Aquisição de bens comuns",
     "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
@@ -4928,18 +5012,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08162687000173/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0002.01.2025.OPD.TCE-PE.PE",
-    "objeto": "PC.105.2024.Pregão.27.2024 - Registro formal de preços para eventual e futura contratação de serviços de emissão e validação dos certificados digitais do tipo CERT-JUS, da AC-JUS, A3, na modalidade token.(SC105)",
-    "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE PERNAMBUCO",
-    "dataInicio": "2026-01-28",
-    "dataFim": "2027-01-27",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/11435633000149/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -5300,6 +5372,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01292025",
+    "objeto": "Futura e eventual aquisição de insumos hospitalares para atender demandas da Secretaria de saúde.",
+    "orgao": "MUNICIPIO DE LAGOA DOURADA",
+    "dataInicio": "2025-08-12",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/18557595000146/2025/000010",
     "prorrogada": false,
     "itensTexto": ""
   },
