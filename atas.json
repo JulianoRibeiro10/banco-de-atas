@@ -180,6 +180,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "26209459",
+    "objeto": "Aquisição de Materiais para exames de endoscopia, colonoscopia e urologia para o Hospital São José de Joinville",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-30",
+    "dataFim": "2027-07-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "26209544",
+    "objeto": "Aquisição de Materiais para exames de endoscopia, colonoscopia e urologia para o Hospital São José de Joinville",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-30",
+    "dataFim": "2027-07-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "09009PE0392025_1",
     "objeto": "Serviços comuns e serviços comuns de engenharia",
     "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
@@ -200,6 +224,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/11279755000193/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1142025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-07-29",
+    "dataFim": "2027-07-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -236,6 +272,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000015",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "17829",
+    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-07-28",
+    "dataFim": "2027-07-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -300,18 +348,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "17612",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR - CABOS E LÂMINAS DE LARINGOSCÓPIO E OUTROS",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-07-23",
-    "dataFim": "2027-07-22",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0004.01.2025.GOV.PMPE.PE",
     "objeto": "Formação de Registro de Preços para o eventual fornecimento de cintos de guarnição e coturnos, visando atender as necessidades do CENTRO DE SUPRIMENTO E MANUTENÇÃO DE INTENDÊNCIA - (CSM/INT) - PMPE conforme as condições, especificações, quantidades e exigências contidas no Termo de Referência(Anexo I do Edital).",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
@@ -324,6 +360,78 @@
     "itensTexto": ""
   },
   {
+    "numero": "121",
+    "objeto": "Registro de preços para futura e eventual aquisição de materiais elétricos para manutenção do sistema de iluminação pública do município de jequié, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-07-23",
+    "dataFim": "2027-07-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "125",
+    "objeto": "Registro de preços para futura e eventual aquisição de materiais elétricos para manutenção do sistema de iluminação pública do município de jequié, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-07-23",
+    "dataFim": "2027-07-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "126",
+    "objeto": "Registro de preços para futura e eventual aquisição de materiais elétricos para manutenção do sistema de iluminação pública do município de jequié, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-07-23",
+    "dataFim": "2027-07-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "133",
+    "objeto": "Registro de preços para futura e eventual aquisição de materiais elétricos para manutenção do sistema de iluminação pública do município de jequié, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-07-23",
+    "dataFim": "2027-07-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000012",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "137",
+    "objeto": "Registro de preços para futura e eventual aquisição de materiais elétricos para manutenção do sistema de iluminação pública do município de jequié, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-07-23",
+    "dataFim": "2027-07-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000016",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "139",
+    "objeto": "Registro de preços para futura e eventual aquisição de materiais elétricos para manutenção do sistema de iluminação pública do município de jequié, pelo período de 12 (doze) meses.",
+    "orgao": "MUNICIPIO DE JEQUIE",
+    "dataInicio": "2026-07-23",
+    "dataFim": "2027-07-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000018",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "8",
     "objeto": "ARP para fornecimento de Totem em aço escovado com tela touch, miniPC, impressora térmica e cabos para interconexão interna e conexão a rede elétrica do prédio, com garantia mínima de 12 (doze) meses on-site, conforme especificações detalhadas neste Termo de Referência e anexos.",
     "orgao": "DEFENSORIA PUBLICA DO ESTADO DO RIO GRANDE DO NORTE",
@@ -332,18 +440,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07628844000120/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "25641599",
-    "objeto": "Aquisição de materiais para a realização de coleta laboratorial (Tubos) para atender a demanda da Secretaria de Saúde de Joinville e do Hospital Municipal São José",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-07-22",
-    "dataFim": "2027-07-22",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1584,6 +1680,66 @@
     "itensTexto": ""
   },
   {
+    "numero": "42",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE COPA, COZINHA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR.",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-06-17",
+    "dataFim": "2027-06-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "43",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE COPA, COZINHA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR.",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-06-17",
+    "dataFim": "2027-06-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "47",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE COPA, COZINHA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR.",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-06-17",
+    "dataFim": "2027-06-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "41",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE COPA, COZINHA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR.",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-06-17",
+    "dataFim": "2027-06-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "46",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE COPA, COZINHA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR.",
+    "orgao": "MUNICIPIO DE LOBATO",
+    "dataInicio": "2026-06-17",
+    "dataFim": "2027-06-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "PRIMEIRO TERMO DE PRORROGAÇÃO DA ATA 002PE0112025",
     "objeto": "Registro de Preços para futura e eventual aquisição de mobiliários em geral, para atendimento das creches e unidades escolares da rede municipal de ensino, do município de Paramirim, estado da Bahia",
     "orgao": "MUNICIPIO DE PARAMIRIM",
@@ -1628,6 +1784,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/04218211000156/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "044/2025-1",
+    "objeto": "“REALIZAÇÃO DE CIRURGIAS DE CATARATA, RECONSTITUIÇÃO DE FORNIX CONJUNTIVAL, PTERÍGIO E PROCEDIMENTO DE CAPSULOTOMIA YAG LASER, INCLUINDO CONSULTA, CIRURGIA E PÓS-OPERATÓRIO COM GERENCIAMENTO, DESLOCAMENTO, OPERAÇÃO, MANUTENÇÃO E MÃO DE OBRA ESPECIALIZADA PARA ATENDER AS NECESSIDADES DOS PACIENTES ASSISTIDOS PELA SECRETARIA MUNICIPAL DE SAÚDE DE PICOS – PI”",
+    "orgao": "MUNICIPIO DE PICOS",
+    "dataInicio": "2026-06-15",
+    "dataFim": "2027-06-15",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1748,18 +1916,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954605000160/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "25667996",
-    "objeto": "Aquisição de Materiais de Enfermagem - fios cirúrgicos.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-06-10",
-    "dataFim": "2027-06-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2000,6 +2156,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06191001000147/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "041/2025-8",
+    "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE MATERIAL PERMANENTE (MOBILIÁRIO EM GERAL), CONFORME TERMO DE REFERÊNCIA ANEXO, EM ATENDIMENTO AS NECESSIDADES DO MUNICÍPIO DE PICOS/PI E SUAS SECRETARIAIS",
+    "orgao": "MUNICIPIO DE PICOS",
+    "dataInicio": "2026-06-03",
+    "dataFim": "2027-06-03",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2496,30 +2664,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "25",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
-    "orgao": "MUNICIPIO DE LOBATO",
-    "dataInicio": "2026-05-20",
-    "dataFim": "2027-05-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "26",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
-    "orgao": "MUNICIPIO DE LOBATO",
-    "dataInicio": "2026-05-20",
-    "dataFim": "2027-05-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "27",
     "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
     "orgao": "MUNICIPIO DE LOBATO",
@@ -2528,18 +2672,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "30",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA E HIGIENE, DESTINADOS ÀS DIVERSAS SECRETARIAS DO MUNICÍPIO DE LOBATO/PR. ",
-    "orgao": "MUNICIPIO DE LOBATO",
-    "dataInicio": "2026-05-20",
-    "dataFim": "2027-05-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/76970367000108/2025/000007",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2756,18 +2888,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/18773785000109/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE0102025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-05-06",
-    "dataFim": "2027-05-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3144,18 +3264,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "027/2025-1",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE LAVAGEM DE VEÍCULOS, EM ATENDIMENTO ÀS NECESSIDADES DA PREFEITURA MUNICIPAL DE PICOS-PI E SUAS SECRETARIAS",
-    "orgao": "MUNICIPIO DE PICOS",
-    "dataInicio": "2026-04-27",
-    "dataFim": "2027-04-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "036/SAD/2025-14",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS XIII",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -3164,18 +3272,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000015",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "027/2025-2",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE LAVAGEM DE VEÍCULOS, EM ATENDIMENTO ÀS NECESSIDADES DA PREFEITURA MUNICIPAL DE PICOS-PI E SUAS SECRETARIAS",
-    "orgao": "MUNICIPIO DE PICOS",
-    "dataInicio": "2026-04-27",
-    "dataFim": "2027-04-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3452,18 +3548,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/03507415002864/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "79",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL DE EXPEDIENTE PARA ATENDER AS DEMANDAS DAS UNIDADES ADMINISTRATIVAS DA PREFEITURA MUNICIPAL DE JEQUIÉ. ",
-    "orgao": "MUNICIPIO DE JEQUIE",
-    "dataInicio": "2026-04-10",
-    "dataFim": "2027-04-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13894878000160/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4172,6 +4256,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/82892308000153/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "343",
+    "objeto": "Registro de Preço para futuras e eventuais aquisições de Medicamentos de Alto Custo, conforme determinação contida das decisões judiciais nos autos de n.º 5135058-44.2020.8.09.0071 e mandado judicial 4020093, solicitações encaminhadas pelo Ministério Público, bem como doações da Secretaria de Assistência Social a pacientes em situação de vulnerabilidade para atender as necessidades da Secretaria Municipal Saúde.",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE HIDROLANDIA",
+    "dataInicio": "2026-03-01",
+    "dataFim": "2027-02-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11320964000133/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
