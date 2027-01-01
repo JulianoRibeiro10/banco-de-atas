@@ -192,6 +192,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "136",
+    "objeto": "Abertura de processo licitatório com Registro de Preço para futura e eventual aquisição de Gêneros Alimentícios Refrigerados.",
+    "orgao": "MUNICIPIO DE CURRAIS NOVOS",
+    "dataInicio": "2026-08-11",
+    "dataFim": "2027-08-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08109126000100/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "43",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA LOCAÇÃO DE APARELHOS, EQUIPAMENTOS E MATERIAIS PARA TREINAMENTO NA ACADEMIA DE MUSCULAÇÃO AO AR LIVRE, INCLUSO A INSTALAÇÃO, MONTAGEM, MANUTENÇÃO PREVENTIVA, CORRETIVA, SUBSTITUIÇÃO E ASSISTÊNCIA TÉCNICA, COM O FORNECIMENTO DE SISTEMA DE GESTÃO DAS UNIDADES",
     "orgao": "MUNICIPIO DE RIO VERDE",
@@ -204,6 +216,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "024",
+    "objeto": "REGISTRO DE PREÇOS, PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE CESTAS BÁSICAS (BENEFÍCIO ALIMENTAÇÃO) PARA A POPULAÇÃO EM SITUAÇÃO DE RISCO E VULNERABILIDADE SOCIAL REFERENCIADAS PREVIAMENTE NO CRAS, POR PERÍODO TEMPORÁRIO, PARA ATENDER AS NECESSIDADES DA SECRETARIA DE ASSISTÊNCIA SOCIAL DO MUNICÍPIO DE ESPLANADA - BAHIA",
+    "orgao": "MUNICIPIO DE ESPLANADA",
+    "dataInicio": "2026-08-08",
+    "dataFim": "2027-08-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13885231000171/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "365",
     "objeto": "Registro de preços para aquisição de equipamentos de ventilação pulmonar mecânica e aspirador portátil, para atender as unidades vinculadas à Rede de Saúde Municipal de São Luís.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -212,6 +236,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "18742",
+    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-08-07",
+    "dataFim": "2027-08-05",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -240,18 +276,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "18527",
-    "objeto": "REGISTRO DE PREÇO - INSUMOS DE LABORATORIO",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-08-06",
-    "dataFim": "2027-08-05",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "016-009",
     "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE MATERIAIS DE CONSTRUÇÃO EM GERAL, PRODUTOS AGRÍCOLAS E INSUMOS RURAIS, PARA ATENDER ÀS NECESSIDADES DAS SECRETARIAS MUNICIPAIS DA PREFEITURA DE CAPIM GROSSO – BAHIA.",
     "orgao": "MUNICIPIO DE CAPIM GROSSO",
@@ -260,6 +284,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13230982000150/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "222",
+    "objeto": "Fornecimento de tinta guache e pintura a dedo - materiais de uso pedagógico para o Setor de Apoio ao Professor.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-08-06",
+    "dataFim": "2027-08-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -432,18 +468,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "023",
-    "objeto": "REGISTRO DE PREÇOS, PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS RELATIVOS AO PREPARO E FORNECIMENTO PARCELADO DE SALGADOS E BUFFET PARA ATENDER AS NECESSIDADES DE ATIVIDADES E EVENTOS OFICIAIS/TRADICIONAIS DAS DIVERSAS SECRETARIAS DA PREFEITURA MUNICIPAL DE ESPLANADA - BAHIA",
-    "orgao": "MUNICIPIO DE ESPLANADA",
-    "dataInicio": "2026-08-01",
-    "dataFim": "2027-08-01",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13885231000171/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "104",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MAQUINÁRIO, COMPONENTES ELÉTRICOS E SIMILARES PARA ATENDER AS NECESSIDADES DO ABATEDOURO PÚBLICO JOÃO AZEVEDO (JOCA MARCHANTE),",
     "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
@@ -548,18 +572,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "5",
-    "objeto": "Solicitação de Despesa para Aquisição de Materiais de Expediente e de Apoio Administrativo",
-    "orgao": "CAMPO REDONDO CAMARA MUNICIPAL",
-    "dataInicio": "2026-07-30",
-    "dataFim": "2027-07-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/09079302000171/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1740,18 +1752,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "171",
-    "objeto": "Registro de preços para fornecimento de pincel atômico, pincel atômico para contorno, marcador para quadro branco recarregável, cartucho de reposição, ponta para substituição do marcador",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-06-27",
-    "dataFim": "2027-06-26",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "2",
     "objeto": "Registro de preço para contratação de empresa especializada na prestação de serviços de manutenção preventiva e corretiva, com fornecimento de peças, acessórios e componentes, para os veículos pertencentes à frota da câmara municipal de pau dos ferros/rn, conforme especificações constantes neste termo de referência.",
     "orgao": "PAU DOS FERROS CAMARA MUNICIPAL",
@@ -2576,6 +2576,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/01613745000199/1015/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "Aquisição de material de limpeza",
+    "orgao": "CAMPO REDONDO CAMARA MUNICIPAL",
+    "dataInicio": "2026-05-30",
+    "dataFim": "2027-05-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/09079302000171/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4692,18 +4704,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARPC.0009.00.2025.GOV.SAD.PE",
-    "objeto": "Formação de Ata de Registro de Preços Corporativa para a eventual prestação de serviços de copeiro, cozinheiro e auxiliar de cozinha, destinada a atender às demandas dos órgãos da Administração Direta, dos fundos especiais, das autarquias e fundações públicas.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-02-13",
-    "dataFim": "2027-02-12",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "86",
     "objeto": "Registro de preços para a Aquisição de peças para uso em manutenção corretiva e preventiva e serviços em veículos da linha Pesada das Secretarias Municipais de Desenvolvimento Rural, Obras e Administração da Prefeitura Municipal de Resende, pelo período de 12 (doze) meses.",
     "orgao": "MUNICIPIO DE RESENDE",
@@ -4760,6 +4760,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01622882000190/2024/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARPC.0007.00.2025.GOV.SAD.PE",
+    "objeto": "Formação de Ata de Registro de Preços Corporativa para a eventual prestação de serviços de Controle, Operação e Fiscalização de Portarias, destinada a atender às demandas dos órgãos da Administração Direta, dos fundos especiais, das autarquias e fundações públicas",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-02-07",
+    "dataFim": "2027-02-06",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
