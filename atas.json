@@ -25,6 +25,18 @@
   },
   {
     "numero": "121",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE BOMBEIRO CIVIL",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-11-06",
+    "dataFim": "2027-07-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "121",
     "objeto": "[LICITANET] - REGISTRO DE PREÇOS DE INSUMOS DE CONSTRUÇÃO CIVIL PELA TABELA SINAPI.",
     "orgao": "MUNICIPIO DE CACOAL",
     "dataInicio": "2026-10-27",
@@ -240,6 +252,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "26068763",
+    "objeto": "Aquisição de Materiais Hospitalares (Insumos para Suporte Ventilatório, Acessórios para equipamentos e Materiais para Radioterapia)",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-14",
+    "dataFim": "2027-07-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "26068796",
+    "objeto": "Aquisição de Materiais Hospitalares (Insumos para Suporte Ventilatório, Acessórios para equipamentos e Materiais para Radioterapia)",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-14",
+    "dataFim": "2027-07-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "25953764",
     "objeto": "Aquisição de Materiais de Enfermagem (materiais cirúrgicos).",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -324,6 +360,114 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP.0019.01.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "16576",
+    "objeto": "REGISTRO DE PREÇO PARA FUTURAS E EVENTUAIS AQUISIÇÕES DE MATERIAL MÉDICO HOSPITALAR PARA ATENDIMENTO DA REDE DE SAÚDE - SESA ",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.04.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.03.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.05.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.12.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000012",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.08.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000011",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.10.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0019.11.2025.GOV.HAM.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de material de consumo hospitalar (aquisição de curativos 1), visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Barão de Lucena e Hospital Getúlio Vargas.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-10",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000013",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "298",
     "objeto": "Registro de Preços a serem consignados em ata para eventual e futura contratação de empresa especializada no fornecimento contínuo de combustíveis para utilização nas viaturas e veículos administrativos que compõem a frota da Secretaria Municipal de Segurança com Cidadania – SEMUSC.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -332,6 +476,42 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "017/2025",
+    "objeto": "OBJETO: LICITAÇÃO COMPARTILHADA – EDITAL DE REGISTRO DE PREÇO PARA FORNECIMENTO E ATENDIMENTO ÀS NECESSIDADES EVENTUAIS, MENSAIS E ANUAIS, COM APOIO DE MOBILIZAÇÃO E DESMOBILIZAÇÃO E REALIZAÇÃO DE MANIFESTAÇÕES ARTÍSTICAS, A FIM DE ATENDER OS MUNICÍPIOS QUE COMPÕEM O CONSÓRCIO INTERMUNICIPAL MULTIFINALITÁRIO DA MICRORREGIÃO DO ALTO DO SAPUCAÍ – CIMASP. ",
+    "orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DA MICRORREGIAO DO ALTO SAPUCAI - CIMASP",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/21512443000131/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0025.03.2025.GOV.HR.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de Material Médico Hospitalar – MMH (equipamentos de Proteção Individual), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I)",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0025.02.2025.GOV.HR.PE",
+    "objeto": "Registro de Preços para o fornecimento eventual de Material Médico Hospitalar – MMH (equipamentos de Proteção Individual), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I)",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-09",
+    "dataFim": "2027-07-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -356,18 +536,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000006",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "117",
-    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ARBIRTAGEM",
-    "orgao": "MUNICIPIO DE PARELHAS",
-    "dataInicio": "2026-07-08",
-    "dataFim": "2027-07-08",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -444,6 +612,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "54",
+    "objeto": "Aquisição de materiais esportivos, uniformes, medalhas e troféus para atender as necessidades da secretaria municipal de esporte e lazer de Macaiíba/RN.",
+    "orgao": "MUNICIPIO DE MACAIBA",
+    "dataInicio": "2026-07-08",
+    "dataFim": "2027-07-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "04/2025",
     "objeto": "Registro de preço para eventual e futura contratação de empresa fornecedora de gás de cozinha GLP destinados as Secretarias da Prefeitura Municipal de Lajeado Novo - MA.",
     "orgao": "MUNICIPIO DE LAJEADO NOVO",
@@ -452,30 +632,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/01598548000148/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "25892517",
-    "objeto": "Aquisição de contraste radiológico, à base de ésteres etílicos dos ácidos graxos do óleo de papoula iodado.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-07-07",
-    "dataFim": "2027-07-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "25968638",
-    "objeto": "Aquisição de Materiais de Enfermagem (Sondas e Coletores)",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-07-07",
-    "dataFim": "2027-07-07",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -524,30 +680,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000010",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARPC.0019.01.2025.GOV.SAD.PE",
-    "objeto": "Formação de Registro de Preços Corporativo para contratação da prestação de serviços de Vigilância Armada, a serem executados com regime de dedicação exclusiva de mão de obra, visando atender as necessidades dos órgãos da Administração Direta, Autarquias e Fundações Públicas integrantes do Poder Executivo do Estado de Pernambuco.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-07-04",
-    "dataFim": "2027-07-03",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "16214",
-    "objeto": "REGISTRO DE PREÇO - EQUIPAMENTO MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-07-04",
-    "dataFim": "2027-07-03",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -612,14 +744,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "014/2025",
-    "objeto": "LICITAÇÃO COMPARTILHADA - EDITAL DE REGISTRO DE PREÇOS PARA EVENTUAL, FUTURA E PARCELADA DE UTENSÍLIOS E EQUIPAMENTOS PARA MERENDA E LIMPEZA, INSUMOS DE HIGIENE PESSOAL E ASSEIO, MATERIAIS PARA USO DOS DOCENTES E DISCENTES E PRODUTOS EM GERAL, VISANDO ATENDER AS NECESSIDADES DA CONSERVAÇÃO DOS PRÉDIOS, REPARTIÇÕES E SECRETARIAS DOS MUNICÍPIOS CONSORCIADOS, CONFORME CONDIÇÕES E ESPECIFICAÇÕES DETALHADAS NO EDITAL E SEUS ANEXOS.",
-    "orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DA MICRORREGIAO DO ALTO SAPUCAI - CIMASP",
-    "dataInicio": "2026-07-01",
-    "dataFim": "2027-07-01",
+    "numero": "ARP.0004.00.2025.GOV.PMPE.PE",
+    "objeto": "Formação de Registro de Preços para o eventual fornecimento de cintos de guarnição e coturnos, visando atender as necessidades do CENTRO DE SUPRIMENTO E MANUTENÇÃO DE INTENDÊNCIA - (CSM/INT) - PMPE conforme as condições, especificações, quantidades e exigências contidas no Termo de Referência(Anexo I do Edital).",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-06-29",
+    "dataFim": "2027-06-28",
     "indeterminada": false,
     "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/21512443000131/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -972,18 +1104,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0004.00.2025.GOV.SEE.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual dos gêneros alimentícios: Sardinha enlatada ao Molho de Tomate e Sardinha Enlatada ao Óleo, conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Programa Nacional de Alimentação Escolar das Escolas da Rede Estadual de Ensino de Pernambuco, da Secretaria de Educação e Esportes do Estado de Pernambuco.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-06-12",
-    "dataFim": "2027-06-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "142",
     "objeto": "Registro de Preços para Fornecimento Parcelado de Materiais Escolares e de Expediente",
     "orgao": "MUNICIPIO DE PIRACICABA",
@@ -1028,18 +1148,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08362287000101/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "37",
-    "objeto": "contratação de empresa para aquisição de gêneros alimentícios (carnes, embutidos, pães e guloseimas) para atender as necessidades das Secretarias de Saúde, Educação e Assistência Social da Prefeitura Municipal de Santo Antônio/RN",
-    "orgao": "MUNICIPIO DE SANTO ANTONIO",
-    "dataInicio": "2026-06-11",
-    "dataFim": "2027-06-10",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1632,30 +1740,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0012.03.2025.GOV.HEMOPE.PE",
-    "objeto": "Registro de Preços para o  fornecimento  eventual  de insumos para Saúde GRUPO 2 , visando atender as necessidades do Hospital HEMOPE – Fundação de Hematologia e Hemoterapia de Pernambuco",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-05-27",
-    "dataFim": "2027-05-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0012.05.2025.GOV.HEMOPE.PE",
-    "objeto": "Registro de Preços para o  fornecimento  eventual  de insumos para Saúde GRUPO 2 , visando atender as necessidades do Hospital HEMOPE – Fundação de Hematologia e Hemoterapia de Pernambuco",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-05-27",
-    "dataFim": "2027-05-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000006",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "017",
     "objeto": "[LICITANET] - SISTEMA DE REGISTRO DE PREÇO VIASANDO A FULTURA E EVENTUAL AQUISIÇÃO DE COMBUSTÍVEL, para atender as necessidades da Prefeitura Municipal de Alto Paraíso - RO.",
     "orgao": "MUNICIPIO DE ALTO PARAISO",
@@ -2076,18 +2160,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0017.06.2025.GOV.HAM.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de OPME(s)do tipo insumos para cardiologia, visando atender as necessidades do Hospital Agamenon Magalhães",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-05-14",
-    "dataFim": "2027-05-13",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "095",
     "objeto": "[Portal de Compras Públicas] - Registro de Preços para a contratação do serviço de Inspeção de segurança veicular para veículos destinados exclusivamente ao transporte escolar, em atendimento ao artigo 136 da CTB – Código de Trânsito Brasileiro e da Portaria 134/2019 do DETRAN-MG.",
     "orgao": "MUNICIPIO DE CURVELO",
@@ -2264,18 +2336,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0014.02.2025.GOV.HAM.PE",
-    "objeto": "Registro de Preços para o fornecimento de OPME(s) do tipo Órtese, Prótese, Materiais Especiais - OPME (IMPLANTE COCLEAR , PROCESSADOR DE FALA, SISTEMA FM, PRÓTESE DE OUVIDO), conforme especificações e quantitativos previstos no Termo de Referência (Anexo I), visando atender às demandas do Hospital Agamenon Magalhães.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-30",
-    "dataFim": "2027-04-29",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2636,6 +2696,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08162687000173/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "21",
+    "objeto": "Contratação de empresa especializada para o fornecimento futuro e gradual de insumos de informática",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-04-24",
+    "dataFim": "2027-04-23",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3024,18 +3096,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0012.07.2025.GOV.HAM.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de material de consumo (aquisição de materiais de almoxarifado) visando atender as necessidades do Hospital Agamenon Magalhães, Hospital Otávio de Freitas, Hospital Regional do Agreste e da Secretaria de Saúde",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-04-07",
-    "dataFim": "2027-04-06",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000008",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "94",
     "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de equipamentos odontológicos para atender as necessidades da Secretaria Municipal de Saúde de São Luís – SEMUS/MA.",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -3188,18 +3248,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08109126000100/2025/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0005.12.2025.GOV.HEMOPE.PE",
-    "objeto": "Formação de Ata de Registro de Preços para o fornecimento eventual de Material Médico Hospitalar - MMH Grupo 3 (eletrodos, equipos para alimentação enteral, parenteral, transfusão de sangue, escovas para limpeza de material, fios, fitas, lâmina de bisturi, fraldas e outros)",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-26",
-    "dataFim": "2027-03-26",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000012",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3420,18 +3468,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0005.11.2025.GOV.HEMOPE.PE",
-    "objeto": "Formação de Ata de Registro de Preços para o fornecimento eventual de Material Médico Hospitalar - MMH Grupo 3 (eletrodos, equipos para alimentação enteral, parenteral, transfusão de sangue, escovas para limpeza de material, fios, fitas, lâmina de bisturi, fraldas e outros)",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-16",
-    "dataFim": "2027-03-16",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000011",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "2500012301PERP./2025",
     "objeto": "REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS AQUISIÇÕES DE MATERIAL DE CONSUMO (EXPEDIENTE, COPA E COZINHA), PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DA SAÚDE DE QUIXERAMOBIM/CE.",
     "orgao": "MUNICIPIO DE QUIXERAMOBIM",
@@ -3620,18 +3656,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0013.05.2025.GOV.HOF.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS DO TIPO INSUMOS PARA OXIGENOTERAPIA, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL OTÁVIO DE FREITAS.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-09",
-    "dataFim": "2027-03-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000009",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4472,6 +4496,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00057",
+    "objeto": "Aquisição de Material Elétrico para o IFRS",
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO RIO GRANDE DO SUL",
+    "dataInicio": "2025-07-08",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10637926000146/2025/000031",
     "prorrogada": false,
     "itensTexto": ""
   },
