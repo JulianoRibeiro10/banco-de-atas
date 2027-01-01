@@ -204,6 +204,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "67",
+    "objeto": "Contratação de Empresa Especializada para a Prestação de Serviço Transporte Escolar.",
+    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
+    "dataInicio": "2026-07-22",
+    "dataFim": "2027-07-01",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "291",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA E PARCELADA AQUISIÇÃO DE MATERIAL PERMANENTE – ELÉTRICO, ELETRÔNICO, ELETRODOMÉSTICO E MOBILIÁRIO, PARA ATENDER AS DEMANDAS DAS SECRETARIAS MUNICIPAIS DE FLORES DE GOIÁS-GO.",
     "orgao": "MUNICIPIO DE FLORES DE GOIAS",
@@ -228,6 +240,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "25952361",
+    "objeto": "Aquisição de Materiais de Enfermagem (materiais cirúrgicos).",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-08",
+    "dataFim": "2027-07-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "25953925",
+    "objeto": "Aquisição de Materiais de Enfermagem (materiais cirúrgicos).",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-08",
+    "dataFim": "2027-07-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "04/2025",
     "objeto": "Registro de preço para eventual e futura contratação de empresa fornecedora de gás de cozinha GLP destinados as Secretarias da Prefeitura Municipal de Lajeado Novo - MA.",
     "orgao": "MUNICIPIO DE LAJEADO NOVO",
@@ -240,14 +276,74 @@
     "itensTexto": ""
   },
   {
-    "numero": "15500",
+    "numero": "25892517",
+    "objeto": "Aquisição de contraste radiológico, à base de ésteres etílicos dos ácidos graxos do óleo de papoula iodado.",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-07",
+    "dataFim": "2027-07-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "25968638",
+    "objeto": "Aquisição de Materiais de Enfermagem (Sondas e Coletores)",
+    "orgao": "MUNICIPIO DE JOINVILLE",
+    "dataInicio": "2026-07-07",
+    "dataFim": "2027-07-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARPC.0019.01.2025.GOV.SAD.PE",
+    "objeto": "Formação de Registro de Preços Corporativo para contratação da prestação de serviços de Vigilância Armada, a serem executados com regime de dedicação exclusiva de mão de obra, visando atender as necessidades dos órgãos da Administração Direta, Autarquias e Fundações Públicas integrantes do Poder Executivo do Estado de Pernambuco.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-07-04",
+    "dataFim": "2027-07-03",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "14809",
     "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
     "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-07-03",
+    "dataFim": "2027-07-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "116",
+    "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS MÉDICOS VETERINÁRIO PARA CASTRAÇÃO DE ANIMAIS DE PEQUENO PORTE “CÃES” E “GATOS” A SEREM REALIZADOS EM DIVERSOS BAIRROS DO MUNICIPIO DE PARELHAS VISANDO ATENDER AO CENTRO E CONTROLE DE ZOONOSES.",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-07-03",
+    "dataFim": "2027-07-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "29",
+    "objeto": "Contratação do uso e direito de licença do Software GED - WEB (Gerenciador Eletrônico de Documentos), incluindo o tratamento, triagem, armazenamento, digitalização, indexação e organização de documentos",
+    "orgao": "MUNICIPIO DE JANDAIRA",
     "dataInicio": "2026-07-02",
     "dataFim": "2027-07-01",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -296,18 +392,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/21512443000131/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0047",
-    "objeto": "RP - Eventual Aquisição de Material Químico - Cirúrgico",
-    "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
-    "dataInicio": "2026-06-30",
-    "dataFim": "2027-06-29",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/04461836000144/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -392,6 +476,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "0041",
+    "objeto": "RP - AQUISIÇÃO DE MATERIAL FARMACOLÓGICO",
+    "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-06-24",
+    "dataFim": "2027-06-23",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/04461836000144/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -492,18 +588,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "19180PE0892025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-06-18",
-    "dataFim": "2027-06-17",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "23",
     "objeto": "REGISTRO DE PREÇO PARA AQUISIÇÃO FUTURA E PARCELADA DE MATERIAL DE LIMPEZA E HIGIENE PARA SECRETARIAS MUNICIPAIS DE FLORES DE GOIAS.",
     "orgao": "MUNICIPIO DE FLORES DE GOIAS",
@@ -512,6 +596,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01740497000147/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "14",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS GRÁFICOS DESTINADOS A ATENDER AS NECESSIDADES DO MUNICÍPIO DE IELMO MARINHO/RN.",
+    "orgao": "MUNICIPIO DE IELMO MARINHO",
+    "dataInicio": "2026-06-18",
+    "dataFim": "2027-06-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -612,18 +708,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "25758408",
-    "objeto": "Aquisição de mantas térmicas utilizadas no atendimento dos pacientes no Hospital São José de Joinville",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-06-13",
-    "dataFim": "2027-06-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "12",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MEDICAMENTOS FARMÁCIA BÁSICA VISANDO GARANTIR A ASSISTÊNCIA FARMACÊUTICA, OTIMIZAR RECURSOS E ASSEGURAR A CONTINUIDADE DOS SERVIÇOS DE SAÚDE À POPULAÇÃO DESTE MUNICÍPIO",
     "orgao": "MUNICIPIO DE IELMO MARINHO",
@@ -680,18 +764,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "9",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DOS SERVIÇOS DE LOCAÇÃO DE MÁQUINAS PESADAS E IMPLEMENTOS AGRÍCOLAS PARA ATENDER AS DEMANDAS DO MUNICÍPIO DE IELMO MARINHO/RN, NOS TERMOS DA TABELA ABAIXO, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
-    "orgao": "MUNICIPIO DE IELMO MARINHO",
-    "dataInicio": "2026-06-11",
-    "dataFim": "2027-06-11",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -792,18 +864,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "21",
-    "objeto": "A contratação de serviço de arbitragem é essencial para garantir a imparcialidade e a regulamentação adequada dos campeonatos municipais de futsal e futebol de campo. Profissionais qualificados asseguram que as competições sejam realizadas dentro das normas estabelecidas. PCRA: 424/2025.",
-    "orgao": "MUNICIPIO DE JANDAIRA",
-    "dataInicio": "2026-06-10",
-    "dataFim": "2027-06-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0006.00.2025.GOV.UPEGARANHUNS.PE",
     "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO SERVIÇO DE LIMPEZA DE CAIXA D'ÁGUA, COM ANÁLISE BACTERIOLÓGICA, PARA UNIVERSIDADE DE PERNAMBUCO.",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -896,18 +956,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000009",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "42",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA E REPOSIÇÃO DE PEÇAS EM EQUIPAMENTOS ODONTOLÓGICOS POR UM PERIODO DE 12 MESES.",
-    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
-    "dataInicio": "2026-06-09",
-    "dataFim": "2027-06-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1364,18 +1412,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000006",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0012.01.2025.GOV.HEMOPE.PE",
-    "objeto": "Registro de Preços para o  fornecimento  eventual  de insumos para Saúde GRUPO 2 , visando atender as necessidades do Hospital HEMOPE – Fundação de Hematologia e Hemoterapia de Pernambuco",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-05-27",
-    "dataFim": "2027-05-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1868,18 +1904,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19180PE0622025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-05-06",
-    "dataFim": "2027-05-05",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2520,18 +2544,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "95",
-    "objeto": "SERVIÇO DE RECAUCHUTAGEM DE PNEUS",
-    "orgao": "MUNICIPIO DE PARELHAS",
-    "dataInicio": "2026-04-22",
-    "dataFim": "2027-04-22",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "0025160140",
     "objeto": "Aquisição de Curativos Especiais e Insumos para Ostomizados.",
     "orgao": "MUNICIPIO DE JOINVILLE",
@@ -2876,30 +2888,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/18317693000106/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0024991139",
-    "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-04-01",
-    "dataFim": "2027-04-01",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0024991254",
-    "objeto": "Aquisição de Órtese, Prótese e Materiais Especiais, em regime de consignação, para atendimento aos pacientes com patologias vasculares do sistema nervoso central do Hospital Municipal São José.",
-    "orgao": "MUNICIPIO DE JOINVILLE",
-    "dataInicio": "2026-04-01",
-    "dataFim": "2027-04-01",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000006",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3780,6 +3768,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "19180PE0862025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE0862025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-02-06",
+    "dataFim": "2027-02-05",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0006.06.2025.GOV.PROCAPE.PE",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAL DE CONSUMO HOSPITALAR (MEDICAMENTOS)",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -4088,6 +4100,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45780087000103/2026/000009",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "3",
+    "objeto": "AQUISIÇÃO DE MATERIAIS DE LIMPEZA E DESCARTÁVEIS, DESTINADOS A HIGIENIZAÇÃO E A MANUTENÇÃO DAS SECRETARIAS E PROGRAMAS DA ADMINISTRAÇÃO PÚBLICA DO MUNICÍPIO DE JAÇANÃ/RN.",
+    "orgao": "MUNICIPIO DE JACANA",
+    "dataInicio": "2026-01-20",
+    "dataFim": "2027-01-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08158800000147/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
