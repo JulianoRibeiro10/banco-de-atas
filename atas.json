@@ -192,6 +192,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "001/SEDEC",
+    "objeto": "Autorização para Abertura de Processo de Ata Registro Preços, para aquisição de 36 caminhões truck caçamba basculantes e 20 caminhões pipa. ",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-09-03",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415001388/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "09",
     "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de refeições prontas (tipo quentinha), com peso mínimo de 500g (quinhentos gramas), sob demanda,\ndestinadas ao atendimento das demandas das diversas Secretarias Municipais de Paço do Lumiar/MA.",
     "orgao": "MUNICIPIO DE PACO DO LUMIAR",
@@ -212,6 +224,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01612438000193/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "RP 11",
+    "objeto": "[Portal de Compras Públicas] - Contratação de empresa fornecedora de MATERIAL ELÉTRICO, destinados à manutenção das Secretarias Municipais vinculadas a este ente administrativo",
+    "orgao": "MUNICIPIO DE SAPE",
+    "dataInicio": "2026-09-01",
+    "dataFim": "2027-09-01",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/08917080000156/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -240,6 +264,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "155",
+    "objeto": "Registro de Preços para Futura Contratação de Empresa Especializada Na Prestação de Serviços de Locação de Veículos Automotores com Manutenção, Seguro E Quilometragem Livre, Sem Motorista, Atendendo a Necessidade da Frota de Veículos da Secretaria Municipal de Saúde de Caldas Novas-GO.",
+    "orgao": "MUNICIPIO DE CALDAS NOVAS",
+    "dataInicio": "2026-08-29",
+    "dataFim": "2027-08-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01787506000155/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "156",
+    "objeto": "Registro de Preços para Futura Contratação de Empresa Especializada Na Prestação de Serviços de Locação de Veículos Automotores com Manutenção, Seguro E Quilometragem Livre, Sem Motorista, Atendendo a Necessidade da Frota de Veículos da Secretaria Municipal de Saúde de Caldas Novas-GO.",
+    "orgao": "MUNICIPIO DE CALDAS NOVAS",
+    "dataInicio": "2026-08-29",
+    "dataFim": "2027-08-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01787506000155/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "157",
+    "objeto": "Registro de Preços para Futura Contratação de Empresa Especializada Na Prestação de Serviços de Locação de Veículos Automotores com Manutenção, Seguro E Quilometragem Livre, Sem Motorista, Atendendo a Necessidade da Frota de Veículos da Secretaria Municipal de Saúde de Caldas Novas-GO.",
+    "orgao": "MUNICIPIO DE CALDAS NOVAS",
+    "dataInicio": "2026-08-29",
+    "dataFim": "2027-08-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01787506000155/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "054",
     "objeto": "REGISTRO DE PREÇOS PELO PERÍODO DE 12 (DOZE) MESES PARA FUTURA E EVENTUAL PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE APARELHOS DE TELEFONIA MÓVEL PESSOAL, COM FRANQUIA MENSAL MÍNIMA DE 5GB DE DADOS MÓVEIS POR LINHA, SERVIÇOS DE MANUTENÇÃO, BEM COMO FORNECIMENTO DE SOFTWARE PARA GESTÃO E ADMINISTRAÇÃO DOS APARELHOS, VISANDO ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DE CAMOCIM/CE.",
     "orgao": "MUNICIPIO DE CAMOCIM",
@@ -248,6 +308,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE2422025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-08-28",
+    "dataFim": "2027-08-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE3122025_3",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-08-28",
+    "dataFim": "2027-08-27",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -348,14 +432,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "RP 9",
-    "objeto": "[Portal de Compras Públicas] - Aquisição parcelada de MATERIAIS DE LIMPEZA, mediante requisição periódica, para atender as necessidades das Secretarias Municipais",
-    "orgao": "MUNICIPIO DE SAPE",
-    "dataInicio": "2026-08-26",
+    "numero": "ARP.0011.00.2025.OPD.MPPE.PE",
+    "objeto": "Ata de Registro de Preços (ARP) para futura e eventual aquisição de equipamentos de refrigeração, conforme especificações e quantitativos previstos no Termo de Referência (Anexo I)",
+    "orgao": "PROCURADORIA GERAL DA JUSTICA",
+    "dataInicio": "2026-08-27",
     "dataFim": "2027-08-26",
     "indeterminada": false,
     "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/08917080000156/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/24417065000103/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -540,18 +624,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "19180PE1822025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-22",
-    "dataFim": "2027-08-23",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ATA 128/2025",
     "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE LUMINÁRIA LED PARA USO EM SISTEMA DE ILUMINAÇÃO PÚBLICA DO MUNICÍPIO, PARA ATENDER A SECRETARIA DE SERVIÇOS DA PREFEITURA MUNICIPAL DE BRAGANÇA PAULISTA.",
     "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
@@ -732,6 +804,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "039",
+    "objeto": "Contratação de empresa especializada na área de tecnologia da informação, para o desenvolvimento, implantação, operação assistida e suporte técnico de um sistema integrado de gestão das feiras livres do município de Jacobina/BA",
+    "orgao": "MUNICIPIO DE JACOBINA",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "061",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE ÁGUA MINERAL, PARA AS SECRETARIAS DO MUNICÍPIO DE PALMEIRA DOS ÍNDIOS/AL, cujo prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso, conforme o art. 84, Lei Federal nº 14.133/2021 c/c o Art. 12 do Decreto Municipal 2.199/2023, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
     "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
@@ -752,18 +836,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03173317000118/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "038",
-    "objeto": "Contratação de empresa especializada para Registro de Preços para futura Prestação de serviços de locação de veículos automotores, com e sem condutor, visando atender de forma eficiente, contínua e segura às demandas das diversas secretarias da Prefeitura Municipal de Jacobina/BA. ",
-    "orgao": "MUNICIPIO DE JACOBINA",
-    "dataInicio": "2026-08-20",
-    "dataFim": "2027-08-20",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1088,18 +1160,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE3362025_2",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-12",
-    "dataFim": "2027-08-11",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -5280,18 +5340,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0007.00.2025.OPD.MPPE.PE",
-    "objeto": "Ata de Registro de Preços para futura e eventual contratação de SERVIÇOS DE BUFFET para atendimento das demandas da procuradoria Geral de Justiça na CAPITAL e REGIÃO METROPOLITANA",
-    "orgao": "PROCURADORIA GERAL DA JUSTICA",
-    "dataInicio": "2026-03-12",
-    "dataFim": "2027-03-12",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/24417065000103/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "10/2025-LUCIANO SERGIO GUIMARAES DE SA BARRETO",
     "objeto": "SISTEMA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MOBILIÁRIO PARA ATENDER ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE ARACAJU.",
     "orgao": "ARACAJU CAMARA MUNICIPAL",
@@ -5936,6 +5984,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08158800000147/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "2",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO PARCELADA DE MEDICAMENTOS PARA ATENDER A DEMANDA DOS ÓRGÃOS PARTICIPANTES DO CIM-AMNAP",
+    "orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DOS MUNICIPIOS DA AMNAP - CIM AMNAP",
+    "dataInicio": "2026-01-19",
+    "dataFim": "2027-07-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45129177000120/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
