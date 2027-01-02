@@ -84,30 +84,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "09009PE0372025_2",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-09-29",
-    "dataFim": "2027-09-28",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "PE 16/2025",
-    "objeto": "Constitui o objeto da presente licitação aquisição de Fardamento Escolares/Fardamento Militar, Mochila, Estojo e Tênis escolar para serem doados aos alunos das Escolas Municipais e também Unidade de Vetor Disciplinar Militar a Escola Municipal Professora Altair da Costa Lima e Laura Folly, em atendimento as necessidades da Secretaria Municipal de Educação.",
-    "orgao": "SECRETARIA MUNICIPAL DE EDUCACAO - SEDUC",
-    "dataInicio": "2026-09-23",
-    "dataFim": "2027-09-23",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/30988804000101/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "020-004",
     "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE KIT GESTANTE, CAMA BOX, COLCHÕES, MATERIAIS DE HIGIENE PESSOAL, CAMA E BANHO, ATENDENDO A NECESSIDADE DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E SECRETARIA DE ASSISTÊNCIA SOCIAL DO MUNICÍPIO DE CAPIM GROSSO –BAHIA",
     "orgao": "MUNICIPIO DE CAPIM GROSSO",
@@ -180,6 +156,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09",
+    "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de refeições prontas (tipo quentinha), com peso mínimo de 500g (quinhentos gramas), sob demanda,\ndestinadas ao atendimento das demandas das diversas Secretarias Municipais de Paço do Lumiar/MA.",
+    "orgao": "MUNICIPIO DE PACO DO LUMIAR",
+    "dataInicio": "2026-09-02",
+    "dataFim": "2027-09-02",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06003636000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "13",
     "objeto": "OBTENÇÃO DE REGISTRO DE PREÇO PARA AQUISIÇÃO DE FORMA PARCELADA DE MEDICAMENTOS (BÁSICOS, INJETÁVEIS E PSICOTRÓPICOS) OBJETIVANDO ATENDER AS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SANTA MARIA/RN.",
     "orgao": "MUNICIPIO DE SANTA MARIA",
@@ -188,6 +176,54 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01612438000193/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "061",
+    "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE ÁGUA MINERAL, PARA AS SECRETARIAS DO MUNICÍPIO DE PALMEIRA DOS ÍNDIOS/AL, cujo prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso, conforme o art. 84, Lei Federal nº 14.133/2021 c/c o Art. 12 do Decreto Municipal 2.199/2023, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
+    "dataInicio": "2026-08-20",
+    "dataFim": "2027-08-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12356879000198/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE2212025_4",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-08-19",
+    "dataFim": "2027-08-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE2212025_3",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-08-19",
+    "dataFim": "2027-08-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "RP 8",
+    "objeto": "[Portal de Compras Públicas] - Aquisição parcelada de MATERIAIS DE EXPEDIENTE, mediante requisição periódica, para atender as necessidades das Secretarias Municipais",
+    "orgao": "MUNICIPIO DE SAPE",
+    "dataInicio": "2026-08-19",
+    "dataFim": "2027-08-19",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/08917080000156/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -212,6 +248,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00018",
+    "objeto": "Contratação de empresa especializada para prestação de serviço de ORNAMENTAÇÃO, pelo sistema de registro de preços, para fornecimento de arranjos de flores e itens de decoração correlatos, por ocasião de eventos institucionais, cerimônias oficiais realizadas pela Câmara Legislativa do Distrito Federal e representação do Poder Legislativo em solenidade de sepultamento, de acordo com as especificações e as exigências constantes no Termo de Referência – Anexo I do Edital.",
+    "orgao": "CAMARA LEGISLATIVA DO DISTRITO FEDERAL",
+    "dataInicio": "2026-08-18",
+    "dataFim": "2027-08-17",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/26963645000113/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -252,6 +300,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "21",
+    "objeto": "Registro de Preços para futura e eventual contratação de pessoa jurídica para prestação de serviços de agenciamento de viagens, que compreende pesquisa, reserva, marcação de assento/voo, emissão, remarcação, cancelamento, desdobramento, substituição, revalidação, cancelamento e endosso de passagens de todas as empresas aéreas, para atender as necessidades do Consórcio Intermunicipal Multifinalitário para o Desenvolvimento Ambiental Sustentável do Norte de Minas - CODANORTE.",
+    "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
+    "dataInicio": "2026-08-15",
+    "dataFim": "2027-08-15",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/19193527000108/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "55",
     "objeto": "Procedimento licitatório visando à contratação de uma empresa especializada na aquisição de novos equipamentos, bem como na manutenção e recarga dos extintores dos diversos prédios públicos pertencentes a este município, incluindo escolas, sede das secretarias municipais, prefeitura e também para eventos promovidos pelo município.",
     "orgao": "MUNICIPIO DE PASSA E FICA",
@@ -260,6 +320,30 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08144982000105/2024/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "18342",
+    "objeto": "REGISTRO DE PREÇOS, MATERIAL DE CONSUMO - SABONETES E DISPENSER",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-08-14",
+    "dataFim": "2027-08-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "028",
+    "objeto": "[Portal de Compras Públicas] - Aquisição de Cascalho e Material Argiloso (Argila), conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "orgao": "MUNICIPIO DE PALMAS",
+    "dataInicio": "2026-08-14",
+    "dataFim": "2027-08-14",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/24851511000185/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -324,14 +408,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "19004PE2582025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-13",
+    "numero": "27/2025",
+    "objeto": "Aquisição de material pedagógico (armarinho, didático, tecido e bandeira) visando atender as necessidades das Creches e Escolas da Rede do Município de Dias D`Ávila.",
+    "orgao": "SECRETARIA MUNICIPAL DE EDUCACAO - SEDUC",
+    "dataInicio": "2026-08-12",
     "dataFim": "2027-08-12",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/30988804000101/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -380,6 +464,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "27/2025 - 2",
+    "objeto": "Aquisição de material pedagógico (armarinho, didático, tecido e bandeira) visando atender as necessidades das Creches e Escolas da Rede do Município de Dias D`Ávila.",
+    "orgao": "SECRETARIA MUNICIPAL DE EDUCACAO - SEDUC",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-12",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/30988804000101/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -488,18 +584,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "18742",
-    "objeto": "REGISTRO DE PREÇO - MATERIAL MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-08-07",
-    "dataFim": "2027-08-05",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -620,18 +704,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/05058458000115/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "025",
-    "objeto": "[Portal de Compras Públicas] - Este pregão para Registro de preços visando a contratação de empresa especializada na prestação de serviços de locação, instalação, transporte, manutenção e desinstalação de banheiros químicos para atender o interesse público e a necessidade do Município nos abrigos de ônibus espalhados na cidade, conforme condições e exigências estabelecidas neste Edital e seus anexos",
-    "orgao": "MUNICIPIO DE PALMAS",
-    "dataInicio": "2026-08-04",
-    "dataFim": "2027-08-04",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/24851511000185/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -936,6 +1008,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "019/2026",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE CÂMARAS FRIAS DE CONSERVAÇÃO DE VACINAS E MEDICAMENTOS, PARA SEREM UTILIZADOS NAS UNIDADES BÁSICAS DE SAÚDE DO MUNICÍPIO",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-07-28",
+    "dataFim": "2027-07-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12640342000155/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "13",
     "objeto": "EVENTUAL E FUTURA AQUISIÇÃO DE VEÍCULOS ZERO QUILÔMETRO (0 KM) PARA USO NA ADMINISTRAÇÃO MUNICIPAL",
     "orgao": "MUNICIPIO DE NISIA FLORESTA",
@@ -1160,18 +1244,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08144982000105/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE0682025_5",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-07-22",
-    "dataFim": "2027-07-21",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1820,6 +1892,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE0572025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-07-03",
+    "dataFim": "2027-07-02",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4856,18 +4940,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/27080605000196/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "3",
-    "objeto": "Registro de Preços para futura e eventual contratação de empresa para prestação de serviços de sistema modular pré-fabricado (construção off site) em painéis de aço galvalume (liga de alumínio e zinco) revestido por espuma rígida de poliisocianurato (PIR), com fornecimento integrado de materiais permanente para atender a demanda do CODANORTE e dos municípios consorciados ao CODANORTE",
-    "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
-    "dataInicio": "2026-02-14",
-    "dataFim": "2027-02-14",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/19193527000108/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
