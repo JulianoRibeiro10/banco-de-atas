@@ -84,6 +84,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE0372025_3",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-09-29",
+    "dataFim": "2027-09-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE0372025_4",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-09-29",
+    "dataFim": "2027-09-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "09009PE0342025_1",
     "objeto": "Aquisição de bens comuns",
     "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
@@ -204,6 +228,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "00543",
+    "objeto": "Aquisição de Material de Laboratório. ( PROCESSO: 25410.004875/2024-65 )",
+    "orgao": "MINISTERIO DA SAUDE",
+    "dataInicio": "2026-08-25",
+    "dataFim": "2027-08-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00394544000185/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00545",
+    "objeto": "Aquisição de Material de Laboratório. ( PROCESSO: 25410.004875/2024-65 )",
+    "orgao": "MINISTERIO DA SAUDE",
+    "dataInicio": "2026-08-25",
+    "dataFim": "2027-08-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00394544000185/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "00546",
+    "objeto": "Aquisição de Material de Laboratório. ( PROCESSO: 25410.004875/2024-65 )",
+    "orgao": "MINISTERIO DA SAUDE",
+    "dataInicio": "2026-08-25",
+    "dataFim": "2027-08-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/00394544000185/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "016/2025-PA ARQUIVOS LTDA",
     "objeto": "REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE GESTÃO DOCUMENTAL E ARQUIVÍSTICA, VISANDO ATENDER ÀS NECESSIDADES DOS ÓRGÃOS E ENTIDADES DO ESTADO DE SERGIPE",
     "orgao": "ESTADO DE SERGIPE",
@@ -212,6 +272,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/13128798001094/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "14",
+    "objeto": "AQUISIÇÃO DE UNIFORMES E FARDAMENTOS, COM CONFECÇÃO SOB MEDIDA. (PERSONALIZADOS)",
+    "orgao": "MUNICIPIO DE ESPIRITO SANTO",
+    "dataInicio": "2026-08-22",
+    "dataFim": "2027-08-22",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08362287000101/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -276,6 +348,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "29",
+    "objeto": "REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA LOCAÇÃO DE VEÍCULOS AUTOMOTORES DIVERSOS OBJETIVANDO ATENDER AS NECESSIDADES DO MUNICÍPIO DE IELMO MARINHO/RN. (ITENS FRACASSADOS DO PREGÃO ELETRÔNICO Nº 013/2025)",
+    "orgao": "MUNICIPIO DE IELMO MARINHO",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "160",
+    "objeto": "AQUISIÇÃO DE PEDRAS DE PARALELEPÍPEDOS E DE PEDRAS LINEARES DE MEIO FIO",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "061",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE ÁGUA MINERAL, PARA AS SECRETARIAS DO MUNICÍPIO DE PALMEIRA DOS ÍNDIOS/AL, cujo prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso, conforme o art. 84, Lei Federal nº 14.133/2021 c/c o Art. 12 do Decreto Municipal 2.199/2023, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
     "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
@@ -332,18 +428,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "234",
-    "objeto": "Registro de Preços para Fornecimento Parcelado de Troféus e Medalhas",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-08-19",
-    "dataFim": "2027-08-18",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -428,6 +512,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/11786798000165/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "232",
+    "objeto": "Registro de Preços para fornecimento parcelado de kits de alimentação.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-08-15",
+    "dataFim": "2027-08-14",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -660,18 +756,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "28",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DOS SERVIÇOS DE CONFECÇÃO, AJUSTE E INSTALAÇÃO DE PRÓTESES DENTÁRIAS PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE.",
-    "orgao": "MUNICIPIO DE IELMO MARINHO",
-    "dataInicio": "2026-08-12",
-    "dataFim": "2027-08-12",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "16",
     "objeto": "Aquisição de pneus, câmaras de ar e protetores com alinhamento e balanceamento, para a manutenção dos veículos e máquinas pertencentes à Prefeitura Municipal.",
     "orgao": "MUNICIPIO DE NISIA FLORESTA",
@@ -788,6 +872,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03173317000118/2025/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "211",
+    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA FABRICAÇÃO E FORNECIMENTO DE GRADE METÁLICA, TIPO GRADIL, VISANDO SUPRIR AS NECESSIDADES DA SECRETARIA DE MEIO AMBIENTE DO MUNICÍPIO DE SANTA RITA/PB",
+    "orgao": "MUNICIPIO DE SANTA RITA",
+    "dataInicio": "2026-08-08",
+    "dataFim": "2027-08-08",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/09159666000161/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1116,18 +1212,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "145",
-    "objeto": "Contratação de empresa especializada na prestação de serviços de locação de ambulância",
-    "orgao": "MUNICIPIO DE PARELHAS",
-    "dataInicio": "2026-07-30",
-    "dataFim": "2027-07-30",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ARP.0080.00.2025.GOV.FES-PE.PE",
     "objeto": "Formação de Registro de Preços para o fornecimento eventual de MEDICAMENTOS INJETÁVEIS VOL. 1 visando atender as necessidades do Hospital Jaboatão Prazeres - PE.",
     "orgao": "SECRETARIA DE ADMINISTRACAO",
@@ -1148,18 +1232,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06191001000147/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09009PE0392025_2",
-    "objeto": "Serviços comuns e serviços comuns de engenharia",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-07-29",
-    "dataFim": "2027-07-28",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3944,18 +4016,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09009PE0022025_2",
-    "objeto": "Serviços comuns e serviços comuns de engenharia",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-04-29",
-    "dataFim": "2027-04-28",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
