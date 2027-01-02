@@ -84,30 +84,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "09009PE0372025_3",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-09-29",
-    "dataFim": "2027-09-28",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09009PE0372025_4",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-09-29",
-    "dataFim": "2027-09-28",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "09009PE0342025_2",
     "objeto": "Aquisição de bens comuns",
     "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
@@ -192,6 +168,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "202",
+    "objeto": "Contratação de empresa, para futura e eventual prestação de serviços de manutenção corretiva em impressoras, com a finalidade de atender as demandas do município de Lapão-BA.",
+    "orgao": "MUNICIPIO DE LAPAO",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-12",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13891528000140/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "431",
+    "objeto": "Futura e eventual contratação, através de Ata de Registro de Preços, de empresa de consultoria especializada na elaboração de projetos básicos e executivos de engenharia e arquitetura, para atender às necessidades da Secretaria Municipal de Obras e Serviços Públicos/SEMOSP. CATSER 809.",
+    "orgao": "MUNICIPIO DE SAO LUIS",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "1° TERMO ADITIVO À ARP Nº 069",
     "objeto": "FORMALIZAÇÃO DE ATA DE REGISTRO DE PREÇOS PARA EVENTUAL CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE ADESIVOS COM O NOME E A LOGOMARCA DA PREFEITURA-PLOTAGEM DE VEÍCULOS, CONFECÇÕES DE PLACAS VISUAIS DE IDENTIFICAÇÃO INTERNA E EXTERNAS, LETREIROS EXTERNOS, FAIXAS, BANNERS, PLOTAGEM DE PORTAS/JANELAS DE VIDROS, INCLUINDO A (CONFECÇÃO E INSTALAÇÃO DOS MESMOS) .",
     "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO",
@@ -212,6 +212,42 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/17387125000119/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1982025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1982025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "189",
+    "objeto": "AQUISIÇÃO DE PNEUS E CÂMARAS DE AR",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -240,14 +276,50 @@
     "itensTexto": ""
   },
   {
-    "numero": "19004PE4242025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "numero": "Ata 151/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇO DE EXAMES LABORATORIAIS, CONSTANTES DO PCMSO-PROGRAMA DE CONTROLE MÉDICO SAÚDE OCUPACIONAL, PARA EMPREGADOS DA PREFEITURA MUNICIPAL DE BRAGANÇA PAULISTA",
+    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
+    "dataInicio": "2026-09-10",
+    "dataFim": "2027-09-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "Ata 150/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇO DE EXAMES LABORATORIAIS, CONSTANTES DO PCMSO-PROGRAMA DE CONTROLE MÉDICO SAÚDE OCUPACIONAL, PARA EMPREGADOS DA PREFEITURA MUNICIPAL DE BRAGANÇA PAULISTA",
+    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
     "dataInicio": "2026-09-09",
     "dataFim": "2027-09-08",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "60",
+    "objeto": "FUTURA E EVENTUAL AQUISIÇÃO E RECARGA DE EXTINTORES DE INCÊNDIO PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE SANTO ANTÔNIO/RN",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-09-09",
+    "dataFim": "2027-09-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "59",
+    "objeto": "FUTURA E EVENTUAL AQUISIÇÃO E RECARGA DE EXTINTORES DE INCÊNDIO PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE SANTO ANTÔNIO/RN",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-09-09",
+    "dataFim": "2027-09-08",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -272,6 +344,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08358889000195/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "61",
+    "objeto": "FUTURA E EVENTUAL AQUISIÇÃO E RECARGA DE EXTINTORES DE INCÊNDIO PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE SANTO ANTÔNIO/RN",
+    "orgao": "MUNICIPIO DE SANTO ANTONIO",
+    "dataInicio": "2026-09-08",
+    "dataFim": "2027-09-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -308,6 +392,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/17387125000119/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE0472025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-09-05",
+    "dataFim": "2027-09-06",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "09009PE0472025_3",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-09-05",
+    "dataFim": "2027-09-06",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -368,6 +476,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/45780087000103/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1782025_5",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-05",
+    "dataFim": "2027-09-06",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -596,6 +716,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "54",
+    "objeto": "Aquisição de Insumos e Instrumentais Odontológicos,  visando atender as necessidade dos Consultórios Odontológicos de Unidades de Saúde da Família (USF) e CEO- Centro de Especialidade Odontológica da Secretaria Municipal de Saúde do Município de Dias d´Ávila.",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-09-04",
+    "dataFim": "2027-09-06",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12284122000136/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "55",
+    "objeto": "Aquisição de Insumos e Instrumentais Odontológicos,  visando atender as necessidade dos Consultórios Odontológicos de Unidades de Saúde da Família (USF) e CEO- Centro de Especialidade Odontológica da Secretaria Municipal de Saúde do Município de Dias d´Ávila.",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE",
+    "dataInicio": "2026-09-04",
+    "dataFim": "2027-09-06",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/12284122000136/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -884,30 +1028,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE3122025_3",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-28",
-    "dataFim": "2027-08-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "135/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAS DE BORRACHARIA, PARA ATENDER A DEMANDA DE DIVERSAS SECRETARIAS MUNICIPAIS.",
-    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
-    "dataInicio": "2026-08-28",
-    "dataFim": "2027-08-27",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1236,6 +1356,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "022/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE LIMPEZA, ITENS DE HIGIENE PESSOAL E DESCARTÁVEIS, EM ATENDIMENTO AS NECESSIDADES DA PREFEITURA MUNICIPAL DE BOA NOVA, SECRETARIAS MUNICIPAIS E SETORES VINCULADOS A ADMINISTRAÇÃO MUNICIPAL.",
+    "orgao": "MUNICIPIO DE BOA NOVA",
+    "dataInicio": "2026-08-25",
+    "dataFim": "2027-08-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13894894000152/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0139.00.2025.GOV.HUOC.PE",
     "objeto": "0040609916.000047/2025-74 - REGISTRO DE PREÇOS - SOROS E REAGENTES, EQUIPOS, TUBO PARA COLETA DE SANGUE E BOLSAS",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -1320,6 +1452,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "19004PE1022025_6",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-08-22",
+    "dataFim": "2027-08-23",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "36",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS NÃO PERECÍVEIS DESTINADOS A ATENDER AS NECESSIDADES DAS UNIDADES VINCULADAS AO FUNDO MUNICIPAL DE SAÚDE DE RIO VERDE – GOIÁS.",
     "orgao": "MUNICIPIO DE RIO VERDE",
@@ -1364,18 +1508,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/14813434000115/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "160",
-    "objeto": "AQUISIÇÃO DE PEDRAS DE PARALELEPÍPEDOS E DE PEDRAS LINEARES DE MEIO FIO",
-    "orgao": "MUNICIPIO DE PARELHAS",
-    "dataInicio": "2026-08-21",
-    "dataFim": "2027-08-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1472,18 +1604,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08234148000100/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "156",
-    "objeto": "Contratação de empresa para futura e eventual prestação de serviços de locação de gambiarras, equipamentos, estruturas e organização de camarim em eventos públicos de pequeno , médio e grande porte visando atender a demanda do município de Lapão/BA.",
-    "orgao": "MUNICIPIO DE LAPAO",
-    "dataInicio": "2026-08-19",
-    "dataFim": "2027-08-19",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13891528000140/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1728,18 +1848,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "19004PE2582025_4",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-13",
-    "dataFim": "2027-08-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000005",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "004/SEAF",
     "objeto": "Contratação de empresa especializada para o fornecimento, montagem, instalação, frete e entrega técnica dos seguintes equipamentos: silo vertical, capacidade nominal: 10.000 litros, silo vertical 20.000 litros, silo vertical 40.000 litros.",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -1760,30 +1868,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03330461000110/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE3362025_3",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-12",
-    "dataFim": "2027-08-11",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE3362025_4",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-12",
-    "dataFim": "2027-08-11",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1968,6 +2052,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "356",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS ",
+    "orgao": "MUNICIPIO DE SERRA NEGRA",
+    "dataInicio": "2026-08-11",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/44847663000111/2025/000017",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0006.02.2025.OPD.TCE-PE.PE",
     "objeto": "PC.37.2024.Pregão.03.2025 - Registro de Preços para aquisição eventual e futura de eletrodomésticos diversos, tais como bebedouros elétricos de coluna, frigobares, fogões, refrigeradores de 400 litros, fornos micro-ondas, sanduicheiras, além de fragmentadoras e balanças comerciais para o atendimento das necessidades do Tribunal de Contas do Estado de Pernambuco e da Escola de Contas Públicas Professor Barreto Guimarães. (SC. 09)",
     "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE PERNAMBUCO",
@@ -2036,18 +2132,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "365",
-    "objeto": "Registro de preços para aquisição de equipamentos de ventilação pulmonar mecânica e aspirador portátil, para atender as unidades vinculadas à Rede de Saúde Municipal de São Luís.",
-    "orgao": "MUNICIPIO DE SAO LUIS",
-    "dataInicio": "2026-08-07",
-    "dataFim": "2027-08-07",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06307102000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2292,6 +2376,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "19180PE1282025_4",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-07-31",
+    "dataFim": "2027-07-30",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "104",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MAQUINÁRIO, COMPONENTES ELÉTRICOS E SIMILARES PARA ATENDER AS NECESSIDADES DO ABATEDOURO PÚBLICO JOÃO AZEVEDO (JOCA MARCHANTE),",
     "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
@@ -2372,6 +2468,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1322025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-07-30",
+    "dataFim": "2027-07-29",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2936,18 +3044,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/01740463000152/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ATA 108/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA  MATERIAIS DE ENFERMAGEM PARA SECRETARIA MUNICIPAL DE SAÚDE.",
-    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
-    "dataInicio": "2026-07-14",
-    "dataFim": "2027-07-13",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4980,18 +5076,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "22",
-    "objeto": "Contratação de Empresa Especializada para Futura e Eventual Aquisição de Brindes, Brinquedos e Eletrodomésticos, para atender as necessidades da Secretaria Municipal do Trabalho, da Habitação e da Assistência Social – SEMTHAS, do Fundo Municipal De Assistência Social deste Município.",
-    "orgao": "MUNICIPIO DE SANTO ANTONIO",
-    "dataInicio": "2026-04-25",
-    "dataFim": "2027-04-24",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "132/2025",
     "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇAO DE MOBILIARIOS PARA UTILIZAÇÃO EM DIVERSAS SECRETARIAS DO MUNICIPIO DE LEME",
     "orgao": "MUNICIPIO DE LEME",
@@ -5000,30 +5084,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46362661000168/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19",
-    "objeto": "Aquisição de gêneros alimentícios para atender as necessidades das diversas secretarias da Prefeitura Municipal de Santo Antônio/RN.",
-    "orgao": "MUNICIPIO DE SANTO ANTONIO",
-    "dataInicio": "2026-04-24",
-    "dataFim": "2027-04-23",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "20",
-    "objeto": "Aquisição de gêneros alimentícios para atender as necessidades das diversas secretarias da Prefeitura Municipal de Santo Antônio/RN.",
-    "orgao": "MUNICIPIO DE SANTO ANTONIO",
-    "dataInicio": "2026-04-24",
-    "dataFim": "2027-04-23",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08144800000198/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -6596,6 +6656,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46362661000168/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ATA/0650/25",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAL ODONTOLÓGICO PARA AS UNIDS DE SAÚDE. SECRETARIA MUNICIPAL DE SAÚDE.",
+    "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+    "dataInicio": "2025-09-11",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46588950000180/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
