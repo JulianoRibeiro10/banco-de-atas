@@ -204,6 +204,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "18",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE EQUIPAMENTOS E MATERIAIS DE INFORMÁTICA E SMARTPHONES DESTINADOS ATENDER AS DEMANDAS OPERACIONAIS, ADMINISTRATIVAS E TÉCNICAS DAS SECRETARIAS MUNICIPAIS, VISANDO À MODERNIZAÇÃO, MELHORIA DA INFRAESTRUTURA TECNOLÓGICA E OTIMIZAÇÃO DOS SERVIÇOS PÚBLICOS PRESTADOS À POPULAÇÃO NO MUNICÍPIO DE LAGOA SALGADA/RN",
+    "orgao": "MUNICIPIO DE LAGOA SALGADA",
+    "dataInicio": "2026-09-03",
+    "dataFim": "2027-09-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08162869000144/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "09",
     "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de refeições prontas (tipo quentinha), com peso mínimo de 500g (quinhentos gramas), sob demanda,\ndestinadas ao atendimento das demandas das diversas Secretarias Municipais de Paço do Lumiar/MA.",
     "orgao": "MUNICIPIO DE PACO DO LUMIAR",
@@ -212,6 +224,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06003636000173/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "158",
+    "objeto": "FUTURA E EVENTUAL AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (CARNES DIVERSAS) PARA SUPRIMENTO DA MERENDA ESCOLAR DA REDE DE ENSINO DO MUNICÍPIO DE LAPÃO-BA.",
+    "orgao": "MUNICIPIO DE LAPAO",
+    "dataInicio": "2026-09-02",
+    "dataFim": "2027-09-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13891528000140/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -236,6 +260,42 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/08917080000156/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0008.00.2025.OPD.TCE-PE.PE",
+    "objeto": "PC.45.2025.Pregão.05.2025 - Repuplicação: Registro de preços para aquisição eventual e futura de mobiliário para atendimento das necessidades do Tribunal de Contas do Estado de Pernambuco e da Escola de Contas Públicas Professor Barreto Guimarães. (SC. 03)",
+    "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE PERNAMBUCO",
+    "dataInicio": "2026-08-31",
+    "dataFim": "2027-08-30",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/11435633000149/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "004",
+    "objeto": "Sistema de registro de preços para contratação de empresa especializada na prestação de serviços em Locação, Manutenção, Montagem e Desmontagem de Estruturas, Equipamentos de Iluminação e sonorização, camarins e Cabines sanitárias e afins, destinados a realizações de eventos Municipais.",
+    "orgao": "MUNICIPIO DE POMBOS",
+    "dataInicio": "2026-08-31",
+    "dataFim": "2027-08-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11049848000121/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "005",
+    "objeto": "Sistema de registro de preços para contratação de empresa especializada na prestação de serviços em Locação, Manutenção, Montagem e Desmontagem de Estruturas, Equipamentos de Iluminação e sonorização, camarins e Cabines sanitárias e afins, destinados a realizações de eventos Municipais.",
+    "orgao": "MUNICIPIO DE POMBOS",
+    "dataInicio": "2026-08-31",
+    "dataFim": "2027-08-31",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/11049848000121/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -332,6 +392,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "135/2025",
+    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAS DE BORRACHARIA, PARA ATENDER A DEMANDA DE DIVERSAS SECRETARIAS MUNICIPAIS.",
+    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
+    "dataInicio": "2026-08-28",
+    "dataFim": "2027-08-27",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "60",
+    "objeto": "Contratação de empresa especializada para prestação de serviços de mão de obra terceirizada para atender as necessidades das Secretarias e Fundos Municipais de Santa Luzia – MA.",
+    "orgao": "MUNICIPIO DE SANTA LUZIA",
+    "dataInicio": "2026-08-28",
+    "dataFim": "2027-08-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06191001000147/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -624,18 +708,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ATA 128/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE LUMINÁRIA LED PARA USO EM SISTEMA DE ILUMINAÇÃO PÚBLICA DO MUNICÍPIO, PARA ATENDER A SECRETARIA DE SERVIÇOS DA PREFEITURA MUNICIPAL DE BRAGANÇA PAULISTA.",
-    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
-    "dataInicio": "2026-08-22",
-    "dataFim": "2027-08-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "87",
     "objeto": "Contratação de empresa especializada em prestação de serviços de recapagem de pneus para carros, caminhões, ônibus, tratores e máquinas, para atender as demandas da Prefeitura Municipal de Goianinha/RN.",
     "orgao": "MUNICIPIO DE GOIANINHA",
@@ -812,6 +884,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0008.04.2025.GOV.SEE.PE",
+    "objeto": "formação de Ata de Registro de Preços para o fornecimento eventual de Jogos e Brinquedos para Educação Infantil nas creches e unidades de ensino infantil de abrangência do Programa Juntos pela Educação",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1380,6 +1464,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "08/2025",
+    "objeto": "AQUISIÇÃO DE VEÍCULOS AUTOMOTORES - LICITAÇÃO COMPARTILHADA - para os ÓRGÃOS PARTICIPANTES desta licitação, em atendimento as demandas das Secretarias Municipais de Saúde dos municípios consorciados ao CIS-AVH, de acordo com os quantitativos estimados no Anexo VI, durante o prazo de validade da Ata de Registro de Preços, em conformidade com as disposições deste Edital e respectivos Anexos, que será regida pela lei federal nº 14.133/2021 c/c Decreto Federal n. 11.462/2023",
+    "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE AVH",
+    "dataInicio": "2026-08-10",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/17781651000169/2025/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "215",
     "objeto": "AQUISIÇÃO DE COLCHÕES, MANTAS E ARTIGOS DE CAMA, MESA E BANHO EM GERAL, PARA ATENDER AOS SERVIÇOS, PROJETOS E PROGRAMAS, VINCULADOS A ESTA SECRETARIA MUNCIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA.",
     "orgao": "MUNICIPIO DE NOVA ANDRADINA",
@@ -1776,18 +1872,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "55",
-    "objeto": "Registro de preço para eventual e futura contratação de empresa especializada na prestação de serviços de dedetização, sanitização e limpeza de fossa séptica para atender as necessidades da Prefeitura Municipal de Santa Luzia - MA",
-    "orgao": "MUNICIPIO DE SANTA LUZIA",
-    "dataInicio": "2026-07-30",
-    "dataFim": "2027-07-30",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06191001000147/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "54/2025-07-25",
     "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA AQUISIÇÃO DE PROJETOS PEDAGÓGICOS VISANDO SUPRIR AS NECESSIDADES DOS ENTES CONSORCIADOS AO CIMINAS",
     "orgao": "CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS",
@@ -1940,18 +2024,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/12284122000136/2025/000008",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0006.00.2025.OPD.TCE-PE.PE",
-    "objeto": "PC.37.2024.Pregão.03.2025 - Registro de Preços para aquisição eventual e futura de eletrodomésticos diversos, tais como bebedouros elétricos de coluna, frigobares, fogões, refrigeradores de 400 litros, fornos micro-ondas, sanduicheiras, além de fragmentadoras e balanças comerciais para o atendimento das necessidades do Tribunal de Contas do Estado de Pernambuco e da Escola de Contas Públicas Professor Barreto Guimarães. (SC. 09)",
-    "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE PERNAMBUCO",
-    "dataInicio": "2026-07-24",
-    "dataFim": "2027-07-23",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/11435633000149/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4440,18 +4512,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "9",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE CORTE DE TERRA COM A MÁQUINA AGRÍCOLA TIPO TRATOR, PARA ATENDER AOS AGRICULTORES DO MUNICÍPIO DE LAGOA SALGADA/RN",
-    "orgao": "MUNICIPIO DE LAGOA SALGADA",
-    "dataInicio": "2026-04-25",
-    "dataFim": "2027-04-24",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/08162869000144/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "121",
     "objeto": "Registro de preço a serem consignados em ata para a aquisição de medicamentos utilizados na Farmácia Básica na forma farmacêutica de soluções orais, injetáveis e oftálmicas, suspensões orais, pomadas e cremes para as unidades básicas da rede de saúde da Secretaria Municipal de Saúde/SEMUS",
     "orgao": "MUNICIPIO DE SAO LUIS",
@@ -4956,6 +5016,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "32",
+    "objeto": "REGISTRO DE PREÇOS DE MATERIAL MÉDICO HOSPITALAR.",
+    "orgao": "CONSORCIO PUBLICO DA REGIAO SUDOESTE SERRANA - CIM PEDRA AZUL",
+    "dataInicio": "2026-03-30",
+    "dataFim": "2027-03-30",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02760004000101/2026/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "14",
     "objeto": "Serviços de terceirização de mão de obra, com fornecimento de ferramentas/equipamentos e uniformes e execução indireta, mediante o regime de empreitada por preço global, os quais deverão ser prestados nas dependências dos Órgãos que compõem a Prefeitura de Parnamirim",
     "orgao": "MUNICIPIO DE PARNAMIRIM",
@@ -5348,18 +5420,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0013.06.2025.GOV.HOF.PE",
-    "objeto": "REGISTRO DE PREÇOS PARA O FORNECIMENTO DE DISPOSITIVOS MÉDICOS DO TIPO INSUMOS PARA OXIGENOTERAPIA, VISANDO ATENDER AS NECESSIDADES DO HOSPITAL OTÁVIO DE FREITAS.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-03-09",
-    "dataFim": "2027-03-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000005",
     "prorrogada": false,
     "itensTexto": ""
   },
