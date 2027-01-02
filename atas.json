@@ -48,18 +48,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "07",
-    "objeto": "Referente a registro de preços visando a eventual aquisição de gêneros alimentícios perecíveis, para atender as demandas dos órgãos da administração direta e indireta do Município de Corumbá.",
-    "orgao": "MUNICIPIO DE CORUMBA",
-    "dataInicio": "2026-10-02",
-    "dataFim": "2027-04-02",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/03330461000110/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "06",
     "objeto": "Referente a registro de preços visando a eventual aquisição de gêneros alimentícios perecíveis, para atender as demandas dos órgãos da administração direta e indireta do Município de Corumbá.",
     "orgao": "MUNICIPIO DE CORUMBA",
@@ -240,6 +228,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "042",
+    "objeto": "Registro de Preços para futura e eventual aquisição de veículos leves novos, de primeiro uso, a fim de atender às necessidades de transporte e locomoção das diversas Secretarias do Município de Jacobina, Estado da Bahia.",
+    "orgao": "MUNICIPIO DE JACOBINA",
+    "dataInicio": "2026-08-29",
+    "dataFim": "2027-08-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "054",
+    "objeto": "REGISTRO DE PREÇOS PELO PERÍODO DE 12 (DOZE) MESES PARA FUTURA E EVENTUAL PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE APARELHOS DE TELEFONIA MÓVEL PESSOAL, COM FRANQUIA MENSAL MÍNIMA DE 5GB DE DADOS MÓVEIS POR LINHA, SERVIÇOS DE MANUTENÇÃO, BEM COMO FORNECIMENTO DE SOFTWARE PARA GESTÃO E ADMINISTRAÇÃO DOS APARELHOS, VISANDO ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DE CAMOCIM/CE.",
+    "orgao": "MUNICIPIO DE CAMOCIM",
+    "dataInicio": "2026-08-28",
+    "dataFim": "2027-08-28",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "21",
     "objeto": "Contratação de pessoa jurídica especializada no fornecimento de material permanente, particularmente eletrodomésticos, com o intuito de atender às demandas da Defensoria Pública do Estado do Rio Grande do Norte, considerando todas as suas unidades administrativas e defensoriais instaladas no território estadual, pelo período mínimo de um ano. As condições e requisitos estipulados neste documento regem o processo de contratação mencionado.",
     "orgao": "DEFENSORIA PUBLICA DO ESTADO DO RIO GRANDE DO NORTE",
@@ -320,6 +332,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08358889000195/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "RP 16",
+    "objeto": "[Portal de Compras Públicas] - Contratação de empresa para o fornecimento parcelado de Gêneros Alimentícios, para atender as necessidades do Fundo Municipal de Saúde do Município de Sanharó - PE",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE SANHARO",
+    "dataInicio": "2026-08-27",
+    "dataFim": "2027-08-27",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/10725387000105/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -456,6 +480,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "92",
+    "objeto": "CONTRATAÇÃO DE EMPRESA NA MODALIDADE DE REGISTRO DE PREÇOS, PARA A AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS.",
+    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
+    "dataInicio": "2026-08-25",
+    "dataFim": "2027-08-25",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0139.00.2025.GOV.HUOC.PE",
     "objeto": "0040609916.000047/2025-74 - REGISTRO DE PREÇOS - SOROS E REAGENTES, EQUIPOS, TUBO PARA COLETA DE SANGUE E BOLSAS",
     "orgao": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
@@ -552,6 +588,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "036",
+    "objeto": "Aquisição de medicamentos para atendimento de processos judiciais em que o Estado do Pará esteja no Polo passível de execução de decisão liminar.",
+    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
+    "dataInicio": "2026-08-22",
+    "dataFim": "2027-08-21",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "36",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS NÃO PERECÍVEIS DESTINADOS A ATENDER AS NECESSIDADES DAS UNIDADES VINCULADAS AO FUNDO MUNICIPAL DE SAÚDE DE RIO VERDE – GOIÁS.",
     "orgao": "MUNICIPIO DE RIO VERDE",
@@ -620,6 +668,66 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0008.03.2025.GOV.SEE.PE",
+    "objeto": "formação de Ata de Registro de Preços para o fornecimento eventual de Jogos e Brinquedos para Educação Infantil nas creches e unidades de ensino infantil de abrangência do Programa Juntos pela Educação",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0008.01.2025.GOV.SEE.PE",
+    "objeto": "formação de Ata de Registro de Preços para o fornecimento eventual de Jogos e Brinquedos para Educação Infantil nas creches e unidades de ensino infantil de abrangência do Programa Juntos pela Educação",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0008.00.2025.GOV.SEE.PE",
+    "objeto": "formação de Ata de Registro de Preços para o fornecimento eventual de Jogos e Brinquedos para Educação Infantil nas creches e unidades de ensino infantil de abrangência do Programa Juntos pela Educação",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0008.02.2025.GOV.SEE.PE",
+    "objeto": "formação de Ata de Registro de Preços para o fornecimento eventual de Jogos e Brinquedos para Educação Infantil nas creches e unidades de ensino infantil de abrangência do Programa Juntos pela Educação",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "12",
+    "objeto": "AQUISIÇÃO DE PNEUS E PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM VEÍCULOS.",
+    "orgao": "MUNICIPIO DE DAVINOPOLIS",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-21",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01130277000100/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -840,18 +948,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "050 e 51",
-    "objeto": "REGISTRO DE PREÇOS PELO PERÍODO DE 12 (DOZE) MESES PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS GRÁFICOS E IMPRESSOS TÉCNICOS, TAIS COMO FICHAS, FORMULÁRIOS, RECEITUÁRIOS, BLOCOS, PASTAS E MATERIAIS DE APOIO VISUAL, DESTINADOS AO REGISTRO, CONTROLE E SUPORTE DAS ATIVIDADES ADMINISTRATIVAS E ASSISTENCIAIS, VISANDO ATENDER ÀS NECESSIDADES DOS ÓRGÃOS E UNIDADES QUE COMPÕEM A ADMINISTRAÇÃO MUNICIPAL DE CAMOCIM/CE.",
-    "orgao": "MUNICIPIO DE CAMOCIM",
-    "dataInicio": "2026-08-15",
-    "dataFim": "2027-08-15",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "21",
     "objeto": "Registro de Preços para futura e eventual contratação de pessoa jurídica para prestação de serviços de agenciamento de viagens, que compreende pesquisa, reserva, marcação de assento/voo, emissão, remarcação, cancelamento, desdobramento, substituição, revalidação, cancelamento e endosso de passagens de todas as empresas aéreas, para atender as necessidades do Consórcio Intermunicipal Multifinalitário para o Desenvolvimento Ambiental Sustentável do Norte de Minas - CODANORTE.",
     "orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
@@ -896,18 +992,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/03173317000118/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE2582025_3",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-13",
-    "dataFim": "2027-08-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -984,11 +1068,35 @@
     "itensTexto": ""
   },
   {
-    "numero": "19004PE2582025_5",
+    "numero": "13",
+    "objeto": "Registro de Preços visando à eventual contratação de empresa para limpeza e higienização de bebedouros, dedetização, desratização e descupinização geral em áreas internas e externas, limpeza de fossas e caixa d’água, para atender aos órgãos da administração direta e indireta do Município.",
+    "orgao": "MUNICIPIO DE CORUMBA",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-12",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/03330461000110/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE3362025_3",
     "objeto": "Aquisição de bens comuns",
     "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-13",
-    "dataFim": "2027-08-12",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19004PE3362025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
@@ -996,11 +1104,11 @@
     "itensTexto": ""
   },
   {
-    "numero": "19004PE2582025_2",
+    "numero": "19004PE3362025_4",
     "objeto": "Aquisição de bens comuns",
     "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-13",
-    "dataFim": "2027-08-12",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000004",
@@ -1116,6 +1224,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "045",
+    "objeto": "Aquisição de medicamentos para atendimento de processos judiciais em que o Estado do Pará esteja no Polo passível de execução de decisão liminar, conforme DFD encaminhado pela Coordenação de Demanda Judicial/DEAF/SESPA.",
+    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "046",
+    "objeto": "Aquisição de medicamentos para atendimento de processos judiciais em que o Estado do Pará esteja no Polo passível de execução de decisão liminar, conforme DFD encaminhado pela Coordenação de Demanda Judicial/DEAF/SESPA.",
+    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "049",
+    "objeto": "Aquisição de medicamentos para atendimento de processos judiciais em que o Estado do Pará esteja no Polo passível de execução de decisão liminar, conforme DFD encaminhado pela Coordenação de Demanda Judicial/DEAF/SESPA.",
+    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
+    "dataInicio": "2026-08-12",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000007",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "136",
     "objeto": "Abertura de processo licitatório com Registro de Preço para futura e eventual aquisição de Gêneros Alimentícios Refrigerados.",
     "orgao": "MUNICIPIO DE CURRAIS NOVOS",
@@ -1148,18 +1292,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13717517000148/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0029.02.2025.GOV.HR.PE",
-    "objeto": "Registro de Preços para o fornecimento eventual de REAGENTES PARA REALIZAÇÃO DE EXAMES DE GASOMETRIA E COAGULAÇÃO, COM CESSÃO GRATUITA, A TÍTULO DE COMODATO, DE EQUIPAMENTOS AUTOMATIZADOS, visando atender às necessidades do Hospital da Restauração",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-08-11",
-    "dataFim": "2027-08-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1440,18 +1572,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "025",
-    "objeto": "Aquisição de medicamentos, visando o atendimento dos pacientes cadastrados nas unidades dispensadoras da SESPA, de forma a estabelecer o pleno abastecimento do estoque, contado a partir da assinatura do contrato.",
-    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
-    "dataInicio": "2026-08-01",
-    "dataFim": "2027-07-31",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "026",
     "objeto": "Aquisição de medicamentos, visando o atendimento dos pacientes cadastrados nas unidades dispensadoras da SESPA, de forma a estabelecer o pleno abastecimento do estoque, contado a partir da assinatura do contrato.",
     "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
@@ -1472,6 +1592,30 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000006",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "032",
+    "objeto": "Aquisição de medicamentos, visando o atendimento dos pacientes cadastrados nas unidades dispensadoras da SESPA, de forma a estabelecer o pleno abastecimento do estoque, contado a partir da assinatura do contrato.",
+    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
+    "dataInicio": "2026-08-01",
+    "dataFim": "2027-07-31",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "035",
+    "objeto": "Aquisição de medicamentos, visando o atendimento dos pacientes cadastrados nas unidades dispensadoras da SESPA, de forma a estabelecer o pleno abastecimento do estoque, contado a partir da assinatura do contrato.",
+    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
+    "dataInicio": "2026-08-01",
+    "dataFim": "2027-07-31",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000011",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1568,18 +1712,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08086662000138/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0080.00.2025.GOV.FES-PE.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de MEDICAMENTOS INJETÁVEIS VOL. 1 visando atender as necessidades do Hospital Jaboatão Prazeres - PE.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-07-30",
-    "dataFim": "2027-07-29",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1784,18 +1916,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/83169623000110/2025/000014",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0004.01.2025.GOV.PMPE.PE",
-    "objeto": "Formação de Registro de Preços para o eventual fornecimento de cintos de guarnição e coturnos, visando atender as necessidades do CENTRO DE SUPRIMENTO E MANUTENÇÃO DE INTENDÊNCIA - (CSM/INT) - PMPE conforme as condições, especificações, quantidades e exigências contidas no Termo de Referência(Anexo I do Edital).",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-07-23",
-    "dataFim": "2027-07-22",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2100,18 +2220,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "10",
-    "objeto": "Contratação de pessoa jurídica para prestação de serviços de apoio logístico para locação de sonorização, iluminação, projeção, gerador, palco, arquibancada, grides, tendas e demais equipamentos e estruturas para realização de eventos promovidos pela Secretaria de Estado de Agricultura - SEAGRI na regional do Baixo Acre, Alto Acre e Juruá.",
-    "orgao": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
-    "dataInicio": "2026-07-16",
-    "dataFim": "2027-07-16",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "062/SAD/2025-4",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE CORRELATOS HOSPITALARES - MATERIAL DE  LABORATÓRIO - II",
     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
@@ -2156,18 +2264,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/01612370000142/2025/000025",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0077.03.2025.GOV.FES-PE.PE",
-    "objeto": "Registro de Preços para Fornecimento Eventual de Dispositivos Médicos do tipo: Antissépticos, Desinfetantes e Saneantes – Grupo 2",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-07-14",
-    "dataFim": "2027-07-13",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3156,18 +3252,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "49",
-    "objeto": "AQUISIÇÃO DE MATERIAL ESPORTIVO",
-    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
-    "dataInicio": "2026-06-09",
-    "dataFim": "2027-06-08",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "56",
     "objeto": "AQUISIÇÃO DE MATERIAL ESPORTIVO",
     "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
@@ -3972,18 +4056,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "007",
-    "objeto": "Registro de Preços para futura e eventual contratação de pessoas jurídicas objetivando o fornecimento de medicamentos, para atender as necessidades da Secretaria Municipal de Saúde, deste Município de Jacobina, Estado da Bahia",
-    "orgao": "MUNICIPIO DE JACOBINA",
-    "dataInicio": "2026-05-06",
-    "dataFim": "2027-05-06",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/14197586000130/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "2025/000004",
     "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL FORNECIMENTO DE MATERIAIS DESCARTÁVEIS, DE HIGIENE E LIMPEZA AOS MUNICÍPIOS CONSORCIADOS AO CONCEN.",
     "orgao": "CONSORCIO DE MUNICIPIOS DA REGIAO CENTRAL - CONCEN",
@@ -4752,6 +4824,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "05",
+    "objeto": "Contratação de empresa para aquisição de cestas básicas (gêneros alimentícios) e água mineral, para enfrentamento das mudanças climáticas a ser oferecido aos produtores familiares impactados pelas cheias dos rios e/ou em períodos de estiagem severa.",
+    "orgao": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
+    "dataInicio": "2026-04-02",
+    "dataFim": "2027-04-02",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/16958425000148/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP nº 009/2026",
     "objeto": "O objeto da presente licitação versa sobre a contratação de empresa especializada na prestação de serviços de injeção mecânica e eletrônica diesel, destinada à manutenção de veículos pertencentes à frota municipal, conforme condições, quantidades e exigências estabelecidas no Anexo I – Termo de Referência/Especificações do objeto do Edital e seus anexos.",
     "orgao": "MUNICIPIO DE OURO FINO",
@@ -4808,18 +4892,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46410866000171/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "009",
-    "objeto": "Aquisição através de Pregão Eletrônico com utilização do Sistema de Registro de Preços de medicamentos à base de CANNABIS para atendimento de processos Judiciais em que o Estado do Pará esteja no Polo passível de execução de decisão liminar.",
-    "orgao": "SECRETARIA DE ESTADO DE SAUDE PUBLICA",
-    "dataInicio": "2026-03-30",
-    "dataFim": "2027-03-29",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05054929000117/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
