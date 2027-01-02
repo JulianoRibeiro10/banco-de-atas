@@ -84,6 +84,42 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE0372025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-09-29",
+    "dataFim": "2027-09-28",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "029/2025",
+    "objeto": "Registro de preços, objetivando futura e eventual aquisição de camisetas para instrutores, jalecos, coletes de atendimento e pins metálicos para os servidores da Polícia Científica de Santa Catarina.",
+    "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
+    "dataInicio": "2026-09-17",
+    "dataFim": "2027-09-16",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "15",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE COMBUSTÍVEL (GASOLINA COMUM, ETANOL, DIESEL S-10 E DIESEL COMUM) PARA ATENDER AS DEMANDAS DAS SMS, SMAS, SEC. DE TRANSPORTE, FMMA, SEC. DE AGRICULTURA, SME, SEC. DE OBRAS E SERVIÇOS URBANOS E GABINETE DO PREFEITO",
+    "orgao": "MUNICIPIO DE CARMO DO RIO VERDE",
+    "dataInicio": "2026-09-16",
+    "dataFim": "2027-09-16",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02542538000153/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "09009PE0342025_2",
     "objeto": "Aquisição de bens comuns",
     "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
@@ -92,18 +128,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000007",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "ARP.0021.00.2025.GOV.HEMOPE.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Dispositivo Médico do tipo reagentes para realização dos exames Imuno-hematológicos para qualificação do sangue do doador, a fim de garantir a eficácia terapêutica e a segurança da futura doação, com cessão de equipamentos em comodato visando atender as necessidades da Fundação HEMOPE nos termos da legislação vigente e conforme as condições, especificações, quantidades e exigências contidas no TR.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-09-15",
-    "dataFim": "2027-09-15",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -192,6 +216,114 @@
     "itensTexto": ""
   },
   {
+    "numero": "19180PE1022025_3",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1022025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "01888",
+    "objeto": "REGISTRO DE PREÇOS  - MATERIAL MÉDICO HOSPITALAR",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "033",
+    "objeto": "[Portal de Compras Públicas] - Aquisição de meio fio pré-moldado de concreto, medindo:  1m de comprimento, 30cm de altura e 10cm de largura, incluso os serviços de transporte, para atender as demandas da Secretaria Municipal de Zeladoria Urbana, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "orgao": "MUNICIPIO DE PALMAS",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-12",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/24851511000185/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1022025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1022025_4",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-09-13",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "20004PE0022025_3",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "20004PE0022025_2",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
+    "dataInicio": "2026-09-12",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "ARP.0025.00.2025.GOV.HEMOPE.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de reagentes para o Laboratório de Imuno-hematologia do Hemocentro Recife e Hemorrede (Caruaru e Petrolina) da Fundação Hemope, incluída a cessão de equipamentos automatizados gratuita em regime de comodato para a fenotipagem nos sistemas Rh, Kell, Kidd, Duffy e MNS em doadores de sangue, conforme as condições, especificações, quantidades e exigências contidas no Termo de Referência.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-10",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "1° TERMO ADITIVO À ARP Nº 069",
     "objeto": "FORMALIZAÇÃO DE ATA DE REGISTRO DE PREÇOS PARA EVENTUAL CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE ADESIVOS COM O NOME E A LOGOMARCA DA PREFEITURA-PLOTAGEM DE VEÍCULOS, CONFECÇÕES DE PLACAS VISUAIS DE IDENTIFICAÇÃO INTERNA E EXTERNAS, LETREIROS EXTERNOS, FAIXAS, BANNERS, PLOTAGEM DE PORTAS/JANELAS DE VIDROS, INCLUINDO A (CONFECÇÃO E INSTALAÇÃO DOS MESMOS) .",
     "orgao": "SECRETARIA MUNICIPAL DE ADMINISTRACAO",
@@ -216,30 +348,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "19180PE1982025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-09-11",
-    "dataFim": "2027-09-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19180PE1982025_2",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-09-11",
-    "dataFim": "2027-09-10",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "189",
     "objeto": "AQUISIÇÃO DE PNEUS E CÂMARAS DE AR",
     "orgao": "MUNICIPIO DE PARELHAS",
@@ -248,6 +356,42 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "Ata 155/2025",
+    "objeto": "REGISTRO DE PREÇO PARA PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS CONSISTENTE NO PROCEDIMENTO CIRÚRGICO DE ESTERILIZAÇÃO (CASTRAÇÃO) E IDENTIFICAÇÃO ELETRÔNICA, POR MEIO DE MICROCHIPAGEM DE ANIMAIS (CÃES E GATOS DE AMBOS OS SEXOS), EM CENTRO CIRÚRGICO MÓVEL - CASTRAMÓVEL\", COM O FORNECIMENTO DE MATERIAIS E EQUIPAMENTOS SEGUNDO RELAÇÃO CONSTANTE NESTE TERMO DE REFERÊNCIA, PARA ATENDER A SECRETARIA MUNICIPAL DO MEIO AMBIENTE CONFORME PLANEJAMENTO ORÇAMENTÁRIO ANUAL NO PERÍODO DE 12 (DOZE) MESES, CONFORM",
+    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "263",
+    "objeto": " Registro de preços para fornecimento parcelado de agregado reciclado para pavimentos.",
+    "orgao": "MUNICIPIO DE PIRACICABA",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "071",
+    "objeto": "O objeto da presente licitação é o registro de preços para eventual aquisição de Caminhas Empilháveis e Enxoval para bebês e crianças, visando atender as necessidades das Unidades Escolares de Educação Infantil e Creches da rede municipal de Cansanção - Bahia, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos",
+    "orgao": "SECRETARIA MUNICIPAL DE EDUCACAO",
+    "dataInicio": "2026-09-11",
+    "dataFim": "2027-09-10",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/30985841000166/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -264,18 +408,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "00581",
-    "objeto": "REGISTRO DE PREÇOS  - MATERIAL MÉDICO HOSPITALAR",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-09-10",
-    "dataFim": "2027-09-09",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "Ata 151/2025",
     "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇO DE EXAMES LABORATORIAIS, CONSTANTES DO PCMSO-PROGRAMA DE CONTROLE MÉDICO SAÚDE OCUPACIONAL, PARA EMPREGADOS DA PREFEITURA MUNICIPAL DE BRAGANÇA PAULISTA",
     "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
@@ -288,14 +420,26 @@
     "itensTexto": ""
   },
   {
-    "numero": "Ata 150/2025",
-    "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇO DE EXAMES LABORATORIAIS, CONSTANTES DO PCMSO-PROGRAMA DE CONTROLE MÉDICO SAÚDE OCUPACIONAL, PARA EMPREGADOS DA PREFEITURA MUNICIPAL DE BRAGANÇA PAULISTA",
-    "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
-    "dataInicio": "2026-09-09",
-    "dataFim": "2027-09-08",
+    "numero": "ARP.0098.09.2025.GOV.FES-PE.PE",
+    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Medicamentos Diversos - Grupo 04 - IRP.0152.2024.SES, visando atender às necessidades dos hospitais e estabelecimentos vinculados à Secretaria Estadual de Saúde de Pernambuco.",
+    "orgao": "SECRETARIA DE ADMINISTRACAO",
+    "dataInicio": "2026-09-10",
+    "dataFim": "2027-09-09",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000010",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "73",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PRESTADORA DE SERVIÇOS DE LOCAÇÃO DE VEÍCULOS AUTOMOTORES COM O FORNECIMENTO DE EQUIPAMENTO ESPECÍFICO PARA MONITORAMENTO DE VEÍCULO EM TEMPO REAL (RASTREADOR: HIBRIDA COM SUPORTE A COMUNICAÇÃO VIA GPRS/LTE E SATÉLITE), MANUTENÇÃO, LIMPEZA, SEGURO TOTAL E QUILOMETRAGEM LIVRE, ATENDENDO A NECESSIDADE DOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO MUNICIPAL DE PIRES DO RIO.",
+    "orgao": "MUNICIPIO DE PIRES DO RIO",
+    "dataInicio": "2026-09-10",
+    "dataFim": "2027-09-10",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
+    "link": "https://pncp.gov.br/app/atas/01181585000156/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -360,6 +504,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "ARP Nº 056/2025",
+    "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, PRODUTOS DESCARTÁVEIS, UTENSÍLIOS E ITENS DE COPA E COZINHA, DESTINADOS A SUPRIR AS NECESSIDADES DAS ATIVIDADES ADMINISTRATIVAS E OPERACIONAIS PREFEITURA, SECRETARIAS E FUNDOS DO MUNICIPIO DE NOVO REPARTIMENTO – PA.",
+    "orgao": "MUNICIPIO DE NOVO REPARTIMENTO",
+    "dataInicio": "2026-09-08",
+    "dataFim": "2027-09-07",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/34626416000131/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "17",
     "objeto": "SOLICITAÇÃO TEM POR FINALIDADE A EVENTUAL E FUTURA AQUISIÇÃO DE CORTINAS DE TECIDO TIPO BLACKOUT COM CAPACIDADE DE BLOQUEIO DE LUZ DE ATÉ 70%, VARÕES E CORTINAS TIPO PERSIANA, A SEREM INSTALADAS CONFORME AS NECESSIDADES IDENTIFICADAS NAS UNIDADES VINCULADAS AO MUNICÍPIO DE RUBIATABA - GOIÁS. TAL DEMANDA ABRANGE O FUNDO MUNICIPAL DE SAÚDE, O FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL E O FUNDO MUNICIPAL DE EDUCAÇÃO E O  MUNICIPIO DE RUBIATABA, VISANDO PROPORCIONAR MELHOR CONTROLE DE LUMINOSIDADE, CONF",
     "orgao": "MUNICIPIO DE RUBIATABA",
@@ -396,26 +552,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "09009PE0472025_2",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-09-05",
+    "numero": "7",
+    "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada na execução dos serviços de perfuração de poços artesianos, com vistas ao atendimento das necessidades do município de Coronel Ezequiel-RN, com fornecimento de materiais e mão de obra necessária a execução do objeto",
+    "orgao": "MUNICIPIO DE CORONEL EZEQUIEL",
+    "dataInicio": "2026-09-06",
     "dataFim": "2027-09-06",
     "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09009PE0472025_3",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-09-05",
-    "dataFim": "2027-09-06",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08158669000118/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -708,18 +852,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "ARP.0097.09.2025.GOV.FES-PE.PE",
-    "objeto": "Formação de Registro de Preços para o fornecimento eventual de Medicamentos Controlados 05, visando atender as necessidades dos hospitais e estabelecimentos vinculados à Secretaria Estadual de Saúde de Pernambuco.",
-    "orgao": "SECRETARIA DE ADMINISTRACAO",
-    "dataInicio": "2026-09-04",
-    "dataFim": "2027-09-03",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000010",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "54",
     "objeto": "Aquisição de Insumos e Instrumentais Odontológicos,  visando atender as necessidade dos Consultórios Odontológicos de Unidades de Saúde da Família (USF) e CEO- Centro de Especialidade Odontológica da Secretaria Municipal de Saúde do Município de Dias d´Ávila.",
     "orgao": "FUNDO MUNICIPAL DE SAUDE",
@@ -740,6 +872,42 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/12284122000136/2026/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "071/2025",
+    "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE ITENS DE COPA E DE COZINHA, CONFORME ESPECIFICAÇÕES CONSTANTES NO TERMO DE REFERÊNCIA, EM ATENDIMENTO ÀS NECESSIDADES DO MUNICÍPIO DE PICOS – PI E DE SUAS SECRETARIAS",
+    "orgao": "MUNICIPIO DE PICOS",
+    "dataInicio": "2026-09-04",
+    "dataFim": "2027-09-03",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "13",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE GÁS DE COZINHA.",
+    "orgao": "MUNICIPIO DE MAMBAI",
+    "dataInicio": "2026-09-04",
+    "dataFim": "2027-09-04",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/01740463000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "14",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO MATERIAIS DE LIMPEZA, MATERIAIS DE ACONDICIONAMENTO E EMBALAGENS E MATERIAL QUÍMICO DE USO PROFISSIONAL DE HOSPITAIS DESTINADOS ÀS ÁREAS CRÍTICAS, DESINFECÇÃO DE MOBILIÁRIOS, LABORATÓRIOS, SALAS CIRÚRGICAS E LAVANDERIA, VISANDO A ATENDER ÀS NECESSIDADES DA SECRETARIA DE SAÚDE E SANEAMENTO DO MUNICÍPIO DE MAMBAÍ – GOIÁS.",
+    "orgao": "FUNDO MUNICIPAL DE SAUDE DE MAMBAI - GO",
+    "dataInicio": "2026-09-04",
+    "dataFim": "2027-09-04",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07784414000106/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -876,18 +1044,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "052/2025-1",
-    "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE AGENCIAMENTO DE VIAGENS, INCLUINDO EMISSÃO DE PASSAGENS AÉREAS NACIONAIS, RESERVA DE HOSPEDAGENS, TRASLADOS, SEGURO-VIAGEM E PLATAFORMA ON-LINE DE AUTOAGENDAMENTO (SELF-BOOKING), COM ATENDIMENTO 24H E CENTRAL DE SUPORTE, PARA ATENDER AS NECESSIDADES DA PREFEITURA DE PICOS E SUAS SECRETARIAS",
-    "orgao": "MUNICIPIO DE PICOS",
-    "dataInicio": "2026-09-02",
-    "dataFim": "2027-09-02",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "13",
     "objeto": "OBTENÇÃO DE REGISTRO DE PREÇO PARA AQUISIÇÃO DE FORMA PARCELADA DE MEDICAMENTOS (BÁSICOS, INJETÁVEIS E PSICOTRÓPICOS) OBJETIVANDO ATENDER AS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SANTA MARIA/RN.",
     "orgao": "MUNICIPIO DE SANTA MARIA",
@@ -908,18 +1064,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/08917080000156/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "250",
-    "objeto": "Registro de Preços para Fornecimento Parcelado de Lâmpadas",
-    "orgao": "MUNICIPIO DE PIRACICABA",
-    "dataInicio": "2026-09-01",
-    "dataFim": "2027-08-31",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/46341038000129/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1476,18 +1620,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "11",
-    "objeto": "PROCEDIMENTO LICITATÓRIO PARA AQUISIÇÃO DE EMULSÃO, MASSA ASFÁLTICA E CBUQ, PARA A SECRETARIA MUNICIPAL DE OBRAS E SERVIÇOS URBANOS, POR UM PERÍODO DE 12 MESES.",
-    "orgao": "MUNICIPIO DE CARMO DO RIO VERDE",
-    "dataInicio": "2026-08-21",
-    "dataFim": "2027-08-21",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02542538000153/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "01-2025 SEMAS-MANAS COMERCIO E SERVIÇO LTDA ME",
     "objeto": "O PRESENTE TERMO DE REFERÊNCIA TEM POR OBJETIVO DEFINIR O CONJUNTO DE ELEMENTOS QUE NORTEARÃO O REGISTRO DE PREÇOS VISANDO FUTURAS CONTRATAÇÕES DE EMPRESAS ESPECIALIZADAS, PARA AQUISIÇÃO DE CESTAS DE ALIMENTOS DESTINADAS A PESSOAS E FAMÍLIAS EM SITUAÇÃO DE VULNERABILIDADE E EM SITUAÇÃO DE INSEGURANÇA ALIMENTAR, DO MUNICÍPIO DE SÃO CRISTÓVÃO/SE, A SEREM ADQUIRIDAS COM RECURSOS PRÓPRIOS, CONFORME ESPECIFICAÇÕES CONTIDAS NESTE TERMO DE REFERÊNCIA.",
     "orgao": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL",
@@ -1772,18 +1904,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08144982000105/2024/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "028",
-    "objeto": "[Portal de Compras Públicas] - Aquisição de Cascalho e Material Argiloso (Argila), conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
-    "orgao": "MUNICIPIO DE PALMAS",
-    "dataInicio": "2026-08-14",
-    "dataFim": "2027-08-14",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/24851511000185/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2376,18 +2496,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "19180PE1282025_4",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-07-31",
-    "dataFim": "2027-07-30",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000004",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "104",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MAQUINÁRIO, COMPONENTES ELÉTRICOS E SIMILARES PARA ATENDER AS NECESSIDADES DO ABATEDOURO PÚBLICO JOÃO AZEVEDO (JOCA MARCHANTE),",
     "orgao": "MUNICIPIO DE JARDIM DO SERIDO",
@@ -2468,18 +2576,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06553804000102/2026/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19180PE1322025_2",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-07-30",
-    "dataFim": "2027-07-29",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3036,18 +3132,6 @@
     "itensTexto": ""
   },
   {
-    "numero": "12",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE C.B.U.Q – CONCRETO BETUMINOSO USINADO A QUENTE E EMULSÃO ASFÁLTICA PARA IMPRIMAÇÃO - EAI, PARA MANUTENÇÃO, REPARAÇÃO E CONSERVAÇÃO DE VIAS PÚBLICAS DO MUNICÍPIO DE MAMBAÍ – GOIÁS.",
-    "orgao": "MUNICIPIO DE MAMBAI",
-    "dataInicio": "2026-07-14",
-    "dataFim": "2027-07-14",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/01740463000152/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
     "numero": "ATA 118/2025",
     "objeto": "REGISTRO DE PREÇOS PARA  MATERIAIS DE ENFERMAGEM PARA SECRETARIA MUNICIPAL DE SAÚDE.",
     "orgao": "MUNICIPIO DE BRAGANCA PAULISTA",
@@ -3324,6 +3408,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE0572025_3",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-07-03",
+    "dataFim": "2027-07-02",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "20155PE0062025_1",
     "objeto": "Aquisição de bens comuns",
     "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
@@ -3432,14 +3528,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "11",
-    "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE GÁS MEDICINAL (OXIGÊNIO) E SUPRIMENTOS, VISANDO SUPRIR AS NECESSIDADES DO HOSPITAL MUNICIPAL DE MAMBAÍ - GOIÁS",
-    "orgao": "FUNDO MUNICIPAL DE SAUDE DE MAMBAI - GO",
-    "dataInicio": "2026-07-01",
-    "dataFim": "2027-07-01",
+    "numero": "09009PE0382025_2",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-06-30",
+    "dataFim": "2027-06-29",
     "indeterminada": false,
     "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07784414000106/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000002",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3764,18 +3860,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/58337873000174/2026/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "0036/2025",
-    "objeto": "Aquisição  de  Cabines  de  Segurança  Biológica,  para  os  setores  técnicos  das  Divisões  de  Toxicologia e Bioquímica  Forense  da  Diretoria  de  Análises  Laboratoriais  Forenses da Polícia Científica de Santa Catarina.",
-    "orgao": "FUNDO DE MELHORIA DA PERICIA OFICIAL - FUMPOF",
-    "dataInicio": "2026-06-12",
-    "dataFim": "2027-06-12",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -4464,6 +4548,30 @@
     "itensTexto": ""
   },
   {
+    "numero": "20004PE0102025_2",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
+    "dataInicio": "2026-05-21",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "20004PE0102025_4",
+    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "orgao": "BAHIA SECRETARIA DA SEGURANCA PUBLICA",
+    "dataInicio": "2026-05-21",
+    "dataFim": "2027-05-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13937149000143/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "5",
     "objeto": "AQUISIÇÃO DE LEITE EM PÓ E FÓRMULAS ESPECIAIS, PARA ATENDER ÀS NECESSIDADES DO FUNDO MUNICIPAL DE SAÚDE DE PORANGATU (FMS).",
     "orgao": "MUNICIPIO DE PORANGATU",
@@ -4856,18 +4964,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/06070075000125/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09009PE0022025_3",
-    "objeto": "Serviços comuns e serviços comuns de engenharia",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-04-29",
-    "dataFim": "2027-04-28",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -5852,6 +5948,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/13167804000121/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "9",
+    "objeto": "Aquisição de material de limpeza, a fim de suprir as necessidades da Secretaria Municipal de Governo e demais Unidades Administrativas vinculadas a mesma.",
+    "orgao": "MUNICIPIO DE PAU DOS FERROS",
+    "dataInicio": "2026-03-09",
+    "dataFim": "2027-03-09",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08148421000176/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
