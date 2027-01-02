@@ -84,6 +84,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09009PE0342025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
+    "dataInicio": "2026-09-15",
+    "dataFim": "2027-09-14",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "020-004",
     "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE KIT GESTANTE, CAMA BOX, COLCHÕES, MATERIAIS DE HIGIENE PESSOAL, CAMA E BANHO, ATENDENDO A NECESSIDADE DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E SECRETARIA DE ASSISTÊNCIA SOCIAL DO MUNICÍPIO DE CAPIM GROSSO –BAHIA",
     "orgao": "MUNICIPIO DE CAPIM GROSSO",
@@ -180,6 +192,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "36",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS NÃO PERECÍVEIS DESTINADOS A ATENDER AS NECESSIDADES DAS UNIDADES VINCULADAS AO FUNDO MUNICIPAL DE SAÚDE DE RIO VERDE – GOIÁS.",
+    "orgao": "MUNICIPIO DE RIO VERDE",
+    "dataInicio": "2026-08-21",
+    "dataFim": "2027-08-20",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/02056729000105/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "061",
     "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE ÁGUA MINERAL, PARA AS SECRETARIAS DO MUNICÍPIO DE PALMEIRA DOS ÍNDIOS/AL, cujo prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso, conforme o art. 84, Lei Federal nº 14.133/2021 c/c o Art. 12 do Decreto Municipal 2.199/2023, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
     "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
@@ -192,13 +216,25 @@
     "itensTexto": ""
   },
   {
-    "numero": "19004PE2212025_4",
-    "objeto": "Serviços comuns e serviços comuns de engenharia",
+    "numero": "189",
+    "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS COM A FINALIDADE EM ATENDER A SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA.",
+    "orgao": "MUNICIPIO DE NOVA ANDRADINA",
+    "dataInicio": "2026-08-20",
+    "dataFim": "2027-08-19",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/03173317000118/2025/000003",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "19180PE1612025_1",
+    "objeto": "Aquisição de bens comuns",
     "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
     "dataInicio": "2026-08-19",
     "dataFim": "2027-08-18",
     "indeterminada": false,
-    "adesao": "Nao informado",
+    "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
@@ -224,6 +260,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/08917080000156/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "17878",
+    "objeto": "REGISTRO DE PREÇOS - MATERIAL DE CONSUMO (LIMPEZA E HIGIENE)",
+    "orgao": "ESTADO DO CEARA",
+    "dataInicio": "2026-08-19",
+    "dataFim": "2027-08-18",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -260,6 +308,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/26963645000113/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "87",
+    "objeto": "Contratação de empresa especializada para a prestação futura e eventual de serviços de soldagem em geral e de borracharia, destinados ao atendimento das demandas das diversas Secretarias Municipais do Município de Tenente Laurentino Cruz/RN.",
+    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
+    "dataInicio": "2026-08-18",
+    "dataFim": "2027-08-18",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -320,18 +380,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/08144982000105/2024/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "18342",
-    "objeto": "REGISTRO DE PREÇOS, MATERIAL DE CONSUMO - SABONETES E DISPENSER",
-    "orgao": "ESTADO DO CEARA",
-    "dataInicio": "2026-08-14",
-    "dataFim": "2027-08-13",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/07954480000179/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -404,6 +452,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/82777301000190/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "155",
+    "objeto": "Locação de Estrutura para Eventos",
+    "orgao": "MUNICIPIO DE PARELHAS",
+    "dataInicio": "2026-08-13",
+    "dataFim": "2027-08-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08087561000181/2025/000004",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -540,6 +600,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "09",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA LOCAÇÃO DE EQUIPAMENTOS DE IMPRESSÃO E CÓPIA MONOCROMÁTICA / POLICROMÁTICA E DIGITALIZAÇÃO, CONTEMPLANDO A INSTALAÇÃO, MANUTENÇÃO, ASSISTÊNCIA TÉCNICA ESPECIALIZADA, REPOSIÇÃO DE PEÇAS ORIGINAIS, TREINAMENTO DE PESSOAL E PROVIMENTO DE TODOS OS INSUMOS (EXCETO PAPEL E ENERGIA ELÉTRICA), PARA ATENDER AS NECESSIDADES DOS MUNICÍPIOS DA MICRORREGIÃO DO MÉDIO SAPUCAÍ – AMESP, conforme especificações, normas técnicas e condições descritas no Termo de Referência e",
+    "orgao": "ASSOCIACAO DOS MUNICIPIOS DA MICRORREGIAO DO MEDIO SAPUCAI - AMESP",
+    "dataInicio": "2026-08-11",
+    "dataFim": "2027-08-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/20362307000140/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ARP.0012.00.2025.GOV.FUNDARPE.PE",
     "objeto": "Formação de Registro de Preços para eventual contratação de prestação de serviços Locação, Montagem, Manutenção e Desmontagem de Elementos de Infraestrutura do tipo Barracas, visando atender as demandas dos Festivais, Ciclo e Ações Culturais promovidos e/ou apoiados pelo Estado de Pernambuco.",
     "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
@@ -564,14 +636,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "43",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA LOCAÇÃO DE APARELHOS, EQUIPAMENTOS E MATERIAIS PARA TREINAMENTO NA ACADEMIA DE MUSCULAÇÃO AO AR LIVRE, INCLUSO A INSTALAÇÃO, MONTAGEM, MANUTENÇÃO PREVENTIVA, CORRETIVA, SUBSTITUIÇÃO E ASSISTÊNCIA TÉCNICA, COM O FORNECIMENTO DE SISTEMA DE GESTÃO DAS UNIDADES",
-    "orgao": "MUNICIPIO DE RIO VERDE",
+    "numero": "215",
+    "objeto": "AQUISIÇÃO DE COLCHÕES, MANTAS E ARTIGOS DE CAMA, MESA E BANHO EM GERAL, PARA ATENDER AOS SERVIÇOS, PROJETOS E PROGRAMAS, VINCULADOS A ESTA SECRETARIA MUNCIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA.",
+    "orgao": "MUNICIPIO DE NOVA ANDRADINA",
     "dataInicio": "2026-08-08",
     "dataFim": "2027-08-07",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/02056729000105/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/03173317000118/2025/000006",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -716,6 +788,18 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46352746000165/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "6",
+    "objeto": "[Portal de Compras Públicas] - Fornecimento de lanche para a Câmara Municipal.",
+    "orgao": "CAMARA MUNICIPAL DE POCOS DE CALDAS",
+    "dataInicio": "2026-08-04",
+    "dataFim": "2027-08-03",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/21401757000167/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -936,14 +1020,14 @@
     "itensTexto": ""
   },
   {
-    "numero": "82",
-    "objeto": "AQUISIÇÃO GRADATIVA DE MEDICAMENTOS PARA FARMÁCIA BÁSICA POR UM PERÍODO DE 12 (DOSE) MESES",
-    "orgao": "MUNICIPIO DE TENENTE LAURENTINO CRUZ",
-    "dataInicio": "2026-07-29",
-    "dataFim": "2027-07-28",
+    "numero": "25",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO SOB DEMANDA DE COFFEE BREAKS, OS QUAIS SERÃO SERVIDOS EM EVENTOS REALIZADOS PELAS DIVERSAS SECRETARIAS PERTENCENTES AO MUNICÍPIO DE IELMO MARINHO/RN",
+    "orgao": "MUNICIPIO DE IELMO MARINHO",
+    "dataInicio": "2026-07-30",
+    "dataFim": "2027-07-30",
     "indeterminada": false,
     "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/01612382000177/2025/000001",
+    "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1220,18 +1304,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/82777301000190/2025/000003",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "21",
-    "objeto": "REGISTRO DE PREÇOS PARA FUTURA AQUISIÇÃO DE MATERIAL AMBULATORIAL - PRODUTOS PARA CURATIVOS ESPECIAIS - DESTINADOS AO TRATAMENTO DE LESÕES DE PELE EM PACIENTES DIAGNOSTICADOS E ACOMPANADOS PELOS SERVIÇOS DE SAÚDE DESTE MUNICÍPIO",
-    "orgao": "MUNICIPIO DE IELMO MARINHO",
-    "dataInicio": "2026-07-22",
-    "dataFim": "2027-07-22",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/08004525000107/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1892,18 +1964,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000010",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "09009PE0572025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "BAHIA SECRETARIA DA ADMINISTRACAO",
-    "dataInicio": "2026-07-03",
-    "dataFim": "2027-07-02",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/13323274000163/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -2688,6 +2748,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "81",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAL PERMANENTE E EQUIPAMENTOS, PARA ATENDER OS FUNDOS MUNICIPAS E A PREFEITURA MUNICIPAL DE PALMEIRAS DO TOCANTINS/TO.",
+    "orgao": "MUNICIPIO DE PALMEIRAS DO TOCANTINS",
+    "dataInicio": "2026-06-04",
+    "dataFim": "2027-06-04",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/25064056000130/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ATA027A034.2025-SECCOMPRAS",
     "objeto": "AQUISIÇÃO DE CENTRAIS DE AR.",
     "orgao": "ESTADO DO AMAPA",
@@ -3020,18 +3092,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/63762025000142/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "91",
-    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS GRÁFICOS, PARA ATENDER A PREFEITURA, FUNDO MUNICIPAL DE SAÚDE, FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL E SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PALMEIRAS DO TOCANTINS – TO.",
-    "orgao": "MUNICIPIO DE PALMEIRAS DO TOCANTINS",
-    "dataInicio": "2026-05-27",
-    "dataFim": "2027-05-27",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/25064056000130/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
