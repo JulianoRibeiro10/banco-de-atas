@@ -408,6 +408,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "19004PE0812025_1",
+    "objeto": "Aquisição de bens comuns",
+    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "dataInicio": "2026-09-04",
+    "dataFim": "2027-09-03",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "001/SEDEC",
     "objeto": "Autorização para Abertura de Processo de Ata Registro Preços, para aquisição de 36 caminhões truck caçamba basculantes e 20 caminhões pipa. ",
     "orgao": "ESTADO DE MATO GROSSO",
@@ -564,6 +576,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "37",
+    "objeto": "AQUISIÇÃO DOS CONJUNTOS MOTOBOMBAS SUBMERSAS - PCRA 155/2025",
+    "orgao": "MUNICIPIO DE JANDAIRA",
+    "dataInicio": "2026-08-30",
+    "dataFim": "2027-08-29",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/08309239000150/2025/000004",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "042",
     "objeto": "Registro de Preços para futura e eventual aquisição de veículos leves novos, de primeiro uso, a fim de atender às necessidades de transporte e locomoção das diversas Secretarias do Município de Jacobina, Estado da Bahia.",
     "orgao": "MUNICIPIO DE JACOBINA",
@@ -632,18 +656,6 @@
     "indeterminada": false,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/07660350000123/2025/000001",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "19004PE2422025_1",
-    "objeto": "Aquisição de bens comuns",
-    "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-    "dataInicio": "2026-08-28",
-    "dataFim": "2027-08-27",
-    "indeterminada": false,
-    "adesao": "Permitida",
-    "link": "https://pncp.gov.br/app/atas/05816630000152/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -848,6 +860,42 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/02940523000143/2026/000013",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "048",
+    "objeto": "Seleção das melhores propostas para registro de preços, para futura e eventual, contratação de empresa para aquisição de material de enxoval, visando atender as necessidades da Secretaria de Educação do município de Morro do Chapéu-Bahia. ",
+    "orgao": "MUNICIPIO DE MORRO DO CHAPEU",
+    "dataInicio": "2026-08-26",
+    "dataFim": "2027-08-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13717517000148/2025/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "049",
+    "objeto": "Seleção das melhores propostas para registro de preços, para futura e eventual, contratação de empresa para aquisição de material de enxoval, visando atender as necessidades da Secretaria de Educação do município de Morro do Chapéu-Bahia. ",
+    "orgao": "MUNICIPIO DE MORRO DO CHAPEU",
+    "dataInicio": "2026-08-26",
+    "dataFim": "2027-08-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13717517000148/2025/000002",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "050",
+    "objeto": "Seleção das melhores propostas para registro de preços, para futura e eventual, contratação de empresa para aquisição de material de enxoval, visando atender as necessidades da Secretaria de Educação do município de Morro do Chapéu-Bahia. ",
+    "orgao": "MUNICIPIO DE MORRO DO CHAPEU",
+    "dataInicio": "2026-08-26",
+    "dataFim": "2027-08-26",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/13717517000148/2025/000003",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -1712,18 +1760,6 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/10572022000180/2026/000009",
-    "prorrogada": false,
-    "itensTexto": ""
-  },
-  {
-    "numero": "046",
-    "objeto": "Seleção das melhores propostas para registro de preços, para eventual e futura contratação de empresa especializada para prestação de serviços funerários, a fim de atender as famílias carentes assistidas pela Secretaria de Desenvolvimento e Assistência Social do Município Morro do Chapéu/BA.",
-    "orgao": "MUNICIPIO DE MORRO DO CHAPEU",
-    "dataInicio": "2026-08-11",
-    "dataFim": "2027-08-11",
-    "indeterminada": false,
-    "adesao": "Nao informado",
-    "link": "https://pncp.gov.br/app/atas/13717517000148/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -3500,6 +3536,18 @@
     "indeterminada": false,
     "adesao": "Permitida",
     "link": "https://pncp.gov.br/app/atas/35747598000161/2026/000001",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "007/SEPLAG",
+    "objeto": "Registro de preços para futura e eventual contratação de empresa especializada na prestação de serviços de limpeza, conservação e jardinagem",
+    "orgao": "ESTADO DE MATO GROSSO",
+    "dataInicio": "2026-06-12",
+    "dataFim": "2027-06-11",
+    "indeterminada": false,
+    "adesao": "Permitida",
+    "link": "https://pncp.gov.br/app/atas/03507415000497/2026/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
@@ -6360,6 +6408,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "044",
+    "objeto": "[Portal de Compras Públicas] - Aquisição de Medicamentos REMUME I, a fim de atender a Secretaria Municipal de Saúde de Palmas-TO, conforme condições e exigências estabelecidas no Edital e seus anexos.",
+    "orgao": "MUNICIPIO DE PALMAS",
+    "dataInicio": "2026-01-14",
+    "dataFim": "2027-01-13",
+    "indeterminada": false,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/24851511000185/2024/000021",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "2",
     "objeto": "Registro de preço para locação de veículos automotores, para atender as necessidades da Prefeitura Municipal de Barra Velha/SC e suas respectivas secretarias conforme detalhado na tabela a seguir, de acordo com as condições e exigências estipuladas neste documento.",
     "orgao": "MUNICIPIO DE BARRA VELHA",
@@ -6444,6 +6504,18 @@
     "itensTexto": ""
   },
   {
+    "numero": "100329",
+    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE INSUMOS DE DIABETES (AGULHA, SERINGAS E LANCETA), DESTINADOS AO USO NAS FARMÁCIAS DAS UNIDADES DE SAÚDE DA SECRETARIA MUNICIPAL DE SAÚDE, COM ENTREGAS PARCELADAS PELO PERÍODO DE 12 (DOZE) MESES.",
+    "orgao": "MUNICIPIO DE ATIBAIA",
+    "dataInicio": "2025-09-08",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/45279635000108/2025/000005",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
     "numero": "ATA/0531/25",
     "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE PINTURA PARA AS DIVERSAS SECRETARIAS DA ADMINISTRAÇÃO DIRETA DO MUNICÍPIO. SEC. MUNICIPAL DE ADMINISTRAÇÃO",
     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
@@ -6452,6 +6524,18 @@
     "indeterminada": true,
     "adesao": "Nao informado",
     "link": "https://pncp.gov.br/app/atas/46588950000180/2025/000008",
+    "prorrogada": false,
+    "itensTexto": ""
+  },
+  {
+    "numero": "000070",
+    "objeto": "[Portal de Compras Públicas] - AQUISICAO DE MATERIAIS PARA A LAVANDERIA DO HOSPITAL MUNICIPAL NOSSA DA PENHA DE CONCEICAO DO CASTELO, ES.",
+    "orgao": "MUNICIPIO DE CONCEICAO DO CASTELO",
+    "dataInicio": "2025-09-04",
+    "dataFim": "",
+    "indeterminada": true,
+    "adesao": "Nao informado",
+    "link": "https://pncp.gov.br/app/atas/27165570000198/2025/000001",
     "prorrogada": false,
     "itensTexto": ""
   },
